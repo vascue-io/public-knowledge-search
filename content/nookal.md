@@ -4,22 +4,64 @@ description: "An AI front desk for Nookal clinics: patients enquire and book ove
 canonical: "https://www.vascue.io/nookal"
 ---
 
-![3D illustration of a phone with chat bubbles, a calendar and a globe under a glass dome: Vascue's AI front desk syncing bookings to Nookal](/images/illustration-3d/hub-front-desk.webp)
+# WhatsApp bookings that sync to Nookal
 
-Works with Nookal
+Let patients book, reschedule and cancel in WhatsApp. Vascue checks live availability across locations and updates the Nookal diary as patients confirm.
 
-# An AI front desk,  
-built for Nookal.
+[Book a demo](https://wa.me/85293027422?text=Hi%20Vascue%2C%20I%20would%20like%20to%20book%20a%20demo)[Watch the Nookal walkthrough](#nookal-journey)
 
-Patients enquire and book over WhatsApp, in their own language; intake is collected in the chat; appointments land straight in Nookal, with no double entry. Staff can take over any conversation at any time.
+![Nookal demo diary with a confirmed appointment highlighted in orange at the selected clinic](/images/nookal/booking-diary.webp)
 
-[Get a Demo](https://wa.me/85293027422?text=Hi%20Vascue%2C%20I%20would%20like%20to%20book%20a%20demo)
+Demo booking shown in the selected clinic’s Nookal diary.
 
--   Two-way sync
--   WhatsApp
--   Intake in the chat
+## From WhatsApp to the Nookal diary
 
-## Already handling the real workload
+Follow a patient from their first WhatsApp message through booking changes and staff handover.
+
+1.  Step 1
+    
+    ### Book at the right clinic
+    
+    The patient asks for a clinic and a physio by name. Vascue checks live availability in Nookal and shows the practitioner, location and time before the patient confirms.
+    
+    The confirmed appointment appears in the selected clinic’s Nookal diary.
+    
+    Recorded demo · 1:04
+    
+2.  Step 2
+    
+    ### Move an appointment in the same chat
+    
+    Vascue finds the existing appointment and offers available times with the same physio. The patient picks a new time and gets the updated details in WhatsApp.
+    
+    The diary shows the new appointment time and the original slot frees up.
+    
+    Recorded demo · 0:53
+    
+3.  Step 3
+    
+    ### Confirm the cancellation before freeing the slot
+    
+    Vascue identifies the appointment and asks the patient to confirm. The front desk can see the exchange in the Vascue inbox.
+    
+    The cancelled appointment clears from the Nookal diary.
+    
+    Recorded demo · 0:46
+    
+4.  Step 4
+    
+    ### Hand the conversation to your team
+    
+    An insurance question goes to the front desk. A staff member switches off the AI for that conversation and replies from the Vascue inbox.
+    
+    The patient receives the staff reply in the same WhatsApp chat.
+    
+    Recorded demo · 0:49
+    
+
+## Vascue in hospital radiology
+
+These figures come from a separate hospital deployment.
 
 150,000+
 
@@ -38,18 +80,6 @@ from referral photo to quote
 patients served
 
 Live in a private hospital radiology department in Hong Kong. Figures as of August 2026. [Read the case study](/customers/radiology-hong-kong)
-
-The integration
-
-## Bookings that flow both ways
-
-A patient messages on WhatsApp. Vascue answers, checks availability, and books, then writes the appointment straight into Nookal. Reschedules and cancellations sync back the same way, so your diary is never out of step and nobody re-keys a thing.
-
--   Writes appointments directly into Nookal
--   No double entry, no overbooking
--   Reschedules and cancellations stay in sync
-
-![](/lottie/seamless-scheduling.poster.webp)
 
 What it does
 
@@ -73,7 +103,7 @@ Reminders, follow-ups, and no-show chasing run themselves, so your hours go to p
 
 Claims automation is a separate Vascue product and connects to Cliniko first; Nookal is a front-desk integration today. Nookal clinics interested in claims can read the [claims overview](/claims).
 
-Not on Nookal? Mindbody, PracticeHub, HexaHealth, Halaxy, Clinicea, ClinicOffice, Semble, Plato Medical and JERA integrations are coming soon.
+Not on Nookal? Vascue also syncs both ways with Cliniko, and can connect to any other practice management system your clinic uses. Clinics without a practice management system can use the built-in Vascue calendar.
 
 Setup
 
@@ -117,7 +147,7 @@ Wendy L., Physiotherapist, Vibes X ATPE Physiotherapy & Sports Therapy Center
 
 ### Patient data, handled with care
 
-Self-hosted handling · ISO 27001 certified
+Vascue-managed handling · ISO 27001 certified
 
 [Security & privacy](/security)
 
@@ -125,17 +155,17 @@ Further reading
 
 ## Guides for Nookal clinics
 
--   ![Vascue for Cliniko and Nookal: AI WhatsApp Intake and Booking](/images/blog/cliniko-nookal-ai-alternatives-2026.png)
+-   ![AI Receptionist for Nookal Clinics: What Connects, What Stays in Nookal, and What to Ask](/images/blog/ai-receptionist-nookal-clinics.png)
     
-    Healthcare AI
+    Practice Operations
     
-    ### Vascue for Cliniko and Nookal: AI WhatsApp Intake and Booking
+    ### AI Receptionist for Nookal Clinics: What Connects, What Stays in Nookal, and What to Ask
     
-    Vascue adds WhatsApp intake and booking around Cliniko and Nookal. Cliniko is also the first connected source for Vascue's broader claims platform.
+    Nookal's built-in AI writes clinical notes, not replies to patients. How AI receptionists connect to Nookal, what two-way sync should really mean, and an 8-point checklist before you connect anything.
     
-    5 min read
+    8 min read
     
-    [Learn more](/blog/vascue-cliniko-nookal-integration)
+    [Learn more](/blog/ai-receptionist-nookal-clinics)
     
 -   ![Patient Journey Automation for Allied Health Clinics, End to End](/images/blog/end-to-end-patient-journey-automation-allied-health.png)
     

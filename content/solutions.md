@@ -6,14 +6,13 @@ canonical: "https://www.vascue.io/solutions"
 
 Solutions
 
-# Built around how your  
-practice actually runs
+# Find the right workflow for your care setting
 
 Same connected system, shaped to your world, from a single-room clinic to a multi-department hospital.
 
-Vascue is one connected system: an AI front desk that answers and books patients, and Vascue Claims, a separate product that prepares, files, tracks, and reconciles provider-side insurance claims. What changes from one setting to the next is where the load sits.
+Vascue is one connected system: Vascue Front Desk, which answers and books patients, and Vascue Claims, a separate product that prepares, files, tracks, and reconciles provider-side insurance claims. What changes from one setting to the next is where the load sits.
 
-[Physiotherapy clinics](/solutions/physiotherapy) lose treatment time to quotes, rebookings, and claim paperwork between sessions, so bookings flow into Cliniko, Nookal, or Jane and each visit becomes a filed claim. Our guide to [insurance claim automation for clinics](/blog/insurance-claim-automation-clinics-hospitals) follows one claim from claim material to reconciled outcome.
+[Physiotherapy clinics](/solutions/physiotherapy) lose treatment time to quotes, rebookings, and claim paperwork between sessions, so bookings flow into the practice management system the clinic already uses, such as Cliniko or Nookal, and each visit becomes a filed claim. Our guide to [insurance claim automation for clinics](/blog/insurance-claim-automation-clinics-hospitals) follows one claim from claim material to reconciled outcome.
 
 [Hospitals and departments](/solutions/hospitals) need triage at volume first and claims automation for the document-heavy departments next. See how a [Hong Kong radiology department](/customers/radiology-hong-kong) handles 150,000+ patient messages on that model.
 
@@ -25,7 +24,7 @@ Physiotherapy clinics
 
 ## Stay in the treatment room
 
-Live enquiries and bookings sync to Cliniko, Nookal, or Jane. Claims automation turns each visit into a filed, tracked, reconciled claim.
+Live enquiries and bookings sync to the practice management system you already use, such as Cliniko or Nookal. Claims automation turns each visit into a filed, tracked, reconciled claim.
 
 Explore
 
@@ -59,17 +58,17 @@ Further reading
 
 ## A guide for each setting
 
--   ![Vascue for Cliniko and Nookal: AI WhatsApp Intake and Booking](/images/blog/cliniko-nookal-ai-alternatives-2026.png)
+-   ![Cliniko WhatsApp Reminders and Booking: How the Integration Works](/images/blog/cliniko-nookal-ai-alternatives-2026.png)
     
     Healthcare AI
     
-    ### Vascue for Cliniko and Nookal: AI WhatsApp Intake and Booking
+    ### Cliniko WhatsApp Reminders and Booking: How the Integration Works
     
-    Vascue adds WhatsApp intake and booking around Cliniko and Nookal. Cliniko is also the first connected source for Vascue's broader claims platform.
+    How WhatsApp reminders, replies and bookings reach Cliniko with Vascue Front Desk: a worked example at a physio clinic, what changes in Cliniko at each step, setup and limits.
     
-    5 min read
+    6 min read
     
-    [Learn more](/blog/vascue-cliniko-nookal-integration)
+    [Learn more](/blog/cliniko-whatsapp-integration)
     
 -   ![Insurance Claim Automation for Clinics: From Claim Material to Reconciled Outcome](/images/blog/reduce-clinic-admin-workload-front-desk-ai.png)
     

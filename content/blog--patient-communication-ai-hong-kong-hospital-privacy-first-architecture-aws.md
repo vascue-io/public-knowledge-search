@@ -39,47 +39,47 @@ The volume this deployment absorbs would previously have required substantial ad
 
 [Book a demo](https://api.whatsapp.com/send/?phone=85293027422&text=Hi+Vascue%2C+I+would+like+to+see+a+demo&type=phone_number&app_absent=0) to see how Vascue's privacy-first architecture maps to your department's workflow.
 
-This article is part of the [AI Front Desk](/ai-front-desk) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Front Desk](/ai-front-desk) for an overview and a demo.
 
 Related reading
 
 ## Keep reading
 
--   ![Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show](/images/blog/patient-journey-analytics-clinic-front-desk.png)
+-   ![When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
     
     Practice Operations
     
-    ### Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show
+    ### When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails
     
-    Patient journey analytics for clinics: the front-desk metrics a practice-management system cannot show, how to calculate each one honestly, and how a practice manager can use them in a fifteen-minute weekly review.
-    
-    8 min read
-    
-    [Learn more](/blog/patient-journey-analytics-clinic-front-desk)
-    
--   ![What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads](/images/blog/what-is-healthcare-operations-automation.png)
-    
-    Healthcare Operations
-    
-    ### What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads
-    
-    Healthcare operations automation completes the admin work between a patient request and an operational outcome. How it differs from chatbots, RPA and a practice-management system, the five-step mechanism, and a four-part buyer checklist.
+    When an AI receptionist should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
     
     8 min read
     
-    [Learn more](/blog/what-is-healthcare-operations-automation)
+    [Learn more](/blog/ai-front-desk-human-handoff-approval-audit-trail)
     
--   ![Patient Journey Automation for Allied Health Clinics, End to End](/images/blog/end-to-end-patient-journey-automation-allied-health.png)
+-   ![Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic](/images/blog/cliniko-vs-front-desk-practice-management-australia.png)
+    
+    Practice Operations
+    
+    ### Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic
+    
+    Cliniko and Smartsoft's Front Desk compared for Australian allied health clinics: hosting, pricing, claiming (HICAPS, Tyro Health, Medicare, DVA), integrations, security and switching.
+    
+    8 min read
+    
+    [Learn more](/blog/cliniko-vs-front-desk-practice-management-australia)
+    
+-   ![Cliniko WhatsApp Reminders and Booking: How the Integration Works](/images/blog/cliniko-nookal-ai-alternatives-2026.png)
     
     Healthcare AI
     
-    ### Patient Journey Automation for Allied Health Clinics, End to End
+    ### Cliniko WhatsApp Reminders and Booking: How the Integration Works
     
-    Most clinic AI automates one slice of the journey. Vascue connects patient communication and booking, while a separate product, Vascue Claims, handles provider-side claims.
+    How WhatsApp reminders, replies and bookings reach Cliniko with Vascue Front Desk: a worked example at a physio clinic, what changes in Cliniko at each step, setup and limits.
     
     6 min read
     
-    [Learn more](/blog/end-to-end-patient-journey-automation-allied-health)
+    [Learn more](/blog/cliniko-whatsapp-integration)
     
 
-Part of the [AI Front Desk](/ai-front-desk) cluster[All articles →](/blog)
+[All articles →](/blog)

@@ -6,7 +6,7 @@ canonical: "https://www.vascue.io/resources"
 
 Resources
 
-# Useful proof. Practical answers.
+# Case studies, guides and security information
 
 Explore the people, workflows and safeguards behind Vascue, then go deeper into the healthcare operations topics that matter to your team.
 
@@ -44,7 +44,7 @@ From the blog
 
 Practice Operations
 
-### When Should an AI Front Desk Hand a Patient to Staff? Approval, Takeover and Audit Trails
+### When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails
 
 [Learn more](/blog/ai-front-desk-human-handoff-approval-audit-trail)
 

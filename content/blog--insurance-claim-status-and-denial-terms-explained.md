@@ -13,6 +13,21 @@ Vascue TeamSeptember 1, 20268 min read
 
 ![Insurance Claim Status and Denial Terms Explained for Clinic Billing Teams](/images/blog/insurance-claim-status-and-denial-terms-explained.png)
 
+**On this page**
+
+-   [Rejected or Denied: Which One Are You Looking At?](#article-section-1)
+-   [Statuses You See While a Claim Is Moving](#article-section-2)
+-   [What Does Awaiting Insurer Concurrence Mean?](#article-section-3)
+-   [What Is Claims Repricing?](#article-section-4)
+-   [What Does PR 31 Mean on a Remittance?](#article-section-5)
+-   [What Is a Member Pick Reject?](#article-section-6)
+-   [What Are Run-Out Claims?](#article-section-7)
+-   [Why Do Claims Get Denied for Verification?](#article-section-8)
+-   [Money Words: Shortfall, Reversal, Recoupment, Deductible, Co-Insurance](#article-section-9)
+-   [Singapore and Hong Kong: LOG, Pre-Authorisation, Deductible](#article-section-10)
+-   [A Triage Table for the Billing Desk](#article-section-11)
+-   [FAQ](#article-section-12)
+
 A claim rejection is a claim the insurer never adjudicated because it failed validation; a claim denial is a claim the insurer adjudicated and refused to pay. Almost every status word a clinic sees on an insurer or TPA portal is a variant of one of those two states, or a stop along the way to them. This glossary explains the terms billing teams search for most, from "awaiting insurer concurrence" to "PR 31", grouped by what they mean for the next action and the clock that is running.
 
 The terms come from different markets. Indian third-party administrators (TPAs) use "query raised" and "shortfall documents". US remittances carry X12 codes such as PR 31. Singapore's Integrated Shield Plans and Hong Kong's VHIS have their own vocabulary. Clinics that bill international insurers see all of them in one inbox; [our Hong Kong hospital deployment](/blog/patient-communication-ai-hong-kong-hospital-privacy-first-architecture-aws) sits in exactly that mix on the communication side.
@@ -93,115 +108,18 @@ Hong Kong's VHIS uses deductible and co-insurance as defined above; pre-authoris
 
 ## A Triage Table for the Billing Desk
 
-Status or code
-
-Stage
-
-Final?
-
-Next action
-
-Clock
-
-Received / intimated
-
-Pre-adjudication
-
-No
-
-None; note the date
-
-Insurer turnaround
-
-Query raised / RFI
-
-Pre-decision
-
-No
-
-Answer with the exact document requested
-
-Often 24 hours to 10 working days
-
-Shortfall documents (India)
-
-Pre-decision
-
-No
-
-Supply documents
-
-10 working days (Medi Assist)
-
-Member pick reject
-
-Rejection
-
-No
-
-Fix demographics, resubmit
-
-Filing deadline keeps running
-
-PR 31
-
-Denial, patient responsibility
-
-Yes, unless corrected
-
-Verify member details, resubmit or bill patient
-
-Payer appeal window
-
-Awaiting insurer concurrence
-
-Recommended repudiation
-
-Not yet
-
-Contest with the TPA before insurer sign-off
-
-Until concurrence
-
-Repudiated / denied
-
-Adjudicated
-
-Yes
-
-Appeal with evidence
-
-Payer appeal window
-
-Repriced
-
-Adjudicated
-
-Yes
-
-Compare allowed amount to contract, dispute variance
-
-Contract dispute window
-
-Run-out claim
-
-Prior plan year
-
-Cut-off applies
-
-File before the run-out date
-
-90 days typical
-
-Settled
-
-Paid
-
-Yes
-
-Reconcile line by line; watch for recoupment
-
-Dispute window per payer
+| Status or code | Stage | Final? | Next action | Clock |
+| --- | --- | --- | --- | --- |
+| Received / intimated | Pre-adjudication | No | None; note the date | Insurer turnaround |
+| Query raised / RFI | Pre-decision | No | Answer with the exact document requested | Often 24 hours to 10 working days |
+| Shortfall documents (India) | Pre-decision | No | Supply documents | 10 working days (Medi Assist) |
+| Member pick reject | Rejection | No | Fix demographics, resubmit | Filing deadline keeps running |
+| PR 31 | Denial, patient responsibility | Yes, unless corrected | Verify member details, resubmit or bill patient | Payer appeal window |
+| Awaiting insurer concurrence | Recommended repudiation | Not yet | Contest with the TPA before insurer sign-off | Until concurrence |
+| Repudiated / denied | Adjudicated | Yes | Appeal with evidence | Payer appeal window |
+| Repriced | Adjudicated | Yes | Compare allowed amount to contract, dispute variance | Contract dispute window |
+| Run-out claim | Prior plan year | Cut-off applies | File before the run-out date | 90 days typical |
+| Settled | Paid | Yes | Reconcile line by line; watch for recoupment | Dispute window per payer |
 
 ## FAQ
 
@@ -215,7 +133,7 @@ Dispute window per payer
 
 [Contact Vascue](/contact-us) to map your payers' status vocabulary onto one triage queue, without sending patient data through the public site.
 
-This article is part of the [Vascue Claims](/claims) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Claims](/claims) for an overview and a demo.
 
 Related reading
 
@@ -258,4 +176,4 @@ Related reading
     [Learn more](/blog/insurance-claim-automation-clinics-hospitals)
     
 
-Part of the [Vascue Claims](/claims) cluster[All articles →](/blog)
+[All articles →](/blog)

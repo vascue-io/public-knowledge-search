@@ -1,6 +1,6 @@
 ---
 title: "Billing, Payments and Insurance Claims for a Small Allied Health Clinic in Australia: The Simple Setup"
-description: "The four billing rails a small Australian allied health clinic needs, what HICAPS, Tyro Health, Square and Stripe charge, and how to route them."
+description: "Which payment terminal and health fund claiming a small Australian allied health clinic needs: HICAPS and Tyro Health fees, Medicare, DVA and NDIS."
 image: "https://www.vascue.io/images/blog/small-allied-health-clinic-billing-payments-claims-setup-australia.png"
 canonical: "https://www.vascue.io/blog/small-allied-health-clinic-billing-payments-claims-setup-australia"
 ---
@@ -13,59 +13,33 @@ Vascue TeamAugust 28, 20269 min read
 
 ![Billing, Payments and Insurance Claims for a Small Allied Health Clinic in Australia: The Simple Setup](/images/blog/small-allied-health-clinic-billing-payments-claims-setup-australia.png)
 
+**On this page**
+
+-   [What Are the Payment Rails a Small Clinic Actually Needs?](#article-section-1)
+-   [Card Payments: What Do the Terminals Charge?](#article-section-2)
+-   [Private Health Claiming on the Spot: HICAPS or Tyro Health?](#article-section-3)
+-   [Medicare: Chronic Condition Management Plans](#article-section-4)
+-   [DVA](#article-section-5)
+-   [NDIS](#article-section-6)
+-   [Workers' Compensation: State by State](#article-section-7)
+-   [Which Payment Systems Support Multiple Providers in One Clinic?](#article-section-8)
+-   [The Simple Setup](#article-section-9)
+-   [What to Look for in Billing and Payment Processing for an Allied Health Practice](#article-section-10)
+-   [FAQ](#article-section-11)
+
 A small allied health clinic in Australia needs four billing rails: card payments at the desk, on-the-spot private health claiming, Medicare and DVA claiming, and invoicing for NDIS and workers' compensation, and the simplest setup routes all four through the practice-management system so every payment lands against an invoice. Most clinics that feel billing is complicated are running those rails through four disconnected tools and reconciling by eye. The fix is less about which terminal to buy and more about making the PMS the place every payment is recorded.
 
 This guide covers what each rail is, what the main providers charged when we checked their published pricing on 21 August 2026, and a setup a one-to-five practitioner clinic can run without a bookkeeper on site. Fees and MBS figures change; confirm every number on the provider's page before relying on it.
 
 ## What Are the Payment Rails a Small Clinic Actually Needs?
 
-Rail
-
-Who pays
-
-How it reaches you
-
-Typical tool
-
-Card payments
-
-Patient
-
-EFTPOS terminal or online link
-
-Tyro, Square, Stripe, HICAPS terminal
-
-Private health claiming
-
-Health fund, gap from patient
-
-On-the-spot claim at the desk
-
-HICAPS terminal, Tyro Health (HealthPoint, no terminal)
-
-Medicare and DVA
-
-Government
-
-Bulk bill or patient claim, or DVA claim
-
-Medicare Easyclaim (terminal) or Tyro Health online
-
-NDIS
-
-Participant, plan manager or NDIA
-
-Invoice or payment request
-
-PMS invoice, myplace provider portal, plan manager
-
-Workers' compensation
-
-State scheme insurer
-
-Invoice per scheme rules
-
-PMS invoice to the insurer or scheme portal
+| Rail | Who pays | How it reaches you | Typical tool |
+| --- | --- | --- | --- |
+| Card payments | Patient | EFTPOS terminal or online link | Tyro, Square, Stripe, HICAPS terminal |
+| Private health claiming | Health fund, gap from patient | On-the-spot claim at the desk | HICAPS terminal, Tyro Health (HealthPoint, no terminal) |
+| Medicare and DVA | Government | Bulk bill or patient claim, or DVA claim | Medicare Easyclaim (terminal) or Tyro Health online |
+| NDIS | Participant, plan manager or NDIA | Invoice or payment request | PMS invoice, myplace provider portal, plan manager |
+| Workers' compensation | State scheme insurer | Invoice per scheme rules | PMS invoice to the insurer or scheme portal |
 
 Every row ends in the PMS. If it does not, that row is where reconciliation breaks.
 
@@ -155,7 +129,7 @@ For a one-to-five practitioner clinic:
 
 [Contact Vascue](/contact-us) to map your clinic's four rails onto one reconciliation, without sending patient data through the public site.
 
-This article is part of the [Vascue Claims](/claims) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Claims](/claims) for an overview and a demo.
 
 Related reading
 
@@ -198,4 +172,4 @@ Related reading
     [Learn more](/blog/insurance-claim-automation-clinics-hospitals)
     
 
-Part of the [Vascue Claims](/claims) cluster[All articles →](/blog)
+[All articles →](/blog)

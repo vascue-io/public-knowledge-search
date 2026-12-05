@@ -8,149 +8,282 @@ Legal
 
 # Privacy Notice
 
-Last updated: July 26, 2026
+Last updated: December 4, 2026
 
-We, Vascue Limited (“Vascue”, “Company”, “we”, “us”, “our”) are the owners of the website www.vascue.io, the WhatsApp Assistant and AI Claims Assistance (collectively the “Platform”).
+## 1\. Who we are
 
-The WhatsApp Assistant is an AI-powered tool that automates patient interactions via WhatsApp, handling tasks like clinic introductions, appointment scheduling, service inquiries, and reminders, with multilingual support and integration with systems like Google Calendar.
+We are Vascue Limited (“Vascue”, “we”, “us”, “our”), a company incorporated in Hong Kong. We operate the website at [www.vascue.io](https://www.vascue.io) (and related pages such as our Trust Center) and provide Vascue products used by clinics, hospitals and healthcare groups.
 
-The AI Claims Assistant is a solution designed to automate insurance claim processes and managing complaints based on system data, aiming to reduce administrative workload and errors.
+Registered office:
 
-The Clinical Management System is a comprehensive system offering features like assessment logging with analytical charts, consultation note recording, diagnosis, prescription and billing management, dispensary inventory management, and access to patient records via the Electronic Health Record Sharing System.
+**Vascue Limited**  
+Unit 1104A, 11/F, Kai Tak Commercial Building  
+No. 317-319 Des Voeux Road Central  
+Hong Kong
 
-We respect data privacy rights and are committed to protecting personal data collected on this Platform. This privacy notice (“Privacy Notice”) sets forth how we collect, use and protect the personal data collected on this Platform.
+For privacy questions or to exercise your rights, email [privacy@vascue.io](mailto:privacy@vascue.io). For general enquiries, email [hello@vascue.io](mailto:hello@vascue.io) or call +852 9302 7422.
 
-PLEASE READ THIS PRIVACY NOTICE CAREFULLY. BY CLICKING ON THE CONSENT CHECK BOX, AND BY PROVIDING US PERSONAL DATA, YOU CONSENT TO OUR USE OF YOUR PERSONAL DATA IN ACCORDANCE WITH THE TERMS OF THIS PRIVACY NOTICE. IF YOU DO NOT AGREE TO THIS PRIVACY NOTICE, YOU MAY WITHDRAW YOUR CONSENT OR ALTERNATIVELY CHOOSE NOT TO PROVIDE YOUR PERSONAL DATA ON THE PLATFORM. SUCH AN INTIMATION TO WITHDRAW YOUR CONSENT CAN BE PROVIDED BY EMAIL at [privacy@vascue.io](mailto:privacy@vascue.io).
+## 2\. What this notice covers
 
-IF YOU ARE ACCESSING THE PLATFORM ON BEHALF OF A THIRD PARTY, YOU REPRESENT THAT YOU HAVE THE AUTHORITY TO BIND SUCH THIRD-PARTY TO THE TERMS AND CONDITIONS OF THIS PRIVACY NOTICE AND, IN SUCH AN EVENT YOUR USE OF THE PLATFORM SHALL REFER TO USE BY SUCH THIRD PARTY. IF YOU DO NOT HAVE SUCH AN AUTHORITY (TO PROVIDE ANY PERSONAL DATA OF A THIRD PARTY) OR DO NOT AGREE TO THE TERMS OF THIS PRIVACY NOTICE, THEN YOU SHOULD REFRAIN FROM USING THE PLATFORM.
+This Privacy Notice explains how we collect, use, store, disclose and otherwise handle personal data in connection with:
 
-This Privacy Notice is an electronic record in the form of an electronic contract being compliant and construed in accordance with data protection laws of the applicable jurisdictions.
+-   our marketing website, contact and demo forms, cookie and analytics tools, and related online content;
+-   clinic and staff accounts, billing, and support for Vascue products; and
+-   personal data that we process when a clinic or hospital uses those products, including messages and related records about patients and enquirers.
 
-## Definitions
+It is a public notice, written primarily under Hong Kong’s Personal Data (Privacy) Ordinance (the “PDPO”). Other laws may also apply, as described in section 17.
 
--   User/s, you, your shall mean and include individuals who visit, access, and/ or use the Platform.
--   Customer shall mean and include persons, companies, and entities who have purchased/ subscribed to our services.
+This notice is not a consent form, not a business associate agreement, and not a data processing agreement. A required, unticked checkbox on a contact form, or a cookie banner choice, records your agreement to our handling of *that* website enquiry or *those* optional cookies. It is not the legal basis on which we process patient data for a clinic.
 
-## Personal Data Collected
+If you use or buy Vascue products on behalf of a clinic, hospital or other organisation, our [Terms of Service](/terms-of-service) apply to the website, and a Master Subscription Agreement plus an Order Form (and, where used, a data processing agreement) govern the paid service. Those documents prevail over this notice if there is a conflict about the paid service, except where data protection law gives an individual a right that cannot be contracted away.
 
-For the purpose of this Privacy Notice, Personal Data means any information that can be used to personally identify a person, including but not limited to, as first and last name, home address, billing address, or other physical address, email address and contact number.
+## 3\. Our products
 
-We may collect your Personal Data in the following ways:
+Vascue provides operational software for healthcare providers. The current products include:
 
--   Personal Data collected on the Platform: When you sign up or create an account on our Platform, we may collect certain Personal Data, including your first name, last name, email address, phone number, address, city, state, province, postal code and usage data.
--   Personal Data collected when you contact us: When you contact us through our Website, write to us on our email address/ WhatsApp, or schedule a Demo of our Platform, we may collect your Personal Data, including name, phone number, email address and any other information that you provide us.
--   Payment information: You may elect to pay for the services through our Platform, we may collect certain information such as name and email address to process your request. You will be required to provide certain payment information directly to our payment processing partners, including but not limited to your name, credit/debit card information. We do not access, store or collect your credit/debit card information.
--   Personal Data collected for recruitment purposes: We may collect Personal Data from job applicants when they apply for a job at Vascue through the careers page on our website.
--   Usage Data: Usage Data may be collected automatically when using the Platform and may include information such as your device’s Internet Protocol address (e.g. IP address), browser type, browser version, the pages of our Platform that you visit, the time and date of Your visit, the time spent on those pages, unique device identifiers and other diagnostic data.
--   Information from Third Party Social Media Service Providers: We may also collect, store and use your Personal Data when you access social media pages operated by us on Google, Meta, X, and/or LinkedIn.
--   Protected Health Information received from Customer(s): For the purpose of this Privacy Notice, Protected Health Information or “PHI” shall mean individually identifiable health information that is:
-    -   Transmitted by electronic media;
-    -   Maintained in electronic media; or
-    -   Transmitted or maintained in any other form or medium.
+-   **Vascue Front Desk** — an AI-assisted clinic assistant that works on WhatsApp. It can handle enquiries, quotes, booking and booking changes, reminders and follow-ups, a staff inbox with takeover, and a ticket board. It can sync bookings with practice systems the clinic already uses (today, Cliniko and Nookal) or with a built-in Vascue calendar. Unless an Order Form says otherwise, Front Desk does not answer telephone calls or send SMS.
+-   **Vascue Insights** — analytics across clinic operations, including the ability to ask a question and receive the answer as a table or chart. It is included on some plans and available as an add-on on others.
+-   **Vascue Claims** — tools to reduce manual work and show clearer status on insurance claims. Drafts and checks may be prepared in the product, but clinic staff review and authorise submissions.
+-   **Document reading (OCR)** — reads referral letters, PDFs and scans, including handwriting and imaging letters, to support the products above. It is an add-on on some plans and included on others.
+-   **Other Vascue modules** — additional products or integrations that a clinic may subscribe to under an Order Form, as described on our website or in that Order Form.
 
-We do not intend to collect, use, store, access Protected Health Information in any manner. We may on a limited and case to case basis and/or solely at the discretion of the Customer, be provided access to your Protected Health Information. Such PHI will be governed by the business associate agreement.
+The products are operational assistance tools. They are not a medical device, are not a substitute for clinical judgement, and do not provide medical advice, diagnosis, prescription or treatment. We do not offer, and this notice does not describe, a clinical management system for diagnosis or prescribing, or access to Hong Kong’s Electronic Health Record Sharing System (eHRSS), unless a future Order Form expressly includes such a capability.
 
-## Tracking Technologies and Cookies
+More detail on security architecture is on our [Security](/security) page and in the [Trust Center](https://trustcenter.vascue.io/).
 
-We use Cookies and similar tracking technologies to track the activity on our Platform and store certain information. Tracking technologies used are beacons, tags, and scripts to collect and track information and to improve and analyze our Platform. The technologies We use may include:
+## 4\. Who is responsible for personal data
 
--   Cookies or Browser Cookies. A cookie is a small file placed on your device. You can instruct your browser to refuse all Cookies or to indicate when a Cookie is being sent. However, if you do not accept Cookies, you may not be able to use some parts of our Platform. Unless you have adjusted your browser setting so that it will refuse Cookies, our Platform may use Cookies.
--   Web Beacons. Certain sections of our Platform and our emails may contain small electronic files known as web beacons (also referred to as clear gifs, pixel tags, and single-pixel gifs) that permit Vascue, for example, to count users who have visited those pages or opened an email and for other related website statistics (for example, recording the popularity of a certain section and verifying system and server integrity).
+We distinguish two situations, because the roles are different.
 
-Cookies can be “Persistent” or “Session” Cookies. Persistent Cookies remain on your personal computer or mobile device when you go offline, while Session Cookies are deleted as soon as you close your web browser. We use both Session and Persistent Cookies for the purposes set out below:
+**Website, marketing, accounts and billing.** When you visit our website, submit a contact or demo request, apply for a role, or hold a staff or billing account with us, Vascue is typically the organisation that decides why and how that personal data is used (the “data user” under the PDPO, and the “controller” under laws that use that term). We handle that data as described in this notice.
 
--   Strictly Necessary Cookies. Set by us and required for the Platform to function, including security, load balancing, and remembering your cookie choices. These cannot be switched off.
--   Analytics Cookies (Google Analytics). Set by Google Analytics, a service provided by Google LLC, to help us understand how visitors use the Platform (such as pages visited, approximate location, and device type) so we can improve it. IP addresses are anonymized. These load only if you grant the “Analytics” category in our cookie banner.
--   Marketing Cookies (Meta Pixel, LinkedIn Insight Tag). Set by the Meta Pixel, a service provided by Meta Platforms, Inc., and the LinkedIn Insight Tag, a service provided by LinkedIn Corporation, to measure the effectiveness of our advertising on Meta services (such as Facebook and Instagram) and on LinkedIn, and to build audiences for our advertisements. When granted, information about your visit (such as pages viewed and actions taken) is shared with Meta and LinkedIn, which may combine it with information they hold about you as described in their own privacy policies. These load only if you grant the “Marketing” category in our cookie banner.
+**Clinic and patient data in the products (Customer Data).** When a clinic, hospital or healthcare group (a “Customer”) uses Vascue products, that Customer decides why patient, enquirer and clinic-operations data are collected and how they are used. The Customer is typically the data user or controller. Vascue typically acts as the Customer’s service provider or processor: we handle that data on the Customer’s instructions to provide the subscribed products, and not for our own unrelated purposes.
 
-You can change or withdraw your cookie consent at any time via the “Consent Preferences” link in the footer of the Platform. Withdrawing consent stops the relevant technologies from collecting further data about your activity on the Platform, and does not affect your ability to use the Platform.
+That processor role applies whether the clinic is in Hong Kong or elsewhere. The Customer remains responsible for its own privacy notices to patients, for any consents or other lawful bases it needs (including WhatsApp and other messaging-platform rules), and for requests from its patients, except to the extent we must handle a request ourselves under applicable law.
 
-## Accuracy of information
+We may still handle limited account, billing, security, fraud-prevention and product-operations data relating to a Customer and its staff as an independent data user or controller, as described in this notice.
 
-The User undertakes that he shall be solely responsible for the accuracy, correctness, or truthfulness of the Personal Data shared with us whether of its own or any third party. In the event the User is sharing any Personal Data on behalf of a third person, the User represents and warrants that he has the necessary authority to share such Personal Data with the Company, obtained a written consent from such third party and the Company shall not be responsible for verifying the same. The User understands and acknowledges that such Personal Data shall be subject to the terms and conditions of this Privacy Notice.
+## 5\. Personal data we collect
 
-## Use of Your Personal Data
+“Personal data” means information that relates to an identified or identifiable individual. What we collect depends on how you interact with us.
 
--   to inform you about our services and to respond to your requests;
--   for the creation or development of business intelligence or data analytics in relation to the services provided by us;
--   to process transactions with you;
--   to provide you with a better experience when you access our Platform and to improve the services;
--   to process job applications (if you apply for a position with our organization);
--   to provide, maintain and manage our Platform;
--   to manage your account;
--   to manage our relationship with you;
--   to communicate with you;
--   to send you e-mail newsletters;
--   for internal record keeping;
--   and to comply with our legal or statutory obligations.
+### 5.1 Website visitors
 
-## Disclosures
+When you browse our website, we may collect technical and usage information such as IP address, browser and device type, pages viewed, dates and times, referring URL, approximate location derived from IP address, and diagnostic data. Some of this is collected through cookies and similar technologies, as described in section 10.
 
-We do not sell, rent, share, distribute, lease or otherwise provide your Personal Data to third parties, without your prior consent. Keeping this in mind, we may disclose your Personal Data in the following cases:
+### 5.2 Enquiries, demos and other contact
 
--   Affiliates: We may provide your Personal Data to our affiliates to enable them to improve the offerings, provide feedback and respond to their queries.
--   Service Providers: We may share your Personal Data with the service providers who work with us in connection with operating the Platform and/ or providing the offerings. All such service providers are subject to stringent confidentiality restrictions consistent with this Privacy Notice.
--   Merger or Acquisition: We may transfer your Personal Data if we are acquired by another entity, or if we merge with another company or transfer a part of our business, including the Platform, to a third party. Any such third party or resultant entity that receives your Personal Data shall have the right to continue to use your Personal Data in line with the purposes set out herein. In the event of such a sale or transfer, we may notify you.
--   Legal and Regulatory Authorities: We may disclose your Personal Data in order to comply with our legal obligations/ court orders/ requests by Govt. authorities.
+When you contact us through our website, email, WhatsApp or a booking link, we collect the information you give us, which typically includes name, company, email address, phone number, and the content of your message. Our contact form asks you to confirm that we may store and process the personal data you submit, in line with this notice. That confirmation relates to your enquiry, not to patient data.
 
-## Data Retention
+### 5.3 Customer and staff accounts
 
-We will retain User’s Personal Data as long as it is required to be retained for the purpose of provision of the services. We may also retain and use User’s Personal Data as necessary to comply with our legal obligations, resolve disputes, and enforce our agreements.
+If a Customer or its staff is given access to Vascue products, we may collect names, job titles, professional contact details, login credentials, role and permission settings, usage and audit logs, support communications, and configuration information about the clinic (for example locations, opening hours, fee schedules and workflow rules).
 
-## Security
+### 5.4 Billing and payments
 
-Your Personal Data is securely stored on trusted third-party cloud infrastructure. We are compliant with ISO 27001 standards. We have implemented robust safeguards, including encryption techniques, to help protect your data. While we maintain strong firewalls and advanced security measures, it’s important to note that no system is entirely immune to risks. In the unlikely event of unauthorized access, virus attacks, or technical issues, we are committed to taking prompt and appropriate action to mitigate any impact and ensure continued data protection.
+We may collect names, billing contacts, clinic or company details, invoices, payment status, and related correspondence. If you pay by card, payment details such as card numbers are provided directly to our payment-processing partners. Vascue does not access, store or collect your full credit or debit card details.
 
-## Your Rights
+### 5.5 Recruitment
 
-You have the right to access Personal Data in our possession, right to have us rectify or modify any such Personal Data, right to have us erase/delete your Personal Data, right to restrict us from processing such Personal Data, right to object to our use of Personal Data, withdraw consent at any time where we are relying on consent to process Personal Data. Depending on the nature of the request, we may ask you to complete a Personal Data request form or seek certain details to verify the request. All requests for Personal Data will be handled within a reasonable period of time. If you would like to exercise ANY of these rights, please contact us at [privacy@vascue.io](mailto:privacy@vascue.io).
+If you apply for a role at Vascue, we collect the information you submit (for example your CV, contact details and application correspondence) so we can consider your application.
 
-## Hong Kong Legal Compliance
+### 5.6 Social media pages
 
-As Vascue operates in Hong Kong, we comply with the Personal Data (Privacy) Ordinance (“PDPO”). In accordance with the PDPO, we ensure:
+If you interact with pages we operate on third-party platforms (for example LinkedIn, Facebook, Instagram, or other channels we may use), those platforms also collect data under their own policies. We may receive information that you make available to us there, or that the platform provides to a page administrator.
 
--   Collection of personal data is done for lawful purposes directly related to our functions and activities
--   Collection of data is necessary, adequate, and not excessive for those purposes
--   You are informed of the purpose for which the data is collected and how it will be used
--   All practicable steps are taken to ensure personal data is accurate and not kept longer than necessary
--   Personal data is only used for the purpose for which the data is collected or for a directly related purpose
--   All practicable steps are taken to ensure personal data is protected against unauthorized or accidental access, processing, erasure, loss or use.
+### 5.7 Customer Data processed for clinics, including patients and enquirers
 
-## Your Rights Under PDPO
+When a Customer uses the products, we process the personal data they and their users put into the service, or that is generated in providing it. Depending on the subscribed products and integrations, this may include:
 
-Under the PDPO, you have the following rights regarding your personal data:
+-   names, phone numbers and other identifiers of patients or people who enquire;
+-   WhatsApp and other message content, including quotes, booking requests, reminders, follow-ups and staff replies;
+-   appointment, attendance and routing information;
+-   referral letters, PDFs, scans and other documents uploaded or captured for document reading;
+-   information needed to prepare or track insurance claims, where Vascue Claims is used;
+-   records created in Insights or other modules; and
+-   identifiers and records synced with the Customer’s practice management system or the built-in Vascue calendar.
 
--   Right to be Informed: To receive information about how we collect and use your personal data, whether providing data is obligatory or voluntary, and potential recipients of your data.
--   Right of Access: To request access to your personal data that we hold.
--   Right of Correction: To request correction of inaccurate personal data.
--   Right to withdraw Consent: To withdraw any consent previously given for processing your personal data.
--   Right to Opt-Out: To opt out of direct marketing communications.
--   Right to Data Erasure: To have your personal data erased when no longer required for the purpose for which it was collected.
+This may include health-related or other sensitive information, because the products are used in clinic operations. HIPAA terms such as “protected health information” apply only where a Customer arrangement involves United States protected health information and a business associate agreement (see section 17).
 
-To exercise any of these rights, please contact us at [privacy@vascue.io](mailto:privacy@vascue.io).
+We do not sell patient or customer data, and we do not train shared models on it.
 
-## Choice and Opt-Out
+## 6\. How we use personal data, and why
 
-We may send you communications including but not limited to (a) notices about your use of our Platform and services, including those concerning violations of use, (b) updates, (c) promotional information regarding our services, and (d) newsletters. You may opt out of receiving promotional emails and newsletters from us by following the unsubscribe instructions provided in those emails. Alternatively, you can opt out, at any time, by writing to us at [privacy@vascue.io](mailto:privacy@vascue.io) with your specific request.
+Hong Kong’s PDPO is organised around purpose, notice and use, rather than a single “consent checkbox” model. We use personal data only for the purposes for which it was collected or a directly related purpose, or as otherwise permitted or required by law.
 
-## Governing laws
+**For website visitors and people who contact us,** we use personal data to:
 
-This Privacy Notice shall in all respects be governed by and construed and enforced in accordance with the laws of Hong Kong shall have exclusive jurisdiction to adjudicate any subject matter under this Privacy Notice.
+-   operate, secure and improve the website;
+-   respond to enquiries and demo requests, and follow up where appropriate;
+-   understand how the website is used, where you have granted the relevant cookie category or where a tool operates as described in section 10;
+-   send promotional messages or newsletters only where you have consented, including by indicating no objection as the PDPO allows, with an opt-out at any time (section 18); and
+-   meet legal, accounting and security obligations.
 
-## Links to other Websites
+**For Customers and their staff,** we use personal data to:
 
-Our Platform may contain links to other websites/platforms/applications of your interest. Please note that we do not have any control over such other websites/platforms/applications, and you will be accessing these websites/platforms/applications at your own risk. Therefore, we cannot be responsible for the protection and privacy of any information which you provide whilst visiting such websites/platforms/applications and those are not governed by this Privacy Notice. You should exercise caution and look at the privacy policy/ notice applicable to such websites/platforms/applications.
+-   create and administer accounts, roles and access;
+-   provide, maintain, support and secure the subscribed products;
+-   bill and collect fees, and keep tax and accounting records;
+-   communicate about the service, including operational notices; and
+-   improve reliability, security and features, including through anonymised or aggregated data, as described in section 8.
 
-## Children’s Privacy
+**For Customer Data, including patient and enquirer data,** we use the data to provide the products the Customer has subscribed to, on that Customer’s instructions: for example, to reply to a WhatsApp enquiry, prepare a quote, book or remind, display tickets and inboxes, run Insights, read a document the clinic has provided, or prepare a claims draft for staff review. We also use it as needed to secure the service, prevent abuse, and comply with law.
 
-Our Platform is not meant for individuals under the age of 18. We do not knowingly collect Personal Data from anyone under the age of 18. If you are a parent or guardian and you are aware that your child has provided us with Personal Data, please contact us. If we become aware that we have collected Personal Data from anyone under the age of 18 without verification of parental consent, we take steps to remove that information from our servers.
+We do not treat a website consent checkbox as the main basis for processing patient data. The Customer is responsible for having a lawful basis and giving any notices its patients require. Where a law that applies to us requires consent for a specific activity (for example certain website cookies or direct marketing), we will ask for it in that context.
 
-If we need to rely on consent as a legal basis for processing your information and your country requires consent from a parent, we may require your parent’s consent before we collect and use that information.
+You do not have to give us personal data, but if you do not, we may be unable to respond to an enquiry, operate an account, or provide a feature that depends on that data. For patients, the Customer decides what is needed to deliver care and administration.
 
-## Changes To This Privacy Notice
+## 7\. Accuracy
 
-Please revisit this page periodically to stay aware of any changes to this Privacy Notice, which we may update from time to time. If we modify this Privacy Notice, we will make it available through the Platform and indicate the date of the latest revision. If such modifications materially alter your rights or obligations hereunder, we will make reasonable efforts to notify you of the change via email or through our Platform.
+Please provide accurate information when you deal with us. If you give us personal data about another person (for example a colleague), you should have the authority to do so and should ensure that person is aware of this notice where appropriate.
 
-## Contact Us
+Clinics that load or send patient information through the products are responsible for the accuracy of that information and for having the right to provide it to us for the purposes of the service. The clinic must still meet the legal and professional requirements that apply to it, including messaging-platform rules.
 
-If you have any questions or concerns regarding this Privacy Notice, or to exercise your rights, please contact us at [privacy@vascue.io](mailto:privacy@vascue.io).
+## 8\. Anonymised and aggregated data
+
+We may use anonymised or aggregated data derived from use of the website or the products to operate, secure and improve our services, including reliability, security and feature development, provided the data will not reasonably identify a Customer, its staff, or any individual. We do not sell identifiable patient data, and we do not train shared models on customer or patient data.
+
+A Customer may opt out of the use of its data for product improvement (other than security, fraud prevention and service operation) by writing to us. That option is also reflected in our Master Subscription Agreement.
+
+## 9\. Children
+
+Our marketing website, sales communications and staff accounts are directed at clinics, hospitals and their adult personnel. They are not directed at children, and we do not knowingly collect personal data from children through the marketing website. If you believe a child has submitted personal data to us via the website, please contact [privacy@vascue.io](mailto:privacy@vascue.io) and we will take appropriate steps.
+
+Separately, Customers may treat children and young people as patients or family members. In that case we process personal data about those individuals only as instructed by the Customer, to provide the subscribed products for the Customer’s paediatric or family practice. We do not use that data to market our products to children. The Customer is responsible for any notices, parental or guardian involvement, and other steps that apply to its treatment of minors.
+
+## 10\. Cookies and similar technologies
+
+Our marketing website uses cookies and similar technologies, and shows a cookie banner: “We use cookies to run this site, analyze traffic, and improve your experience,” with options to customise, reject all, or accept all. You can change or withdraw optional cookie consent at any time through the “Consent Preferences” link in the website footer. Strictly necessary cookies cannot be switched off if you want the site to function normally. They are used for purposes such as security, load balancing, and remembering your cookie choices.
+
+We use both session cookies (which expire when you close your browser) and persistent cookies (which remain until they expire or you delete them). Some emails or pages may also use pixels or beacons to tell us whether a page was visited or a message was opened.
+
+The optional categories are as follows:
+
+-   **Analytics (Google Analytics).** Google Analytics, a service provided by Google LLC, helps us understand how visitors use the site (for example pages visited, approximate location, and device type) so we can improve it. Our configuration anonymises IP addresses. These technologies are intended to load only if you grant the “Analytics” category in the cookie banner.
+-   **Marketing (Meta Pixel, LinkedIn Insight Tag).** The Meta Pixel (Meta Platforms, Inc.) and the LinkedIn Insight Tag (LinkedIn Corporation) help us measure the effectiveness of our advertising on Meta services (such as Facebook and Instagram) and on LinkedIn, and to build audiences for our advertisements. When granted, information about your visit (such as pages viewed and actions taken) may be shared with Meta and LinkedIn, which may combine it with information they hold about you, as described in their own privacy policies. These technologies are intended to load only if you grant the “Marketing” category in the cookie banner.
+
+**Cloudflare Web Analytics.** Our website pages also load a small analytics script from Cloudflare, Inc. (static.cloudflareinsights.com) that measures aggregate traffic and page performance, such as page views, referrers and load times. Cloudflare describes this tool as privacy-first and as not using cookies or local storage to identify visitors, but it is still a traffic-analysis technology.
+
+Withdrawing optional cookie consent stops the relevant technologies from collecting further data about your activity on the site. It does not prevent you from using the site, though some measurement or advertising features will not run. You can also use browser controls to block or delete cookies; if you block strictly necessary cookies, parts of the site may not work.
+
+Our products, once a Customer is using them, may also use technical cookies or similar storage that are needed to keep a staff user signed in and to operate the application. Those are service cookies, not marketing-site advertising cookies.
+
+## 11\. Sharing personal data
+
+We do not sell personal data. We may share it in the following situations:
+
+-   **Service providers (processors and vendors).** We use companies that help us host, secure, operate, communicate, analyse and support our website and products. That currently includes hosting on Amazon Web Services (AWS), AI model inference on Microsoft Azure and, on the marketing site, Cloudflare (including the analytics script described above). A Customer-facing list of approved subprocessors is published in our [Trust Center](https://trustcenter.vascue.io/subprocessors). Other vendors may be identified in a data processing agreement or an Order Form. We require providers to handle personal data with appropriate confidentiality and security, and only as needed to provide their services to us.
+-   **Messaging and practice systems the Customer uses.** To provide Front Desk and related products, message content and related data are transmitted through WhatsApp and Meta’s platforms, and may be synced with the Customer’s practice management system or other systems the Customer asks us to connect. Those platforms and systems process data under their own terms and policies, and under the Customer’s arrangements with them.
+-   **The Customer and its authorised staff.** Patient and clinic data in the products are available to the Customer that engaged us, and to the users that Customer authorises.
+-   **Affiliates.** We may share personal data with Vascue affiliates where needed to provide or support the service, or as a future contracting entity in a particular country, subject to this notice and any agreement with the Customer.
+-   **Professional advisers and transactions.** We may share personal data with lawyers, auditors or other advisers who are bound to confidentiality, or with a counterparty if we negotiate or complete a merger, acquisition, financing or transfer of business, in which case we will take appropriate steps to protect the data and will notify affected Customers where we are required or it is practicable to do so.
+-   **Legal and safety reasons.** We may disclose personal data if required by law, a court or a competent authority, or if we reasonably believe disclosure is necessary to protect the rights, safety or security of Vascue, a Customer, a patient, or the public.
+
+## 12\. Where personal data is processed
+
+Personal data in the products is currently hosted on Vascue-managed infrastructure in Amazon Web Services’ (AWS) Hong Kong region, unless an Order Form provides for hospital-hosted, local, or another arrangement (hospital-hosted or local hosting is offered on Front Desk Enterprise where agreed). Data may also be processed by approved subprocessors, including for support, security, messaging and AI model inference (on Enterprise, after identifiers are masked), as described on our [Security](/security) page.
+
+Where a Customer needs a written commitment on hosting location, it is recorded in its data processing agreement or Order Form. We will update this notice and our Trust Center if our default hosting region changes.
+
+Information you submit on the marketing website may be processed by our website, form, email, analytics and advertising providers, which may be located outside Hong Kong.
+
+Where personal data is transferred out of the jurisdiction in which it was collected, we take practicable steps appropriate to the context, including contractual arrangements with Customers and vendors, and, where required, a data processing agreement or country addendum.
+
+## 13\. How long we keep personal data
+
+We keep personal data only as long as needed for the purposes described in this notice, or as required to meet legal, tax, accounting or dispute-resolution duties, and then we delete it or irreversibly anonymise it, subject to backup cycles.
+
+**Customer Data in the products (including patient and enquirer data).** We process this data for the life of the Customer’s subscription, on the Customer’s instructions. When the subscription ends, or earlier on the Customer’s written request, we will make Customer Data reasonably available for export for 30 days, and will then delete or irreversibly anonymise identifiable Customer Data from production systems within a further 30 days, except for: (a) data we are required by law to retain; (b) routine backups, which are overwritten in the ordinary backup cycle; and (c) anonymised or aggregated data retained under section 8. A different period may be agreed in an Order Form or data processing agreement.
+
+**Account and billing records that Vascue holds as an independent data user.** We keep these while the account is active and thereafter for so long as reasonably necessary for tax, accounting, legal and dispute purposes.
+
+**Website enquiries and demo requests.** We keep these as needed to respond and to manage a prospective or ongoing relationship, and for a reasonable period afterwards.
+
+**Marketing communications data.** We keep marketing contact details until you unsubscribe or we decide to stop writing to you, and we then keep a limited record of the opt-out so that we can honour it.
+
+**Cookie and analytics data.** This is kept for the life of the relevant cookie or the retention period configured in the relevant tool.
+
+**Recruitment data.** We keep application data for the recruitment process and thereafter only as needed to manage the application and any related legal claims.
+
+## 14\. Security
+
+We implement practicable safeguards appropriate to the nature of the data, including encryption in transit and at rest, access controls, logging, and staff access on a need-to-know basis. Vascue Limited’s information security management system is certified to ISO/IEC 27001:2022; the certificate sets out the scope and is published on our website and in the Trust Center.
+
+For the products, raw patient data is processed on Vascue-managed infrastructure in AWS. AI replies are generated by models hosted on Microsoft Azure; under Microsoft’s terms, prompts and replies are not available to OpenAI and are not used to train models. On the Enterprise plan, direct identifiers are masked before content is passed to an AI model. We do not sell data or train shared models on it. Every Front Desk plan includes role-based access and audit logs; clinic staff can take over a conversation. Vascue Claims does not submit a claim until the Customer’s staff authorise it.
+
+No method of transmission or storage is completely secure. We will take appropriate steps if we become aware of a personal data breach. Where the incident affects Customer Data, we will notify the Customer without undue delay and, where feasible, within 72 hours of becoming aware, and will reasonably assist the Customer with its own notification duties, as described in our Master Subscription Agreement.
+
+More detail is on our [Security](/security) page and in the [Trust Center](https://trustcenter.vascue.io/).
+
+## 15\. Your rights, and how to make a request
+
+### 15.1 If you are a website visitor, enquiry contact, staff user or applicant
+
+You may ask us for access to personal data we hold about you, and to correct it if it is inaccurate. You may ask us to stop using your personal data for direct marketing. Where we rely on consent (for example optional cookies or certain marketing), you may withdraw that consent. You may also ask us to delete personal data we hold as an independent data user. We will consider deletion requests and will not keep personal data longer than necessary for the purpose for which it was collected, subject to legal retention duties (for example invoices we must keep for tax purposes, or a record of an opt-out).
+
+Hong Kong’s PDPO gives individuals a statutory right to be informed about our policies and practices, to request access, and to request correction. It does not copy every right found in the EU GDPR. If a law that applies to you confers additional rights, we will handle your request in line with that law (see section 17).
+
+To make a request, email [privacy@vascue.io](mailto:privacy@vascue.io). We may need to verify your identity and to ask for enough detail to locate the data. We will handle requests within a reasonable period, and within any time limit that applies by law. Account deletion is handled by email, not self-serve.
+
+### 15.2 If you are a patient or a person who contacted a clinic
+
+Please contact the clinic or hospital that you dealt with. That organisation is typically the data user or controller, and it is usually the right place to ask for access, correction, deletion, or information about how your data is used, including in WhatsApp threads handled with Vascue’s help.
+
+We will assist the Customer, as its processor, with such requests. If you contact us directly at [privacy@vascue.io](mailto:privacy@vascue.io), we may need to refer the request to the relevant Customer, unless the law requires us to handle it ourselves or the request concerns data we hold independently (for example, if you also emailed Vascue as a website visitor).
+
+### 15.3 Closing a clinic account or ending a subscription
+
+A Customer that wishes to end its subscription should follow the cancellation process in the [Terms of Service](/terms-of-service) and, where one has been signed, the Master Subscription Agreement and Order Form. In short, month-to-month plans can be cancelled by notice before the next billing date, and committed terms follow the Order Form. After the service ends, Customer Data is exported and then deleted or anonymised as described in section 13. Written cancellation or offboarding notices may be sent to [hello@vascue.io](mailto:hello@vascue.io), or to the contacts in the Order Form, with a copy to [privacy@vascue.io](mailto:privacy@vascue.io) if the request is about deletion of personal data.
+
+## 16\. Hong Kong — PDPO
+
+Vascue Limited is a Hong Kong company and is committed to complying with the PDPO in respect of personal data to which that Ordinance applies. In particular, we aim to ensure that:
+
+-   personal data is collected for a lawful purpose directly related to our functions, and is necessary, adequate and not excessive for that purpose;
+-   you are informed of the purpose of collection and how the data will be used, in line with this notice;
+-   practicable steps are taken to keep personal data accurate and not to keep it longer than necessary;
+-   personal data is used only for the purpose for which it was collected, or a directly related purpose, or as otherwise permitted or required by law; and
+-   practicable steps are taken to protect personal data against unauthorised or accidental access, processing, erasure, loss or use.
+
+## 17\. Clinics and laws outside Hong Kong
+
+Our products are used, or are intended to be used, in more than one country. This notice cannot set out every local statute in full.
+
+**Singapore.** Where a clinic in Singapore uses the products, the Singapore Personal Data Protection Act (PDPA) will generally apply to that clinic as the organisation responsible for its patients’ personal data. Vascue acts as a processor on the clinic’s behalf for Customer Data. A data processing agreement, and where appropriate a PDPA addendum, will be entered with the clinic. A DPA is available on request and with the Order Form.
+
+**United States and HIPAA.** This notice is not written as a HIPAA Notice of Privacy Practices, and Vascue is not a HIPAA business associate by default merely because it provides clinic software. If a Customer arrangement actually involves United States protected health information and a business associate agreement is required, the parties will enter a BAA for that deal. A BAA is not implied by this notice.
+
+**Other countries, including the EU, the United Kingdom, Australia and elsewhere.** If you or a Customer are in a jurisdiction that confers additional rights or duties, we will handle requests and contractual terms in line with the laws that actually apply. Those frameworks are not, by themselves, the default legal regime for Vascue’s current clinic markets. A GDPR, UK GDPR, Australian Privacy Act or similar addendum will be used if a deal requires one.
+
+In all cases, a data processing agreement will be entered with clinics where it is required or appropriate — especially for clinics outside Hong Kong — and is available on request or together with the Order Form.
+
+## 18\. Marketing and opt-out
+
+We may send operational messages about your account or an enquiry you made. With your consent, including an indication of no objection as the PDPO allows, we may also send promotional emails or newsletters about Vascue products. You can opt out of promotional messages at any time by using the unsubscribe link in those emails, or by writing to [privacy@vascue.io](mailto:privacy@vascue.io). Operational messages that we need to send in connection with a contract or a request you made may still be sent.
+
+## 19\. Links to other sites
+
+Our website and products may contain links to third-party sites, including practice systems, messaging platforms, payment pages and our Trust Center hosted at a related domain. Those sites have their own privacy notices. We are not responsible for their content or practices.
+
+## 20\. Changes to this notice
+
+We may update this Privacy Notice from time to time. The updated notice will be posted on this page with a revised “Last updated” date. If a change materially affects how we use personal data in a way that is adverse to you, we will take reasonable steps to notify Customers, and where appropriate website users, by email or through the website or product. Please review this page periodically.
+
+## 21\. Contact us
+
+For questions about this Privacy Notice, or to exercise your rights:
+
+**Email:** [privacy@vascue.io](mailto:privacy@vascue.io)  
+**General enquiries:** [hello@vascue.io](mailto:hello@vascue.io)  
+**Telephone:** +852 9302 7422
+
+**Vascue Limited**  
+Unit 1104A, 11/F, Kai Tak Commercial Building  
+No. 317-319 Des Voeux Road Central  
+Hong Kong
+
+Related pages: [Terms of Service](/terms-of-service), [Security](/security), [Trust Center](https://trustcenter.vascue.io/).
+
+## 22\. Governing law
+
+This Privacy Notice is governed by, and construed in accordance with, the laws of Hong Kong. The courts of Hong Kong have non-exclusive jurisdiction over disputes arising out of or in connection with this notice, without limiting any rights an individual may have under mandatory data protection law in their own jurisdiction, and without limiting the governing law or forum agreed with a Customer in a Master Subscription Agreement or Order Form.

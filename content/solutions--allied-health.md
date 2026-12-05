@@ -1,6 +1,6 @@
 ---
 title: "AI Front Desk for Allied Health | Vascue"
-description: "One front desk across every allied-health service. Vascue applies the right intake, pricing, and rebates per discipline, and syncs to Cliniko, Nookal, and Jane."
+description: "Vascue Front Desk covers every allied-health service: it applies the right intake, pricing, and rebates per discipline, and books into the practice management system you already use, such as Cliniko or Nookal."
 canonical: "https://www.vascue.io/solutions/allied-health"
 ---
 
@@ -49,9 +49,7 @@ Physio, dietetics, psychology: one front desk, one place for staff to pick up.
 
 ### Syncs to your systems
 
-Cliniko, Nookal, Jane, or the built-in Vascue calendar. Bookings land where you already work.
-
-![Quotation mark](/images/Frame.svg)
+Bookings land in the practice management system you already use: two-way sync with Cliniko and Nookal today, and Vascue can connect to any other system. No practice management system? Use the built-in Vascue calendar.
 
 > The AI frontdesk has become our first line of defense against missed appointments. By routing booking requests straight into Cliniko, I can focus entirely on treatment. No more phone juggling or double‑entry.
 
@@ -61,13 +59,13 @@ Further reading
 
 ## Guides for allied health practices
 
--   ![When Should an AI Front Desk Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
+-   ![When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
     
     Practice Operations
     
-    ### When Should an AI Front Desk Hand a Patient to Staff? Approval, Takeover and Audit Trails
+    ### When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails
     
-    When an AI front desk should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
+    When an AI receptionist should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
     
     8 min read
     

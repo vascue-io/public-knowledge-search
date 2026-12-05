@@ -13,6 +13,16 @@ Vascue TeamAugust 15, 2026Updated August 21, 20264 min read
 
 ![What an MCP Booking Server Actually Does](/images/blog/what-an-mcp-booking-server-does.png)
 
+**On this page**
+
+-   [The Tools an Agent Needs](#article-section-1)
+-   [What Each Tool Returns](#article-section-2)
+-   [Why Two Steps Instead of One](#article-section-3)
+-   [Why MCP Helps](#article-section-4)
+-   [What the Server Refuses to Do](#article-section-5)
+-   [MCP Is Not the Security Layer by Itself](#article-section-6)
+-   [Where This Stands](#article-section-7)
+
 MCP, Model Context Protocol, is often described as a way for AI assistants to use tools. That is true, but incomplete.
 
 For healthcare booking, an MCP server should not be a back door into a clinic's database. It should be a carefully constrained translation layer between an assistant and a clinic's existing booking system.
@@ -81,11 +91,11 @@ The outcome is intentionally modest: an AI can help a person complete an adminis
 
 ## Where This Stands
 
-Vascue runs one public MCP server today: a knowledge-search service over the public website, advertised through a server card and described in [building for browsers, search engines, and agents](/blog/building-for-browsers-search-engines-and-agents). The booking server described above is a research design being tested with synthetic data and test calendars. The reasoning for putting a gateway between agents and clinic systems is in [why AI agents should not call a clinic database directly](/blog/why-ai-agents-should-not-call-clinic-databases); the release conditions are in [the guardrails behind AI booking in healthcare](/blog/the-guardrails-behind-ai-booking-in-healthcare). Clinics can follow or join the research on the [pilot page](/ai-agents), and the live [AI Front Desk](/ai-front-desk) remains the product handling bookings for clinics today.
+Vascue runs one public MCP server today: a knowledge-search service over the public website, advertised through a server card and described in [building for browsers, search engines, and agents](/blog/building-for-browsers-search-engines-and-agents). The booking server described above is a research design being tested with synthetic data and test calendars. The reasoning for putting a gateway between agents and clinic systems is in [why AI agents should not call a clinic database directly](/blog/why-ai-agents-should-not-call-clinic-databases); the release conditions are in [the guardrails behind AI booking in healthcare](/blog/the-guardrails-behind-ai-booking-in-healthcare). Clinics can follow or join the research on the [pilot page](/ai-agents), and the live [Vascue Front Desk](/ai-front-desk) remains the product handling bookings for clinics today.
 
 That is what a responsible MCP booking server should do.
 
-This article is part of the [Agent-ready healthcare (research)](/ai-agents) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Agent-ready healthcare (research)](/ai-agents) for an overview.
 
 Related reading
 
@@ -128,4 +138,4 @@ Related reading
     [Learn more](/blog/how-partner-clinics-can-be-discovered-by-ai)
     
 
-Part of the [Agent-ready healthcare (research)](/ai-agents) cluster[All articles →](/blog)
+[All articles →](/blog)

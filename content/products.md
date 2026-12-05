@@ -16,13 +16,11 @@ Connect patient communication, operational visibility and claims across the syst
 
 [Vascue Front Desk](/ai-front-desk)[Vascue Insights](/insights)[Vascue Claims](/claims)
 
-![](/lottie/multilingual-support.poster.webp)
-
 Product 01
 
 ## Your front desk, on WhatsApp, 24/7.
 
-Handle patient enquiries, bookings and quotations in your patients' language, with updates to Cliniko, Nookal or Jane. Your team can review conversations and take over.
+Handle patient enquiries, bookings and quotations in your patients' language, with bookings in the practice management system your clinic already uses, such as Cliniko or Nookal. Your team can review conversations and take over.
 
 ### 24/7 Multilingual Support
 
@@ -30,7 +28,7 @@ Answers patients on WhatsApp around the clock, in their own language.
 
 ### Smart Scheduling
 
-Books, reschedules and cancels straight into Cliniko, Nookal, or Jane.
+Books, reschedules and cancels straight into the practice management system your clinic already uses, such as Cliniko or Nookal.
 
 [Learn more](/cliniko)
 
@@ -40,7 +38,7 @@ Gives accurate prices from your fee schedule the moment a patient asks.
 
 ### Referral & Image Reading
 
-Reads referral letters, PDFs and scans to route each patient correctly.
+With the document reading (OCR) add-on, reads referral letters, PDFs and scans to route each patient correctly.
 
 ### Batch Processing
 
@@ -51,8 +49,6 @@ Handles high message volume at once, so no patient waits in the queue.
 Your team can step in, edit or take over any conversation instantly.
 
 [Explore Vascue Front Desk](/ai-front-desk)[Cliniko integration](/cliniko)[Nookal integration](/nookal)
-
-![](/lottie/dashboard-oversight.poster.webp)
 
 Product 02
 
@@ -69,8 +65,6 @@ One live view of bookings, quotes and claims across your front desk.
 See exactly where time and revenue leak, and act on it.
 
 [Explore Vascue Insights](/insights)
-
-![](/lottie/quotation-claims.poster.webp)
 
 Product 03
 
@@ -110,23 +104,21 @@ Matches incoming payments and email remittances against claims to close the loop
 
 [Explore Vascue Claims](/claims)[Claims FAQ](/claims/faq)
 
-![](/lottie/security-control.poster.webp)
-
 Foundation
 
 ## Privacy built into the architecture.
 
-Identifiers masked before anything leaves, data handled in our own environment, ISO 27001 certified and fully audited.
+Data handled in our own environment, PII masking on Enterprise, ISO 27001 certified and fully audited.
 
 ### PII Masking
 
-Strips personal identifiers before any content is passed onward.
+On Enterprise, personal identifiers are stripped before any content is passed onward.
 
 [Learn more](/security)
 
-### Self-hosted Data
+### Vascue-managed Data
 
-Raw patient data is handled in our environment, not a third party's.
+Raw patient data is processed on infrastructure in AWS that we operate ourselves.
 
 [Learn more](/security)
 

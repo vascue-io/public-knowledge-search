@@ -13,6 +13,21 @@ Vascue TeamAugust 15, 2026Updated August 21, 20265 min read
 
 ![The Guardrails Behind AI Booking in Healthcare](/images/blog/the-guardrails-behind-ai-booking-in-healthcare.png)
 
+**On this page**
+
+-   [1\. No Direct Access to Clinic Databases](#article-section-1)
+-   [2\. Minimum Necessary Data](#article-section-2)
+-   [3\. Verify the Patient](#article-section-3)
+-   [4\. Propose, Then Confirm](#article-section-4)
+-   [5\. Clinics Keep Control](#article-section-5)
+-   [6\. The Agent Does Not Practise Medicine](#article-section-6)
+-   [7\. Approved Clients Only](#article-section-7)
+-   [8\. Rate Limits and Abuse Controls](#article-section-8)
+-   [9\. A Record of Every Action](#article-section-9)
+-   [10\. Synthetic First, Then Review](#article-section-10)
+-   [11\. Privacy Is More Than a Checkbox](#article-section-11)
+-   [Where This Leaves Clinics](#article-section-12)
+
 AI booking should not mean handing an assistant the keys to a clinic calendar.
 
 At Vascue this remains a research workflow, not a public production booking service. These are the release guardrails we would require before real-patient use.
@@ -69,11 +84,11 @@ Healthcare privacy obligations depend on jurisdiction, contracts, data flows, an
 
 ## Where This Leaves Clinics
 
-A clinic considering the research does not need to connect anything. Registering interest on the [pilot page](/ai-agents) creates no production connection and requires no credential. In the meantime, the [AI Front Desk](/ai-front-desk) handles enquiries and bookings on the clinic's own channels, under controls the clinic already sees.
+A clinic considering the research does not need to connect anything. Registering interest on the [pilot page](/ai-agents) creates no production connection and requires no credential. In the meantime, [Vascue Front Desk](/ai-front-desk) handles enquiries and bookings on the clinic's own channels, under controls the clinic already sees.
 
 The standard is simple: an agent can help a person complete an administrative task, but it cannot silently create a healthcare commitment.
 
-This article is part of the [Agent-ready healthcare (research)](/ai-agents) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Agent-ready healthcare (research)](/ai-agents) for an overview.
 
 Related reading
 
@@ -116,4 +131,4 @@ Related reading
     [Learn more](/blog/how-partner-clinics-can-be-discovered-by-ai)
     
 
-Part of the [Agent-ready healthcare (research)](/ai-agents) cluster[All articles →](/blog)
+[All articles →](/blog)

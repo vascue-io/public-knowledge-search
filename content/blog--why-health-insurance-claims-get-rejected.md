@@ -13,6 +13,23 @@ Vascue TeamJuly 28, 2026Updated August 21, 20267 min read
 
 ![Why Health Insurance Claims Get Rejected: 12 Denial Reasons and How Clinics Prevent Them](/images/blog/why-health-insurance-claims-get-rejected.png)
 
+**On this page**
+
+-   [1\. Missing or Invalid Policy Details](#article-section-1)
+-   [2\. Patient Not Eligible on Date of Service](#article-section-2)
+-   [3\. Missing Pre-Authorisation](#article-section-3)
+-   [4\. "Not Medically Necessary"](#article-section-4)
+-   [5\. Coding Errors](#article-section-5)
+-   [6\. Duplicate Claim](#article-section-6)
+-   [7\. Filing Deadline Exceeded](#article-section-7)
+-   [8\. Incomplete Supporting Documents](#article-section-8)
+-   [9\. Benefit Limit Exhausted](#article-section-9)
+-   [10\. Service Excluded From the Policy](#article-section-10)
+-   [11\. Coordination-of-Benefits Conflict](#article-section-11)
+-   [12\. Provider Not Recognised](#article-section-12)
+-   [The Pattern Behind All Twelve](#article-section-13)
+-   [FAQ](#article-section-14)
+
 This guide is for clinics, hospitals, and billing teams that submit claims to insurers. Patients disputing a personal claim will recognise the same denial reasons, but the fixes below are the provider-side ones: the checks a front desk or billing team can run before and after submission.
 
 A rejected or denied claim can represent delayed revenue, a correctable administrative issue, a coverage decision, or a valid contractual adjustment. The words used and the available next action vary by payer. The twelve categories below are a diagnostic checklist, not a ranked list or a claim that every item is appealable in every market.
@@ -79,9 +96,9 @@ Many categories begin with administrative data, documentation, routing, or timin
 
 **Can AI help reduce claim denials?** It can assist with extraction and queueing, while deterministic pre-submission checks can catch known missing or inconsistent fields. The result still depends on source accuracy, payer rules, human review, and the insurer's decision. See [how Vascue designs the claim workflow](/blog/insurance-claim-automation-clinics-hospitals).
 
-[Contact Vascue](/contact-us) to define a synthetic rejection-and-correction test for a claims pilot.
+[Contact Vascue](/contact-us) to map a rejection-and-correction workflow using synthetic cases.
 
-This article is part of the [Vascue Claims](/claims) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Claims](/claims) for an overview and a demo.
 
 Related reading
 
@@ -124,4 +141,4 @@ Related reading
     [Learn more](/blog/insurance-claim-automation-clinics-hospitals)
     
 
-Part of the [Vascue Claims](/claims) cluster[All articles →](/blog)
+[All articles →](/blog)

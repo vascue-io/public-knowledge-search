@@ -13,6 +13,15 @@ Vascue TeamAugust 11, 2026Updated August 25, 20266 min read
 
 ![What Is Revenue Cycle Management Outside the US? A Guide for Private Clinics](/images/blog/revenue-cycle-management-outside-us-guide.png)
 
+**On this page**
+
+-   [How Claims Actually Move Outside the US](#article-section-1)
+-   [The Five Stages of the Cycle (in Any Country)](#article-section-2)
+-   [Why US RCM Software Doesn't Transfer](#article-section-3)
+-   [What Automation Looks Like Without Rails](#article-section-4)
+-   [The Metrics That Matter](#article-section-5)
+-   [FAQ](#article-section-6)
+
 Search for "revenue cycle management" and nearly everything you find describes the United States: EDI clearing houses, CPT codes, HIPAA transaction standards, and software built for them. But most of the world's private clinics operate in markets with none of that infrastructure, and their revenue cycle looks fundamentally different. Revenue cycle management (RCM) is the process by which a healthcare provider turns delivered care into collected payment: from eligibility checks and quoting through claim submission, insurer follow-up, and reconciliation. This guide covers how that cycle actually runs outside the US.
 
 ## How Claims Actually Move Outside the US
@@ -49,11 +58,11 @@ Wherever you operate, four numbers describe the health of your revenue cycle: da
 
 **Can WhatsApp really be part of a revenue cycle?** It can be an intake channel only where the clinic has approved the workflow, disclosures, consent, access, and data handling. Claim evidence should enter through an authenticated clinic workflow, such as approved document uploads or a connected source system, rather than a public patient chat.
 
-**How does Vascue fit in?** Vascue Claims is a platform for document-heavy provider claims. It extracts approved uploads or connected records, then [prepare, validate, route, track, and reconcile](/blog/insurance-claim-automation-clinics-hospitals) staff-approved claims. Physiotherapy clinics using Cliniko are the first design-partner path.
+**How does Vascue fit in?** Vascue Claims is a platform for document-heavy provider claims. It extracts approved uploads or connected records, then [prepare, validate, route, track, and reconcile](/blog/insurance-claim-automation-clinics-hospitals) staff-approved claims. Physiotherapy clinics using Cliniko are the first market.
 
 [Contact Vascue](/contact-us) to map the actual rails used by your clinic without sending patient records through the public website.
 
-This article is part of the [Vascue Claims](/claims) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Claims](/claims) for an overview and a demo.
 
 Related reading
 
@@ -96,4 +105,4 @@ Related reading
     [Learn more](/blog/insurance-claim-automation-clinics-hospitals)
     
 
-Part of the [Vascue Claims](/claims) cluster[All articles →](/blog)
+[All articles →](/blog)

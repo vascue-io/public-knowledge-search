@@ -4,7 +4,7 @@ description: "AI-native healthcare operations automation. Vascue Front Desk, Vas
 canonical: "https://www.vascue.io/"
 ---
 
-![Vascue](/images/Layer_2.svg)
+![Vascue](/images/Layer_2-on-dark.svg)
 
 Healthcare operations, connected
 
@@ -72,6 +72,10 @@ Respond to patient enquiries, read referrals, coordinate appointments and follow
 
 [Explore Product](/ai-front-desk)
 
+### Bring patients back after the visit
+
+Vascue already holds the WhatsApp conversation and the booking in your practice-management system. It uses both to suggest a personalised follow-up or rebooking message for each patient. Your team approves every suggestion before it is sent from your clinic's own WhatsApp number. Coming next.
+
 ![A WhatsApp thread with the Vascue Clinic assistant: the patient types book physio, picks Initial Consultation from a service list, and is asked which physiotherapist they would like.](/images/front-desk/whatsapp-booking.webp)
 
 Referral letter
@@ -82,7 +86,7 @@ MRI Lumbar Spine, itemized quote attached.
 
 Available: Tue 09:20, Tue 11:40, Wed 14:00
 
-\* PII masked before anything leaves. Illustrative example.
+\* Illustrative example, with PII masking turned on.
 
 02 · Vascue Insights
 
@@ -100,25 +104,11 @@ Journey · Event stream
 
 Load by day · reception
 
-M
-
-T
-
-W
-
-T
-
-F
-
-S
-
-S
-
 Findings:
 
-· 47-minute gap between in-room and report at station 2.
+ 47-minute gap between in-room and report at station 2.
 
-· Recurring Tuesday bottleneck at reception.
+ Recurring Tuesday bottleneck at reception.
 
 Impression:
 
@@ -162,7 +152,7 @@ Product capability matters. So does the operating model behind it. These are the
 
 Built around healthcare booking rules, multilingual patient journeys, referrals, clinical documents and the privacy requirements that come with healthcare data.
 
-ISO/IEC 27001 certified · GDPR compliant · PII masking · Role-based access · Audit logs · AWS Hong Kong and hospital-hosted deployment options
+ISO/IEC 27001 certified · PII masking on Enterprise · Role-based access · Audit logs · AWS Hong Kong and hospital-hosted deployment options
 
 [Explore security & privacy](/security)
 
@@ -176,7 +166,7 @@ Turns enquiries into bookings, quotations, follow-up and trackable work instead 
 
 ### Connects operations around existing systems
 
-Works across WhatsApp, Cliniko, Nookal, Jane and the practice management systems teams already use, with FHIR-enabled connections.
+Works on WhatsApp and books into the practice management system your clinic already uses. Bookings sync both ways with Cliniko and Nookal today, and Vascue can connect to any other system, with FHIR-enabled connections.
 
 04
 
@@ -188,8 +178,6 @@ Customer evidence
 
 ## What our customers say.
 
-“
-
 > Having Vascue’s AI in place feels like adding 2 extra 24/7 staff to the call centre team, handling the quotation requests, appointment enquiries, and ticket creation that would otherwise be on us.
 
 Radiology Department Manager
@@ -197,8 +185,6 @@ Radiology Department Manager
 Private Hospital, Hong Kong
 
 [Read the hospital story](/customers/radiology-hong-kong)
-
-“
 
 > Every session starts with a patient that is already logged, scheduled and ready to go. The integration with Cliniko is so seamless that I no longer worry about overbooking or mis‑communication. It’s like having a personal secretary in my pocket.
 

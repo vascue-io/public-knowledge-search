@@ -1,6 +1,6 @@
 ---
 title: "Insurance Portal Automation: How to Automate Payer Portal Work Without Losing Control"
-description: "How to automate payer portal logins and claim entry: what automation can fill, what staff must review, and how it fails safely when a portal changes."
+description: "How to automate insurance portal claim entry while staff log in, check and click Submit, and why the automation should stop when a payer portal changes."
 image: "https://www.vascue.io/images/blog/human-in-the-loop-insurance-portal-automation.png"
 canonical: "https://www.vascue.io/blog/human-in-the-loop-insurance-portal-automation"
 ---
@@ -12,6 +12,16 @@ canonical: "https://www.vascue.io/blog/human-in-the-loop-insurance-portal-automa
 Vascue TeamSeptember 3, 2026Updated October 20, 20267 min read
 
 ![Insurance Portal Automation: How to Automate Payer Portal Work Without Losing Control](/images/blog/human-in-the-loop-insurance-portal-automation.png)
+
+**On this page**
+
+-   [The Human Click Is a Control, Not a Decoration](#article-section-1)
+-   [What the Browser Tool Should Do](#article-section-2)
+-   [Authentication Belongs to the Authorized Staff Member](#article-section-3)
+-   [A Portal Change Must Fail Closed](#article-section-4)
+-   [Portal Permission Matters Too](#article-section-5)
+-   [How This Fits Vascue Claims](#article-section-6)
+-   [FAQ](#article-section-7)
 
 Provider portals create an awkward automation problem. They are designed for a person to log in, read a page, enter claim information, attach documents, review a declaration, and submit. Re-keying the same data from the clinic's practice-management system into those fields is mechanical. The final representation to the insurer is not.
 
@@ -92,7 +102,7 @@ For the full source-to-outcome workflow, see [insurance claim automation for cli
 
 [Contact Vascue](/contact-us) to map a payer workflow using synthetic data before enabling a real portal.
 
-This article is part of the [Vascue Claims](/claims) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Claims](/claims) for an overview and a demo.
 
 Related reading
 
@@ -135,4 +145,4 @@ Related reading
     [Learn more](/blog/insurance-submission-software-hospitals-medical-centres)
     
 
-Part of the [Vascue Claims](/claims) cluster[All articles →](/blog)
+[All articles →](/blog)

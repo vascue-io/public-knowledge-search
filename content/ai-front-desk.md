@@ -1,6 +1,6 @@
 ---
 title: "Vascue Front Desk for Healthcare | Vascue"
-description: "Vascue Front Desk handles patient enquiries, quotations and bookings on WhatsApp, multilingual and around the clock, with your team in control."
+description: "Vascue Front Desk answers patient enquiries on WhatsApp around the clock and books appointments in the practice management system your clinic already uses."
 image: "https://www.vascue.io/images/og/ai-front-desk.jpg"
 canonical: "https://www.vascue.io/ai-front-desk"
 ---
@@ -10,7 +10,7 @@ Vascue Front Desk
 # Your front desk,  
 on WhatsApp, 24/7.
 
-Reduce routine enquiry and booking work for your team. Vascue Front Desk answers patient enquiries, provides quotations and coordinates bookings on WhatsApp, with updates to your connected systems. Your team can review conversations and take over at any time.
+Reduce routine enquiry and booking work for your team. Vascue Front Desk answers patient enquiries, provides quotations and books appointments on WhatsApp, straight into the practice management system your clinic already uses. Your team can review conversations and take over at any time.
 
 [Talk to our medical AI specialist](https://wa.me/85293027422?text=Hi%20Vascue%2C%20I%20would%20like%20to%20book%20a%20demo)[Read the case study](/customers/radiology-hong-kong)
 
@@ -34,8 +34,6 @@ patients served
 
 Live in a private hospital radiology department in Hong Kong. Figures as of August 2026. [Read the case study](/customers/radiology-hong-kong)
 
-![](/images/Frame.svg)
-
 > Having Vascue’s AI in place feels like adding 2 extra 24/7 staff to the call centre team, handling the quotation requests, appointment enquiries, and ticket creation that would otherwise be on us.
 
 Radiology Department Manager · Private Hospital, Hong Kong
@@ -50,11 +48,15 @@ Respond to patient enquiries on WhatsApp in their language, including outside yo
 
 ### Referrals and quotations
 
-Read referral letters and uploaded documents, then provide quotations using your fee schedule.
+Provide quotations using your fee schedule. With the document reading (OCR) add-on, read referral letters and uploaded documents first.
 
 ### Bookings and follow-up
 
 Coordinate bookings, rescheduling and cancellations, with updates to your connected systems, appointment reminders and follow-up.
+
+### Bring patients back after the visit
+
+Vascue already holds the WhatsApp conversation and the booking in your practice-management system. It uses both to suggest a personalised follow-up or rebooking message for each patient. Your team approves every suggestion before it is sent from your clinic's own WhatsApp number. Coming next.
 
 A patient journey
 
@@ -106,7 +108,8 @@ Enquiry, in progress, booked, quotation closed, cancelled. Every request moves a
 ### Privacy by architecture
 
 -   Patient data is handled in Vascue's own environment.
--   Personal identifiers, such as names and contact details, are masked before content reaches a language model.
+-   AI replies run on models hosted on Microsoft Azure, which don't use your data for training.
+-   On the Enterprise plan, PII masking hides names, contact details and other identifiers before content reaches a language model.
 -   Vascue does not sell patient data.
 
 [Explore security & privacy](/security)
@@ -142,6 +145,10 @@ We work with your team to understand your requirements and configure Front Desk 
     Review the workflow with your team before launch, with staff review and takeover in place.
     
 
+### Set up around how your clinic books
+
+Every clinic books differently. Some ask which service the patient wants first, others which practitioner. Vascue encodes your clinic's booking, quoting and escalation rules in its workflow engine, set up through our MCP server, so setup is quick.
+
 Common questions
 
 ## Straight answers about Vascue Front Desk.
@@ -150,11 +157,11 @@ Common questions
 
 What is Vascue Front Desk?
 
-A WhatsApp-based front desk for clinics and hospital departments. It answers enquiries, reads referral letters, quotes from your own fee schedule, and books appointments around the clock, in the patient's language, then writes the booking into your practice-management system.
+Vascue Front Desk is an AI receptionist for clinics, on WhatsApp. It answers enquiries, quotes from your own fee schedule and books appointments around the clock, in the patient's language, then writes the booking into the practice management system your clinic already uses. With the document reading (OCR) add-on, it also reads referral letters and other documents patients send.
 
 Will it work with our existing systems?
 
-Patients message on WhatsApp. Bookings sync two-way with Cliniko, Nookal and Jane, or use Vascue's built-in calendar. Mindbody, PracticeHub, HexaHealth, Halaxy, Clinicea, ClinicOffice, Semble, Plato Medical and JERA are coming soon. For other systems, ask us to confirm your integration requirements during the walkthrough.
+Yes. Vascue Front Desk books appointments in the practice management system your clinic already uses. Bookings sync both ways with Cliniko and Nookal today, and Vascue can connect to any other system your clinic uses. Clinics without a practice management system can use the built-in Vascue calendar.
 
 Can staff take over a conversation?
 
@@ -162,7 +169,7 @@ Yes. Every conversation is visible in the staff inbox, flagged when it needs a h
 
 Is patient data sent to a third-party AI model?
 
-Patient data is handled in Vascue's own environment. Direct identifiers are masked before content reaches a language model. Vascue Limited's information security management system is certified to ISO/IEC 27001:2022; the certificate sets out the scope. Vascue does not sell patient data.
+Patient data is handled in Vascue's own environment. AI replies are generated by models hosted on Microsoft Azure. Under Microsoft's terms, prompts and replies aren't available to OpenAI and aren't used to train models. On the Enterprise plan, PII masking hides names, phone numbers and other identifiers before a message reaches the AI model. Vascue Limited's information security management system is certified to ISO/IEC 27001:2022; the certificate sets out the scope. Vascue does not sell patient data.
 
 How long does it take to go live?
 

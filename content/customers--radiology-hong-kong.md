@@ -1,6 +1,6 @@
 ---
 title: "Case Study: Hong Kong Hospital Radiology Messaging | Vascue"
-description: "How a Hong Kong private hospital radiology department handles 150,000+ patient messages on a self-hosted, privacy-first AWS architecture."
+description: "How a Hong Kong private hospital radiology department handles 150,000+ patient messages on a Vascue-managed, privacy-first AWS architecture."
 canonical: "https://www.vascue.io/customers/radiology-hong-kong"
 ---
 
@@ -9,6 +9,8 @@ Case study
 # Patient communication AI in a Hong Kong hospital
 
 A private hospital radiology department handles thousands of patient messages a month, in two languages, around the clock, with identifying details masked before any content is passed onward.
+
+Results from the hospital radiology deployment
 
 150,000+
 
@@ -74,8 +76,6 @@ What became possible
 
 Text enquiries get a reply in 20 to 30 seconds; an image referral goes from photo to quote in about a minute. Support runs 24/7 and handles around 46 after-hours enquiries a day, and roughly half of all enquiries now progress to a booked appointment.
 
-![Quotation mark](/images/Frame.svg)
-
 > Having Vascue’s AI in place feels like adding 2 extra 24/7 staff to the call centre team, handling the quotation requests, appointment enquiries, and ticket creation that would otherwise be on us.
 
 Radiology Department Manager, Private Hospital, Hong Kong
@@ -108,13 +108,13 @@ Further reading
     
     [Learn more](/blog/patient-communication-ai-hong-kong-hospital-privacy-first-architecture-aws)
     
--   ![When Should an AI Front Desk Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
+-   ![When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
     
     Practice Operations
     
-    ### When Should an AI Front Desk Hand a Patient to Staff? Approval, Takeover and Audit Trails
+    ### When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails
     
-    When an AI front desk should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
+    When an AI receptionist should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
     
     8 min read
     

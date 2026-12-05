@@ -7,8 +7,8 @@
 ## Product scope and first deployment
 
 Vascue Claims is an insurance-claims operations platform for clinics,
-hospitals, and other healthcare providers, available through a design-partner
-programme. It turns clinic-approved system records into structured, validated,
+hospitals, and other healthcare providers, available on request as an add-on on
+the Growth, Pro and Enterprise plans. It turns clinic-approved system records into structured, validated,
 reviewable claims and removes the manual mapping, retyping, checking, routing,
 and reconciliation in between.
 
@@ -18,7 +18,7 @@ extraction layer creates a structured draft with source provenance; deterministi
 checks and staff review remain responsible for material identity, clinical,
 financial, and routing facts.
 
-The first design-partner market is physiotherapy clinics using Cliniko, with
+The first market is physiotherapy clinics using Cliniko, with
 configured national-payer and private-insurer workflows. Cliniko is the initial
 deployment path, not a requirement for the broader product.
 
