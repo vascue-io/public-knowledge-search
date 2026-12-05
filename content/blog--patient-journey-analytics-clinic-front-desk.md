@@ -13,6 +13,17 @@ Vascue TeamOctober 6, 2026Updated October 20, 20268 min read
 
 ![Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show](/images/blog/patient-journey-analytics-clinic-front-desk.png)
 
+**On this page**
+
+-   [Why Can a Clinic See Its Diary but Not Its Front Door?](#article-section-1)
+-   [Which Metrics Belong in Patient Journey Analytics?](#article-section-2)
+-   [How Do You Calculate Enquiry-to-Booking Conversion Without Fooling Yourself?](#article-section-3)
+-   [Why Does the Data Have to Come From the Conversation, Not the PMS Alone?](#article-section-4)
+-   [What Does It Look Like at Hospital Scale?](#article-section-5)
+-   [How Should a Practice Manager Use It Each Week?](#article-section-6)
+-   [What Are the Common Pitfalls?](#article-section-7)
+-   [FAQ](#article-section-8)
+
 Patient journey analytics is the measurement of every step a patient takes with a clinic, from the first enquiry through booking, the visit and follow-up, built from time-stamped events so a manager can see where patients wait, drop out or need a human. Most clinics already measure the second half of that journey well: the practice-management system (PMS) knows every appointment, cancellation and invoice. What almost no clinic measures is the front of the journey, the enquiries that never became a booking, which is where the capacity quietly leaks.
 
 You cannot fix the wait you cannot see. This guide sets out the metrics that close the gap, how to calculate each one honestly, and how a practice manager or outpatient department lead can use them in a fifteen-minute weekly review. For how the stages themselves connect, from first message to claim, see [patient journey automation for allied health clinics, end to end](/blog/end-to-end-patient-journey-automation-allied-health).
@@ -29,93 +40,18 @@ Neither patient shows up as a cancellation. They show up as nothing, which is wh
 
 Ten metrics cover the journey from first message to completed visit. The first eight describe the front desk; the last two describe the visit itself, which matters most for outpatient and imaging departments.
 
-Metric
-
-Definition and calculation
-
-Data source
-
-What a change tells you
-
-Enquiry volume by hour and channel
-
-New conversation threads per hour, split by WhatsApp, SMS, phone, web form
-
-Conversation log
-
-When demand actually arrives, and which channel to staff
-
-After-hours share
-
-Enquiries received outside opening hours ÷ all enquiries
-
-Conversation log
-
-How much demand meets voicemail today
-
-Median time to first reply
-
-Median minutes from the patient's first message to the first substantive reply
-
-Conversation log
-
-Whether patients are waiting long enough to shop around
-
-Enquiry-to-booking conversion
-
-New-patient enquiries that produce a booking within 7 days ÷ new-patient enquiries
-
-Conversation log joined to PMS diary
-
-Whether answering is turning into appointments
-
-Quote-to-booking drop-off
-
-Quotes sent with no booking within 7 days ÷ quotes sent
-
-Conversation log joined to PMS diary
-
-Price, availability or clarity problems at the decision point
-
-Unresolved enquiries
-
-Threads with no reply, or where the patient stopped responding before a booking or a clear answer
-
-Conversation log
-
-Leakage that no PMS report will ever show
-
-Staff handoff rate
-
-Threads escalated to a human ÷ all threads, by reason
-
-Conversation log
-
-Which questions automation or templates should handle, and which must stay human
-
-Time to resolution after handoff
-
-Median time from escalation to the staff member's reply or closure
-
-Conversation log
-
-Whether escalation is a safety net or a queue
-
-Reschedule and cancellation reasons
-
-Share of changes by categorised reason (cost, timing, feeling better, booked elsewhere)
-
-Conversation log plus PMS
-
-Fixable causes hiding inside the cancellation count
-
-Wait between visit events
-
-Minutes between arrival, check-in, in-room, complete and report
-
-Visit event stream
-
-Where the day stalls once the patient is through the door
+| Metric | Definition and calculation | Data source | What a change tells you |
+| --- | --- | --- | --- |
+| Enquiry volume by hour and channel | New conversation threads per hour, split by WhatsApp, SMS, phone, web form | Conversation log | When demand actually arrives, and which channel to staff |
+| After-hours share | Enquiries received outside opening hours ÷ all enquiries | Conversation log | How much demand meets voicemail today |
+| Median time to first reply | Median minutes from the patient's first message to the first substantive reply | Conversation log | Whether patients are waiting long enough to shop around |
+| Enquiry-to-booking conversion | New-patient enquiries that produce a booking within 7 days ÷ new-patient enquiries | Conversation log joined to PMS diary | Whether answering is turning into appointments |
+| Quote-to-booking drop-off | Quotes sent with no booking within 7 days ÷ quotes sent | Conversation log joined to PMS diary | Price, availability or clarity problems at the decision point |
+| Unresolved enquiries | Threads with no reply, or where the patient stopped responding before a booking or a clear answer | Conversation log | Leakage that no PMS report will ever show |
+| Staff handoff rate | Threads escalated to a human ÷ all threads, by reason | Conversation log | Which questions automation or templates should handle, and which must stay human |
+| Time to resolution after handoff | Median time from escalation to the staff member's reply or closure | Conversation log | Whether escalation is a safety net or a queue |
+| Reschedule and cancellation reasons | Share of changes by categorised reason (cost, timing, feeling better, booked elsewhere) | Conversation log plus PMS | Fixable causes hiding inside the cancellation count |
+| Wait between visit events | Minutes between arrival, check-in, in-room, complete and report | Visit event stream | Where the day stalls once the patient is through the door |
 
 Use medians for time measures. One reply that took a weekend distorts a mean for a month.
 
@@ -141,7 +77,7 @@ The same logic applies after arrival. In an imaging or outpatient department, th
 
 ## What Does It Look Like at Hospital Scale?
 
-In the radiology department described in [our Hong Kong hospital case study](/blog/patient-communication-ai-hong-kong-hospital-privacy-first-architecture-aws), a Vascue WhatsApp front desk handles roughly 46 after-hours enquiries a day that previously went unanswered overnight, and around half of patient enquiries now progress to a booked appointment (figures as of August 2026).
+In the radiology department described in [our Hong Kong hospital case study](/blog/patient-communication-ai-hong-kong-hospital-privacy-first-architecture-aws), Vascue Front Desk handles roughly 46 after-hours enquiries a day that previously went unanswered overnight, and around half of patient enquiries now progress to a booked appointment (figures as of August 2026).
 
 Two lessons carry over to a five-room physio clinic. First, after-hours demand was not an estimate until it was measured; it was a number nobody had. Second, conversion only became a managed figure once every enquiry, answered or not, existed as a record. The challenges of doing this across several sites and practitioners are covered in [handling scale at a large allied health clinic](/blog/ai-front-desk-large-allied-health-clinic).
 
@@ -175,51 +111,51 @@ Write down the one change you made. Next week's review starts by checking whethe
 
 **Can Cliniko or Nookal reports show patient journey analytics?** Partly. Practice-management reports are built on the appointment record, so they cover utilisation, cancellations and revenue well. Enquiries that never booked, reply times and staff handoffs happen in the conversation before a record exists, so they need a conversation event log joined to the diary.
 
-**Which tools provide patient journey analytics for clinics and hospital departments?** Some clinics join PMS exports to an inbox log in a spreadsheet or BI tool, which works for monthly counts but not for time-based metrics. Vascue Insights, live in production and offered as an add-on to Vascue Front Desk, logs each visit as an event stream (arrival, in-room, complete, report), brings bookings, quotes and claims into one view with multi-location views for groups and departments, and surfaces long waits and bottlenecks; pricing is on request per clinic location.
+**Which tools provide patient journey analytics for clinics and hospital departments?** Some clinics join PMS exports to an inbox log in a spreadsheet or BI tool, which works for monthly counts but not for time-based metrics. Vascue Insights, live in production and included in Vascue Front Desk from the Growth plan, logs each visit as an event stream (arrival, in-room, complete, report), brings bookings, quotes and claims into one view with multi-location views for groups and departments, and surfaces long waits and bottlenecks.
 
 [Book a demo](https://api.whatsapp.com/send/?phone=85293027422&text=Hi+Vascue%2C+I+would+like+to+see+a+demo&type=phone_number&app_absent=0) and we will show which front-desk metrics your clinic can start measuring.
 
-This article is part of the [AI Front Desk](/ai-front-desk) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Front Desk](/ai-front-desk) for an overview and a demo.
 
 Related reading
 
 ## Keep reading
 
--   ![What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads](/images/blog/what-is-healthcare-operations-automation.png)
+-   ![When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
     
-    Healthcare Operations
+    Practice Operations
     
-    ### What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads
+    ### When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails
     
-    Healthcare operations automation completes the admin work between a patient request and an operational outcome. How it differs from chatbots, RPA and a practice-management system, the five-step mechanism, and a four-part buyer checklist.
+    When an AI receptionist should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
     
     8 min read
     
-    [Learn more](/blog/what-is-healthcare-operations-automation)
+    [Learn more](/blog/ai-front-desk-human-handoff-approval-audit-trail)
     
--   ![Patient Journey Automation for Allied Health Clinics, End to End](/images/blog/end-to-end-patient-journey-automation-allied-health.png)
+-   ![Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic](/images/blog/cliniko-vs-front-desk-practice-management-australia.png)
+    
+    Practice Operations
+    
+    ### Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic
+    
+    Cliniko and Smartsoft's Front Desk compared for Australian allied health clinics: hosting, pricing, claiming (HICAPS, Tyro Health, Medicare, DVA), integrations, security and switching.
+    
+    8 min read
+    
+    [Learn more](/blog/cliniko-vs-front-desk-practice-management-australia)
+    
+-   ![Cliniko WhatsApp Reminders and Booking: How the Integration Works](/images/blog/cliniko-nookal-ai-alternatives-2026.png)
     
     Healthcare AI
     
-    ### Patient Journey Automation for Allied Health Clinics, End to End
+    ### Cliniko WhatsApp Reminders and Booking: How the Integration Works
     
-    Most clinic AI automates one slice of the journey. Vascue connects patient communication and booking, while a separate product, Vascue Claims, handles provider-side claims.
+    How WhatsApp reminders, replies and bookings reach Cliniko with Vascue Front Desk: a worked example at a physio clinic, what changes in Cliniko at each step, setup and limits.
     
     6 min read
     
-    [Learn more](/blog/end-to-end-patient-journey-automation-allied-health)
-    
--   ![Vascue for Cliniko and Nookal: AI WhatsApp Intake and Booking](/images/blog/cliniko-nookal-ai-alternatives-2026.png)
-    
-    Healthcare AI
-    
-    ### Vascue for Cliniko and Nookal: AI WhatsApp Intake and Booking
-    
-    Vascue adds WhatsApp intake and booking around Cliniko and Nookal. Cliniko is also the first connected source for Vascue's broader claims platform.
-    
-    5 min read
-    
-    [Learn more](/blog/vascue-cliniko-nookal-integration)
+    [Learn more](/blog/cliniko-whatsapp-integration)
     
 
-Part of the [AI Front Desk](/ai-front-desk) cluster[All articles →](/blog)
+[All articles →](/blog)

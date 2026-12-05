@@ -13,6 +13,16 @@ Vascue TeamAugust 15, 2026Updated August 21, 20264 min read
 
 ![Why AI Agents Should Not Call a Clinic Database Directly](/images/blog/why-ai-agents-should-not-call-clinic-databases.png)
 
+**On this page**
+
+-   [The Database Is Not the Product Interface](#article-section-1)
+-   [What "Direct Access" Usually Looks Like](#article-section-2)
+-   [The Gateway Pattern](#article-section-3)
+-   [What the Gateway Adds Besides Rules](#article-section-4)
+-   [Why This Matters More With Language Models](#article-section-5)
+-   [Least Privilege, in Practice](#article-section-6)
+-   [A Better Question Than “Can the Agent Access It?”](#article-section-7)
+
 It is tempting to imagine an AI assistant booking an appointment by connecting directly to a clinic's database or practice-management system.
 
 That would be fast. It would also be the wrong architecture.
@@ -81,7 +91,7 @@ For booking, the answer is usually very small. Search. Availability. Verificatio
 
 That is enough to create a useful experience while keeping the clinic's system of record private and in control. [What an MCP booking server actually does](/blog/what-an-mcp-booking-server-does) walks through those five actions in detail, the [research page](/ai-agents) describes where the pilot stands, and the [security page](/security) covers the controls Vascue already operates under as an ISO 27001 certified company.
 
-This article is part of the [Agent-ready healthcare (research)](/ai-agents) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Agent-ready healthcare (research)](/ai-agents) for an overview.
 
 Related reading
 
@@ -124,4 +134,4 @@ Related reading
     [Learn more](/blog/how-partner-clinics-can-be-discovered-by-ai)
     
 
-Part of the [Agent-ready healthcare (research)](/ai-agents) cluster[All articles →](/blog)
+[All articles →](/blog)

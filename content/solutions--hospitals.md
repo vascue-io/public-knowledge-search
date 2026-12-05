@@ -8,8 +8,7 @@ canonical: "https://www.vascue.io/solutions/hospitals"
 
 For hospitals & departments
 
-# Run the front desk.  
-See where the day gets stuck.
+# Handle referrals, enquiries and queues across departments
 
 Vascue handles healthcare enquiries at volume and prepares document-heavy claims for staff review. The patient-journey analytics layer surfaces the waits behind them, validated per workflow.
 
@@ -82,8 +81,6 @@ from referral photo to quote
 patients served
 
 Live in a private hospital radiology department in Hong Kong. Figures as of August 2026. [Read the case study](/customers/radiology-hong-kong)
-
-![Quotation mark](/images/Frame.svg)
 
 > Having Vascue’s AI in place feels like adding 2 extra 24/7 staff to the call centre team, handling the quotation requests, appointment enquiries, and ticket creation that would otherwise be on us.
 

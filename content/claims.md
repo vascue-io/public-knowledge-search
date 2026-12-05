@@ -12,7 +12,9 @@ Keep your team in control.
 
 Support claims preparation, checking, status tracking and payment reconciliation. Vascue Claims handles repetitive, document-heavy work while your team reviews, approves and handles exceptions.
 
-[See it live](https://wa.me/85293027422?text=Hi%20Vascue%2C%20I%20would%20like%20to%20book%20a%20demo)[Read the FAQ](/claims/faq)
+Available on request as an add-on for Growth, Pro and Enterprise.
+
+[Request a claims walkthrough](https://wa.me/85293027422?text=Hi%20Vascue%2C%20I%20would%20like%20to%20book%20a%20demo)[Read the FAQ](/claims/faq)
 
 1.  01Intake & verify
 2.  02Review
@@ -121,7 +123,7 @@ What it will not do
 
 ### Who it fits
 
-Clinics, hospital departments, and billing teams with repetitive, document-heavy insurance work: physiotherapy, rehab, imaging, allied health, and cross-border billing facilitators serving several clinics. Physiotherapy clinics on Cliniko are the first design-partner path; neither is a requirement.
+Clinics, hospital departments, and billing teams with repetitive, document-heavy insurance work: physiotherapy, rehab, imaging, allied health, and cross-border billing facilitators serving several clinics. Physiotherapy clinics on Cliniko are the first market; neither is a requirement.
 
 ### Where it sits
 
@@ -153,11 +155,11 @@ Cliniko is the first native integration and the source of the visit record. Othe
 
 Where does patient data go?
 
-It stays in your clinic's controlled Vascue workspace. Direct identifiers are masked before any content reaches a language model, and Vascue is ISO 27001 certified. The screens on this page show synthetic demo data only.
+It stays in your clinic's controlled Vascue workspace. AI processing runs on models hosted on Microsoft Azure, which don't use your data for training. On the Enterprise plan, PII masking hides names, phone numbers and other identifiers before any content reaches a language model. Vascue is ISO 27001 certified. The screens on this page show synthetic demo data only.
 
 Is it available today?
 
-Yes, through a design-partner programme for clinics, hospital departments, and billing teams with repetitive, document-heavy insurance work. Book a walkthrough to see the full workflow on one of your own claim types.
+Yes, on request, as an add-on on the Growth, Pro and Enterprise plans, for clinics, hospital departments, and billing teams with repetitive, document-heavy insurance work. Book a walkthrough to see the full workflow on one of your own claim types.
 
 Further reading
 
@@ -204,7 +206,7 @@ Further reading
 
 ## This page is the overview. The rest we show live.
 
-Bring one real claim type and one insurer. We'll walk the whole loop on it, from intake to reconciled, and tell you honestly where a pilot would start.
+Bring one real claim type and one insurer. We'll walk the whole loop on it, from intake to reconciled, and tell you honestly where to start.
 
 [Book a walkthrough](https://wa.me/85293027422?text=Hi%20Vascue%2C%20I%20would%20like%20to%20book%20a%20demo)
 

@@ -13,11 +13,22 @@ Vascue TeamAugust 15, 2026Updated August 21, 20264 min read
 
 ![From 'Find Me a Physio' to a Confirmed Appointment](/images/blog/from-find-me-a-physio-to-confirmed-appointment.png)
 
+**On this page**
+
+-   [1\. Find Suitable Options](#article-section-1)
+-   [2\. Verify the Patient](#article-section-2)
+-   [3\. See Real Availability](#article-section-3)
+-   [4\. Make a Proposal, Not a Silent Booking](#article-section-4)
+-   [5\. Keep the Boundaries Clear](#article-section-5)
+-   [What the Clinic Sees](#article-section-6)
+-   [When Things Go Wrong](#article-section-7)
+-   [Where This Stands](#article-section-8)
+
 “Find me a physiotherapist near Central and book Thursday afternoon.”
 
 It sounds like a single request. A responsible healthcare booking flow breaks it into clear, patient-controlled steps.
 
-This is the future-state flow Vascue is researching, not a publicly available booking service today. The design sits beside the [AI Front Desk](/ai-front-desk), which already handles enquiries and bookings for clinics over messaging channels; the difference here is that the patient's own assistant does the asking.
+This is the future-state flow Vascue is researching, not a publicly available booking service today. The design sits beside [Vascue Front Desk](/ai-front-desk), which already handles enquiries and bookings for clinics over messaging channels; the difference here is that the patient's own assistant does the asking.
 
 ## 1\. Find Suitable Options
 
@@ -72,7 +83,7 @@ Vascue is testing this flow with synthetic patients and test calendars, starting
 
 That is the promise worth building toward: less phone tag, without sacrificing consent or trust.
 
-This article is part of the [Agent-ready healthcare (research)](/ai-agents) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Agent-ready healthcare (research)](/ai-agents) for an overview.
 
 Related reading
 
@@ -115,4 +126,4 @@ Related reading
     [Learn more](/blog/the-guardrails-behind-ai-booking-in-healthcare)
     
 
-Part of the [Agent-ready healthcare (research)](/ai-agents) cluster[All articles →](/blog)
+[All articles →](/blog)

@@ -6,11 +6,162 @@ canonical: "https://www.vascue.io/blog"
 
 Resources / Blog
 
-# Ideas for the work behind care.
+# Guides to running a healthcare practice
 
 Practical guidance on patient communication, healthcare operations, claims and responsible AI.
 
 [Explore all resources →](/resources)
+
+## AI front desk and patient journey
+
+Patient communication, booking, reminders, and intake across WhatsApp and the practice-management system.
+
+[Explore Vascue Front Desk →](/ai-front-desk)
+
+-   ![Cliniko WhatsApp Reminders and Booking: How the Integration Works](/images/blog/cliniko-nookal-ai-alternatives-2026.png)
+    
+    Healthcare AI
+    
+    ### Cliniko WhatsApp Reminders and Booking: How the Integration Works
+    
+    How WhatsApp reminders, replies and bookings reach Cliniko with Vascue Front Desk: a worked example at a physio clinic, what changes in Cliniko at each step, setup and limits.
+    
+    June 25, 20266 min read
+    
+    [Learn more](/blog/cliniko-whatsapp-integration)
+    
+-   ![Appointment Reminders, Intake Forms and Follow-Up Messages for Physio Clinics: What to Look For](/images/blog/physio-clinic-appointment-reminders-intake-forms-follow-up-automation.png)
+    
+    Practice Operations
+    
+    ### Appointment Reminders, Intake Forms and Follow-Up Messages for Physio Clinics: What to Look For
+    
+    What Cliniko and Nookal already automate for reminders, intake forms and follow-up, where the native tools stop, and a checklist for choosing workflow automation built for allied health.
+    
+    August 26, 20268 min read
+    
+    [Learn more](/blog/physio-clinic-appointment-reminders-intake-forms-follow-up-automation)
+    
+-   ![When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
+    
+    Practice Operations
+    
+    ### When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails
+    
+    When an AI receptionist should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
+    
+    October 8, 20268 min read
+    
+    [Learn more](/blog/ai-front-desk-human-handoff-approval-audit-trail)
+    
+-   ![AI Receptionist for Nookal Clinics: What Connects, What Stays in Nookal, and What to Ask](/images/blog/ai-receptionist-nookal-clinics.png)
+    
+    Practice Operations
+    
+    ### AI Receptionist for Nookal Clinics: What Connects, What Stays in Nookal, and What to Ask
+    
+    Nookal's built-in AI writes clinical notes, not replies to patients. How AI receptionists connect to Nookal, what two-way sync should really mean, and an 8-point checklist before you connect anything.
+    
+    October 1, 20268 min read
+    
+    [Learn more](/blog/ai-receptionist-nookal-clinics)
+    
+-   ![Best AI Medical Receptionist for Allied Health Clinics in 2026](/images/blog/best-ai-medical-receptionist-allied-health.png)
+    
+    Healthcare AI
+    
+    ### Best AI Medical Receptionist for Allied Health Clinics in 2026
+    
+    The best AI medical receptionists for allied health in 2026, compared: Vascue, BookedSolid, MIEA Health, and Heidi Health on intake, booking, and claims.
+    
+    June 25, 20265 min read
+    
+    [Learn more](/blog/best-ai-medical-receptionist-allied-health)
+    
+-   ![Patient Journey Automation for Allied Health Clinics, End to End](/images/blog/end-to-end-patient-journey-automation-allied-health.png)
+    
+    Healthcare AI
+    
+    ### Patient Journey Automation for Allied Health Clinics, End to End
+    
+    Most clinic AI automates one slice of the journey. Vascue connects patient communication and booking, while a separate product, Vascue Claims, handles provider-side claims.
+    
+    June 26, 20266 min read
+    
+    [Learn more](/blog/end-to-end-patient-journey-automation-allied-health)
+    
+-   ![AI Front Desk for Large Allied Health Clinics: Handling Scale](/images/blog/ai-front-desk-large-allied-health-clinic.png)
+    
+    Healthcare AI
+    
+    ### AI Front Desk for Large Allied Health Clinics: Handling Scale
+    
+    A multi-practitioner clinic must absorb inquiry volume without growing reception headcount. How Vascue Front Desk handles that scale.
+    
+    June 26, 20266 min read
+    
+    [Learn more](/blog/ai-front-desk-large-allied-health-clinic)
+    
+-   ![Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show](/images/blog/patient-journey-analytics-clinic-front-desk.png)
+    
+    Practice Operations
+    
+    ### Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show
+    
+    Patient journey analytics for clinics: the front-desk metrics a practice-management system cannot show, how to calculate each one honestly, and how a practice manager can use them in a fifteen-minute weekly review.
+    
+    October 6, 20268 min read
+    
+    [Learn more](/blog/patient-journey-analytics-clinic-front-desk)
+    
+-   ![From Referral Letter to Quotation: How AI Reads Radiology Referrals in About 60 Seconds](/images/blog/ai-referral-letter-processing-radiology-quotation.png)
+    
+    Healthcare AI
+    
+    ### From Referral Letter to Quotation: How AI Reads Radiology Referrals in About 60 Seconds
+    
+    How AI reads a photographed referral letter and returns an itemised radiology quotation in about 60 seconds: why referrals are hard, the six-step pipeline, what accuracy should mean, and where patient data goes.
+    
+    September 29, 20268 min read
+    
+    [Learn more](/blog/ai-referral-letter-processing-radiology-quotation)
+    
+-   ![Patient Communication AI in a Hong Kong Hospital: A Privacy-First Architecture on AWS](/images/blog/ai-clinic-patient-data-in-house.png)
+    
+    Healthcare AI
+    
+    ### Patient Communication AI in a Hong Kong Hospital: A Privacy-First Architecture on AWS
+    
+    Inside the privacy-first AWS architecture Vascue built for a Hong Kong hospital radiology department, where patient data is de-identified on Vascue's own infrastructure before it ever reaches a hosted model.
+    
+    July 7, 20265 min read
+    
+    [Learn more](/blog/patient-communication-ai-hong-kong-hospital-privacy-first-architecture-aws)
+    
+-   ![Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic](/images/blog/cliniko-vs-front-desk-practice-management-australia.png)
+    
+    Practice Operations
+    
+    ### Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic
+    
+    Cliniko and Smartsoft's Front Desk compared for Australian allied health clinics: hosting, pricing, claiming (HICAPS, Tyro Health, Medicare, DVA), integrations, security and switching.
+    
+    September 3, 20268 min read
+    
+    [Learn more](/blog/cliniko-vs-front-desk-practice-management-australia)
+    
+-   ![What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads](/images/blog/what-is-healthcare-operations-automation.png)
+    
+    Healthcare Operations
+    
+    ### What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads
+    
+    Healthcare operations automation completes the admin work between a patient request and an operational outcome. How it differs from chatbots, RPA and a practice-management system, the five-step mechanism, and a four-part buyer checklist.
+    
+    September 22, 20268 min read
+    
+    [Learn more](/blog/what-is-healthcare-operations-automation)
+    
 
 ## Insurance claims and revenue cycle
 
@@ -149,157 +300,6 @@ Provider-side claims automation: preparation, checks, human review, payer channe
     June 26, 20267 min read
     
     [Learn more](/blog/insurance-claim-automation-clinics-hospitals)
-    
-
-## AI front desk and patient journey
-
-Patient communication, booking, reminders, and intake across WhatsApp and the practice-management system.
-
-[Explore AI Front Desk →](/ai-front-desk)
-
--   ![When Should an AI Front Desk Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
-    
-    Practice Operations
-    
-    ### When Should an AI Front Desk Hand a Patient to Staff? Approval, Takeover and Audit Trails
-    
-    When an AI front desk should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
-    
-    October 8, 20268 min read
-    
-    [Learn more](/blog/ai-front-desk-human-handoff-approval-audit-trail)
-    
--   ![Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show](/images/blog/patient-journey-analytics-clinic-front-desk.png)
-    
-    Practice Operations
-    
-    ### Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show
-    
-    Patient journey analytics for clinics: the front-desk metrics a practice-management system cannot show, how to calculate each one honestly, and how a practice manager can use them in a fifteen-minute weekly review.
-    
-    October 6, 20268 min read
-    
-    [Learn more](/blog/patient-journey-analytics-clinic-front-desk)
-    
--   ![AI Receptionist for Nookal Clinics: What Connects, What Stays in Nookal, and What to Ask](/images/blog/ai-receptionist-nookal-clinics.png)
-    
-    Practice Operations
-    
-    ### AI Receptionist for Nookal Clinics: What Connects, What Stays in Nookal, and What to Ask
-    
-    Nookal's built-in AI writes clinical notes, not replies to patients. How AI receptionists connect to Nookal, what two-way sync should really mean, and an 8-point checklist before you connect anything.
-    
-    October 1, 20268 min read
-    
-    [Learn more](/blog/ai-receptionist-nookal-clinics)
-    
--   ![From Referral Letter to Quotation: How AI Reads Radiology Referrals in About 60 Seconds](/images/blog/ai-referral-letter-processing-radiology-quotation.png)
-    
-    Healthcare AI
-    
-    ### From Referral Letter to Quotation: How AI Reads Radiology Referrals in About 60 Seconds
-    
-    How AI reads a photographed referral letter and returns an itemised radiology quotation in about 60 seconds: why referrals are hard, the six-step pipeline, what accuracy should mean, and where patient data goes.
-    
-    September 29, 20268 min read
-    
-    [Learn more](/blog/ai-referral-letter-processing-radiology-quotation)
-    
--   ![What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads](/images/blog/what-is-healthcare-operations-automation.png)
-    
-    Healthcare Operations
-    
-    ### What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads
-    
-    Healthcare operations automation completes the admin work between a patient request and an operational outcome. How it differs from chatbots, RPA and a practice-management system, the five-step mechanism, and a four-part buyer checklist.
-    
-    September 22, 20268 min read
-    
-    [Learn more](/blog/what-is-healthcare-operations-automation)
-    
--   ![Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic](/images/blog/cliniko-vs-front-desk-practice-management-australia.png)
-    
-    Practice Operations
-    
-    ### Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic
-    
-    Cliniko and Smartsoft's Front Desk compared for Australian allied health clinics: hosting, pricing, claiming (HICAPS, Tyro Health, Medicare, DVA), integrations, security and switching.
-    
-    September 3, 20268 min read
-    
-    [Learn more](/blog/cliniko-vs-front-desk-practice-management-australia)
-    
--   ![Appointment Reminders, Intake Forms and Follow-Up Messages for Physio Clinics: What to Look For](/images/blog/physio-clinic-appointment-reminders-intake-forms-follow-up-automation.png)
-    
-    Practice Operations
-    
-    ### Appointment Reminders, Intake Forms and Follow-Up Messages for Physio Clinics: What to Look For
-    
-    What Cliniko and Nookal already automate for reminders, intake forms and follow-up, where the native tools stop, and a checklist for choosing workflow automation built for allied health.
-    
-    August 26, 20268 min read
-    
-    [Learn more](/blog/physio-clinic-appointment-reminders-intake-forms-follow-up-automation)
-    
--   ![Patient Communication AI in a Hong Kong Hospital: A Privacy-First Architecture on AWS](/images/blog/ai-clinic-patient-data-in-house.png)
-    
-    Healthcare AI
-    
-    ### Patient Communication AI in a Hong Kong Hospital: A Privacy-First Architecture on AWS
-    
-    Inside the privacy-first AWS architecture Vascue built for a Hong Kong hospital radiology department, where patient data is de-identified on Vascue's own infrastructure before it ever reaches a hosted model.
-    
-    July 7, 20265 min read
-    
-    [Learn more](/blog/patient-communication-ai-hong-kong-hospital-privacy-first-architecture-aws)
-    
--   ![AI Front Desk for Large Allied Health Clinics: Handling Scale](/images/blog/ai-front-desk-large-allied-health-clinic.png)
-    
-    Healthcare AI
-    
-    ### AI Front Desk for Large Allied Health Clinics: Handling Scale
-    
-    A multi-practitioner clinic must absorb inquiry volume without growing reception headcount. How Vascue's WhatsApp AI front desk handles that scale.
-    
-    June 26, 20266 min read
-    
-    [Learn more](/blog/ai-front-desk-large-allied-health-clinic)
-    
--   ![Patient Journey Automation for Allied Health Clinics, End to End](/images/blog/end-to-end-patient-journey-automation-allied-health.png)
-    
-    Healthcare AI
-    
-    ### Patient Journey Automation for Allied Health Clinics, End to End
-    
-    Most clinic AI automates one slice of the journey. Vascue connects patient communication and booking, while a separate product, Vascue Claims, handles provider-side claims.
-    
-    June 26, 20266 min read
-    
-    [Learn more](/blog/end-to-end-patient-journey-automation-allied-health)
-    
--   ![Best AI Medical Receptionist for Allied Health Clinics in 2026](/images/blog/best-ai-medical-receptionist-allied-health.png)
-    
-    Healthcare AI
-    
-    ### Best AI Medical Receptionist for Allied Health Clinics in 2026
-    
-    The best AI medical receptionists for allied health in 2026, compared: Vascue, BookedSolid, MIEA Health, and Heidi Health on intake, booking, and claims.
-    
-    June 25, 20265 min read
-    
-    [Learn more](/blog/best-ai-medical-receptionist-allied-health)
-    
--   ![Vascue for Cliniko and Nookal: AI WhatsApp Intake and Booking](/images/blog/cliniko-nookal-ai-alternatives-2026.png)
-    
-    Healthcare AI
-    
-    ### Vascue for Cliniko and Nookal: AI WhatsApp Intake and Booking
-    
-    Vascue adds WhatsApp intake and booking around Cliniko and Nookal. Cliniko is also the first connected source for Vascue's broader claims platform.
-    
-    June 25, 20265 min read
-    
-    [Learn more](/blog/vascue-cliniko-nookal-integration)
     
 
 ## Agent-ready healthcare

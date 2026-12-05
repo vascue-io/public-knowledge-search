@@ -6,7 +6,7 @@ canonical: "https://www.vascue.io/insights"
 
 Vascue Insights
 
-# See what is happening. Know where to act.
+# See where patient requests are waiting.
 
 Bring operational data and dashboards into one view. With AI-assisted questions, you can understand performance, identify bottlenecks and decide where your team needs to act.
 

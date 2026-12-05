@@ -9,13 +9,26 @@ canonical: "https://www.vascue.io/blog/cliniko-vs-front-desk-practice-management
 
 # Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic
 
-Vascue TeamSeptember 3, 20268 min read
+Vascue TeamSeptember 3, 2026Updated November 12, 20268 min read
 
 ![Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic](/images/blog/cliniko-vs-front-desk-practice-management-australia.png)
+
+**On this page**
+
+-   [What Is the Actual Difference Between Cliniko and Front Desk?](#article-section-1)
+-   [How Do Cliniko and Front Desk Compare on Price?](#article-section-2)
+-   [Feature by Feature](#article-section-3)
+-   [Claiming: HICAPS, Tyro Health, Medicare, DVA, NDIS, Workers Compensation](#article-section-4)
+-   [Integrations and Automation](#article-section-5)
+-   [Security, Backups and Data Ownership](#article-section-6)
+-   [Which One Should a Clinic Choose?](#article-section-7)
+-   [FAQ](#article-section-8)
 
 Cliniko is a cloud practice management system priced per practitioner band; Front Desk by Smartsoft is a Windows desktop system sold as a perpetual licence or a per-user subscription, and the choice between them is mostly a choice between hosting models. Both run the diary, notes, invoicing and reminders an Australian allied health clinic needs. They differ on where the data lives, who does the backups, how claiming terminals connect, what the bill looks like after three years, and how much of the system other software can reach.
 
 This comparison is factual and sourced from both vendors' own pages, checked on 21 August 2026. It is not a ranking; prices and features change, so confirm anything decisive on the vendor's page. The right answer depends on whether the clinic wants a server it controls or a subscription it does not have to think about.
+
+A note on names: Front Desk in this article is Smartsoft's practice management system. It is not Vascue Front Desk, an AI receptionist for clinics, on WhatsApp, which works with both systems.
 
 ## What Is the Actual Difference Between Cliniko and Front Desk?
 
@@ -37,89 +50,23 @@ The pattern: Front Desk's perpetual licence can be cheaper over many years for a
 
 ## Feature by Feature
 
-Feature
+| Feature | Cliniko | Front Desk (Smartsoft) |
+| --- | --- | --- |
+| Hosting | Cloud (AWS), Australian data region | Windows desktop or server, SQL Server; clinic-managed |
+| Pricing | USD 45 to 395 per month by practitioner band, all features | AUD 3,995 licence plus 685 per extra user, or from 90 per user per month plus 359 setup; add-ons priced separately |
+| Appointment diary | Day, week, practitioner views; recurring and group bookings | Day, week or month view; group bookings |
+| Online booking | Included | Patient Booking Gateway add-on, from 63 to 69 per month |
+| SMS and email reminders | Included; SMS 10 US cents | Included; SMS 10 to 16 cents ex GST; sent the day before at a set time |
+| Online intake forms | Customised intake forms, questionnaires and surveys | Not documented on Smartsoft's help site |
+| Clinical notes | Templates, body charts | Templates, body charts, integrated word processor |
+| Telehealth | Built in, up to four participants | Third-party only (Physitrack, Coviu, Zoom), set up outside Front Desk |
+| Invoicing | Invoices, online payments via Stripe | Invoices, EFTPOS, BPAY, future billings, quotations, stock control |
+| Reporting | Standard reports, CSV export | Reports to PDF, Excel and CSV; Insights dashboard |
+| Multi-location | Unlimited locations included | Additional clinic licence, price on application |
+| Waitlist | Yes | Yes |
+| Letters | Templates, emailed from the account | Integrated medical word processor |
 
-Cliniko
-
-Front Desk (Smartsoft)
-
-Hosting
-
-Cloud (AWS), Australian data region
-
-Windows desktop or server, SQL Server; clinic-managed
-
-Pricing
-
-USD 45 to 395 per month by practitioner band, all features
-
-AUD 3,995 licence plus 685 per extra user, or from 90 per user per month plus 359 setup; add-ons priced separately
-
-Appointment diary
-
-Day, week, practitioner views; recurring and group bookings
-
-[Day, week or month view](https://www.smartsoft.com.au/front-desk); group bookings
-
-Online booking
-
-Included
-
-Patient Booking Gateway add-on, from 63 to 69 per month
-
-SMS and email reminders
-
-Included; SMS 10 US cents
-
-Included; SMS 10 to 16 cents ex GST; [sent the day before at a set time](https://help.smartsoft.com.au/en/articles/4193834-automatic-sms-appointment-reminders-and-booking-confirmations)
-
-Online intake forms
-
-[Customised intake forms, questionnaires and surveys](https://www.cliniko.com/features/health-records/patient-forms/)
-
-Not documented on Smartsoft's help site
-
-Clinical notes
-
-Templates, body charts
-
-Templates, body charts, integrated word processor
-
-Telehealth
-
-[Built in, up to four participants](https://www.cliniko.com/features/appointments/telehealth/)
-
-Third-party only (Physitrack, Coviu, Zoom), [set up outside Front Desk](https://help.smartsoft.com.au/en/articles/4193836-telehealth-appointments-in-front-desk)
-
-Invoicing
-
-Invoices, online payments via Stripe
-
-Invoices, EFTPOS, BPAY, future billings, quotations, stock control
-
-Reporting
-
-Standard reports, CSV export
-
-Reports to PDF, Excel and CSV; Insights dashboard
-
-Multi-location
-
-Unlimited locations included
-
-Additional clinic licence, price on application
-
-Waitlist
-
-Yes
-
-Yes
-
-Letters
-
-Templates, emailed from the account
-
-Integrated medical word processor
+**Replies to SMS reminders.** Both systems receive a patient's reply. In Cliniko it appears in the patient's [communications log](https://help.cliniko.com/en/articles/1023851-using-the-communications-log); in Front Desk it appears in the [Messages tab of the Appointment Book](https://help.smartsoft.com.au/en/articles/4193696-making-the-most-of-sms-in-front-desk), and a reply of "Yes" can [mark the appointment as confirmed automatically](https://help.smartsoft.com.au/en/articles/4193694-automatic-appointment-status-change-upon-sms-reply). Neither vendor's help pages describe a reply that reschedules or cancels the appointment, so a request like "Can I move to Thursday?" still needs someone to read it and rebook (checked 12 November 2026). Our guide to [automated appointment reminders for physio clinics](/blog/physio-clinic-appointment-reminders-intake-forms-follow-up-automation) covers who handles those replies.
 
 ## Claiming: HICAPS, Tyro Health, Medicare, DVA, NDIS, Workers Compensation
 
@@ -143,7 +90,7 @@ Private health claiming for insurer-funded patients outside these terminals, and
 
 **Front Desk** lists [fourteen integration articles](https://help.smartsoft.com.au/en/collections/2426062-integrations): Xero (self-installed, Front Desk 21.0 or later), Physitrack (exercise programme PDFs [uploaded automatically to the patient file](https://help.smartsoft.com.au/en/articles/4193740-front-desk-physitrack-integration)), HICAPS, MailChimp, WorkCover Queensland, barcode scanners and calendar feeds. We could not find a public API for Front Desk on Smartsoft's sites.
 
-Practically, that means tools that sync with the diary through an API, such as AI booking assistants (Vascue's two-way WhatsApp front desk included), connect to [Cliniko](/cliniko) and [Nookal](/nookal) rather than to Front Desk. A Front Desk clinic that wants that class of automation is looking at PracSuite or a cloud move.
+Vascue can still connect to Front Desk: we set up the connection with each clinic during onboarding.
 
 ## Security, Backups and Data Ownership
 
@@ -163,6 +110,8 @@ Choose **Front Desk** when the clinic wants the database on its own premises, ru
 
 Choose **Cliniko** when the clinic has or plans more than one location, has practitioners or admin working remotely, wants telehealth and online intake built in, wants predictable per-practitioner pricing with no IT overhead, or intends to connect other software (accounting, exercise prescription, booking assistants) through an API.
 
+Clinics that choose Cliniko can read [how WhatsApp reminders and bookings reach Cliniko](/blog/cliniko-whatsapp-integration).
+
 If the deciding factor is "we want Front Desk but in the cloud", the honest answer is that Smartsoft's path is PracSuite, and it should be evaluated on its own terms rather than assumed to be Front Desk with a browser.
 
 ## FAQ
@@ -173,16 +122,38 @@ If the deciding factor is "we want Front Desk but in the cloud", the honest answ
 
 **Can we move from Front Desk to Cliniko without losing data?** Clinical data moves: Cliniko runs a free managed transfer of clients, appointments, notes, attachments and letters. Financial history does not transfer, and Smartsoft charges to decrypt the database for export, so keep Front Desk read-only for the period you need invoice history.
 
-**Does Vascue work with Front Desk?** Not directly. Vascue's two-way booking sync is built on the Cliniko and Nookal APIs, and we could not find a public API for Front Desk. Front Desk clinics usually reach us when they are evaluating a cloud move; we are happy to walk through what the booking and claims workflows look like on Cliniko or Nookal before you decide.
+[Book a demo](https://api.whatsapp.com/send/?phone=85293027422&text=Hi+Vascue%2C+I+would+like+to+see+a+demo&type=phone_number&app_absent=0) and we will show Vascue Front Desk running on whichever system your clinic keeps.
 
-[Book a demo](https://api.whatsapp.com/send/?phone=85293027422&text=Hi+Vascue%2C+I+would+like+to+see+a+demo&type=phone_number&app_absent=0) and we will show the front desk running on whichever system your clinic keeps.
-
-This article is part of the [AI Front Desk](/ai-front-desk) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Front Desk](/ai-front-desk) for an overview and a demo.
 
 Related reading
 
 ## Keep reading
 
+-   ![When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
+    
+    Practice Operations
+    
+    ### When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails
+    
+    When an AI receptionist should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
+    
+    8 min read
+    
+    [Learn more](/blog/ai-front-desk-human-handoff-approval-audit-trail)
+    
+-   ![Cliniko WhatsApp Reminders and Booking: How the Integration Works](/images/blog/cliniko-nookal-ai-alternatives-2026.png)
+    
+    Healthcare AI
+    
+    ### Cliniko WhatsApp Reminders and Booking: How the Integration Works
+    
+    How WhatsApp reminders, replies and bookings reach Cliniko with Vascue Front Desk: a worked example at a physio clinic, what changes in Cliniko at each step, setup and limits.
+    
+    6 min read
+    
+    [Learn more](/blog/cliniko-whatsapp-integration)
+    
 -   ![Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show](/images/blog/patient-journey-analytics-clinic-front-desk.png)
     
     Practice Operations
@@ -195,29 +166,5 @@ Related reading
     
     [Learn more](/blog/patient-journey-analytics-clinic-front-desk)
     
--   ![What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads](/images/blog/what-is-healthcare-operations-automation.png)
-    
-    Healthcare Operations
-    
-    ### What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads
-    
-    Healthcare operations automation completes the admin work between a patient request and an operational outcome. How it differs from chatbots, RPA and a practice-management system, the five-step mechanism, and a four-part buyer checklist.
-    
-    8 min read
-    
-    [Learn more](/blog/what-is-healthcare-operations-automation)
-    
--   ![Patient Journey Automation for Allied Health Clinics, End to End](/images/blog/end-to-end-patient-journey-automation-allied-health.png)
-    
-    Healthcare AI
-    
-    ### Patient Journey Automation for Allied Health Clinics, End to End
-    
-    Most clinic AI automates one slice of the journey. Vascue connects patient communication and booking, while a separate product, Vascue Claims, handles provider-side claims.
-    
-    6 min read
-    
-    [Learn more](/blog/end-to-end-patient-journey-automation-allied-health)
-    
 
-Part of the [AI Front Desk](/ai-front-desk) cluster[All articles →](/blog)
+[All articles →](/blog)

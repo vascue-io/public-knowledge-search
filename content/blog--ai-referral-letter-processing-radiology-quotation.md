@@ -13,6 +13,18 @@ Vascue TeamSeptember 29, 20268 min read
 
 ![From Referral Letter to Quotation: How AI Reads Radiology Referrals in About 60 Seconds](/images/blog/ai-referral-letter-processing-radiology-quotation.png)
 
+**On this page**
+
+-   [Why Is a Referral Letter So Hard for Software to Read?](#article-section-1)
+-   [Why Is Reading the Letter Only Half the Job?](#article-section-2)
+-   [How Does AI Turn a Referral Photo Into an Itemised Quotation?](#article-section-3)
+-   [Three Ways to Handle a Referral Photo](#article-section-4)
+-   [What Does "Accuracy" Mean for a Referral Reader?](#article-section-5)
+-   [Where Does Patient Data Go?](#article-section-6)
+-   [What the Hong Kong Radiology Deployment Shows](#article-section-7)
+-   [A Checklist Before You Automate Referral Intake](#article-section-8)
+-   [FAQ](#article-section-9)
+
 AI referral letter processing is software that reads a photographed or scanned referral, extracts the examinations the doctor requested, and matches them to a department's price catalogue and rules, so the patient gets an itemised quotation without staff retyping the letter. In a hospital radiology department in Hong Kong, that work now resolves in around 60 seconds per image-based referral, against a catalogue of more than 1,000 examination items, with staff reviewing every appointment request before it is confirmed. The hard part is not the conversation with the patient. It is the letter.
 
 This guide explains why referrals are difficult for software, the steps between a phone photo and a quotation, what "accuracy" should mean when you evaluate a system, and where patient data goes along the way.
@@ -48,51 +60,13 @@ The pipeline has six steps. Each one exists because a shortcut fails in producti
 
 ## Three Ways to Handle a Referral Photo
 
-Manual front desk
-
-Generic OCR or a direct hosted-model call
-
-Healthcare-tuned pipeline with a privacy boundary
-
-Handwriting, shorthand, mixed Chinese-English
-
-Handled by experienced staff
-
-Frequently misread
-
-Tuned to the documents the department actually receives
-
-Matching to a 1,000+ item catalogue
-
-Staff look it up
-
-Not built in
-
-Rules and pricing applied in the pipeline
-
-Patient data
-
-Stays in the hospital
-
-Raw letter sent to an external service
-
-Identifiers masked in-region before downstream AI tasks
-
-After-hours enquiries
-
-Wait until morning
-
-Depends on the tool
-
-Answered around the clock
-
-Staff role
-
-Every step
-
-Checking output they did not trust
-
-Review, confirmation and exceptions
+|  | Manual front desk | Generic OCR or a direct hosted-model call | Healthcare-tuned pipeline with a privacy boundary |
+| --- | --- | --- | --- |
+| Handwriting, shorthand, mixed Chinese-English | Handled by experienced staff | Frequently misread | Tuned to the documents the department actually receives |
+| Matching to a 1,000+ item catalogue | Staff look it up | Not built in | Rules and pricing applied in the pipeline |
+| Patient data | Stays in the hospital | Raw letter sent to an external service | Identifiers masked in-region before downstream AI tasks |
+| After-hours enquiries | Wait until morning | Depends on the tool | Answered around the clock |
+| Staff role | Every step | Checking output they did not trust | Review, confirmation and exceptions |
 
 ## What Does "Accuracy" Mean for a Referral Reader?
 
@@ -106,7 +80,7 @@ The Hong Kong deployment reports the third: [staff rate 99.5% of AI responses as
 
 ## Where Does Patient Data Go?
 
-Referral letters carry names, dates of birth and other personal data, so sending them to an external model service outright breaks data protection standards. In the case study, document processing and de-identification run on Vascue's own infrastructure in AWS's ap-east-1 (Hong Kong) region, local to the hospital, and identifying details are masked before content reaches downstream AI tasks. Local GPU-accelerated compute in that region was a hard requirement, because it is what makes keeping the sensitive layer in-region practical.
+Referral letters carry names, dates of birth and other personal data, and this hospital required that they never reach an external model service in raw form. In the case study, document processing and de-identification run on Vascue's own infrastructure in AWS's ap-east-1 (Hong Kong) region, local to the hospital, and identifying details are masked before content reaches downstream AI tasks. Local GPU-accelerated compute in that region was a hard requirement, because it is what makes keeping the sensitive layer in-region practical.
 
 Residual re-identification risk is managed through data minimisation, access controls, audit logging and contractual restrictions on downstream processing. The de-identification layer is monitored, logged and reviewed under Vascue's ISO 27001 controls, with a human in that review loop, and the AWS infrastructure holds ISO 27001, 27017, 27018, SOC 2 and CSA STAR certifications. We cover the guardrail side of automated healthcare workflows in more depth in [the guardrails behind AI booking in healthcare](/blog/the-guardrails-behind-ai-booking-in-healthcare).
 
@@ -114,43 +88,18 @@ Residual re-identification risk is managed through data minimisation, access con
 
 Vascue runs this workflow for a hospital radiology department in Hong Kong, first described in a [paid post on the South China Morning Post](https://www.scmp.com/presented/tech/topics/generative-ai-and-cloud-services/article/3359561/patient-communication-ai-hong-kong-hospital-privacy-first-architecture-aws) sponsored by AWS Hong Kong and updated in [our case study](/blog/patient-communication-ai-hong-kong-hospital-privacy-first-architecture-aws). As of August 2026:
 
-Measure
+| Measure | Result |
+| --- | --- |
+| Patients served | 8,000+ |
+| Messages processed | 150,000+ |
+| Successful bookings | 4,500+ |
+| Text enquiry response | 20 to 30 seconds |
+| Image-based referral to quotation | Around 60 seconds |
+| After-hours enquiries handled | Roughly 46 a day |
+| Enquiries progressing to a booking | Around half |
+| AI responses rated correct by staff | 99.5% |
 
-Result
-
-Patients served
-
-8,000+
-
-Messages processed
-
-150,000+
-
-Successful bookings
-
-4,500+
-
-Text enquiry response
-
-20 to 30 seconds
-
-Image-based referral to quotation
-
-Around 60 seconds
-
-After-hours enquiries handled
-
-Roughly 46 a day
-
-Enquiries progressing to a booking
-
-Around half
-
-AI responses rated correct by staff
-
-99.5%
-
-The after-hours figure is the one departments tend to underestimate: roughly 46 enquiries a day that previously went unanswered overnight. This is the workflow Vascue's AI Front Desk runs for hospital departments: the patient messages on WhatsApp, the quotation comes back in the thread, and staff keep the confirmation step.
+The after-hours figure is the one departments tend to underestimate: roughly 46 enquiries a day that previously went unanswered overnight. This is the workflow Vascue Front Desk runs for hospital departments: the patient messages on WhatsApp, the quotation comes back in the thread, and staff keep the confirmation step.
 
 ## A Checklist Before You Automate Referral Intake
 
@@ -169,51 +118,51 @@ The after-hours figure is the one departments tend to underestimate: roughly 46 
 
 **Is it safe to send referral letters to an AI model?** Not as raw documents. Referral letters carry names, dates of birth and other personal data, so identifying details should be masked on controlled infrastructure in the hospital's cloud region before any content reaches downstream AI tasks, with access controls, audit logging and a certified security management system around that boundary.
 
-**Does AI replace radiology front-desk staff?** No. Vascue's AI Front Desk takes the high-volume work of reading referrals, quoting and answering routine questions on WhatsApp around the clock, while staff review every appointment request, handle exceptions and keep attention on the patients who need clinical judgment.
+**Does AI replace radiology front-desk staff?** No. Vascue Front Desk takes the high-volume work of reading referrals, quoting and answering routine questions on WhatsApp around the clock, while staff review every appointment request, handle exceptions and keep attention on the patients who need clinical judgment.
 
 [Book a demo](https://api.whatsapp.com/send/?phone=85293027422&text=Hi+Vascue%2C+I+would+like+to+see+a+demo&type=phone_number&app_absent=0) and we will walk through the six steps against the referrals your department actually receives.
 
-This article is part of the [AI Front Desk](/ai-front-desk) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Front Desk](/ai-front-desk) for an overview and a demo.
 
 Related reading
 
 ## Keep reading
 
--   ![Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show](/images/blog/patient-journey-analytics-clinic-front-desk.png)
+-   ![When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
     
     Practice Operations
     
-    ### Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show
+    ### When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails
     
-    Patient journey analytics for clinics: the front-desk metrics a practice-management system cannot show, how to calculate each one honestly, and how a practice manager can use them in a fifteen-minute weekly review.
-    
-    8 min read
-    
-    [Learn more](/blog/patient-journey-analytics-clinic-front-desk)
-    
--   ![What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads](/images/blog/what-is-healthcare-operations-automation.png)
-    
-    Healthcare Operations
-    
-    ### What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads
-    
-    Healthcare operations automation completes the admin work between a patient request and an operational outcome. How it differs from chatbots, RPA and a practice-management system, the five-step mechanism, and a four-part buyer checklist.
+    When an AI receptionist should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
     
     8 min read
     
-    [Learn more](/blog/what-is-healthcare-operations-automation)
+    [Learn more](/blog/ai-front-desk-human-handoff-approval-audit-trail)
     
--   ![Patient Journey Automation for Allied Health Clinics, End to End](/images/blog/end-to-end-patient-journey-automation-allied-health.png)
+-   ![Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic](/images/blog/cliniko-vs-front-desk-practice-management-australia.png)
+    
+    Practice Operations
+    
+    ### Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic
+    
+    Cliniko and Smartsoft's Front Desk compared for Australian allied health clinics: hosting, pricing, claiming (HICAPS, Tyro Health, Medicare, DVA), integrations, security and switching.
+    
+    8 min read
+    
+    [Learn more](/blog/cliniko-vs-front-desk-practice-management-australia)
+    
+-   ![Cliniko WhatsApp Reminders and Booking: How the Integration Works](/images/blog/cliniko-nookal-ai-alternatives-2026.png)
     
     Healthcare AI
     
-    ### Patient Journey Automation for Allied Health Clinics, End to End
+    ### Cliniko WhatsApp Reminders and Booking: How the Integration Works
     
-    Most clinic AI automates one slice of the journey. Vascue connects patient communication and booking, while a separate product, Vascue Claims, handles provider-side claims.
+    How WhatsApp reminders, replies and bookings reach Cliniko with Vascue Front Desk: a worked example at a physio clinic, what changes in Cliniko at each step, setup and limits.
     
     6 min read
     
-    [Learn more](/blog/end-to-end-patient-journey-automation-allied-health)
+    [Learn more](/blog/cliniko-whatsapp-integration)
     
 
-Part of the [AI Front Desk](/ai-front-desk) cluster[All articles →](/blog)
+[All articles →](/blog)

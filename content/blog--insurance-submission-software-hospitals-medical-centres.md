@@ -13,6 +13,16 @@ Vascue TeamSeptember 24, 20268 min read
 
 ![Insurance Submission Software for Hospitals and Medical Centres: A Buyer's Guide](/images/blog/insurance-submission-software-hospitals-medical-centres.png)
 
+**On this page**
+
+-   [What Does Insurance Submission Software Actually Do?](#article-section-1)
+-   [Which Claims Channels Does a Hospital Have to Work With?](#article-section-2)
+-   [The Three Architectures You Will Be Offered](#article-section-3)
+-   [Why Should the Final Submission Stay With Staff?](#article-section-4)
+-   [A Selection Checklist](#article-section-5)
+-   [What Should You Ask Before You Sign?](#article-section-6)
+-   [FAQ](#article-section-7)
+
 Insurance submission software for a hospital or medical centre is the layer that assembles a claim from clinical and billing records, sends it through each payer's approved channel, and tracks it until the remittance is reconciled, with staff approving what goes out. The submit button is the easy part. The hard part is that one admission can touch several payers and channels, each with its own documents, eligibility rules and remittance format, and a claim is not finished until the money that arrived matches the money expected.
 
 This guide is for hospitals and multi-site medical centres outside the US. It covers what the software should do end to end, the claims channels it has to work with, the three architectures you will be offered, and the questions that separate them.
@@ -52,59 +62,14 @@ The practical point: a hospital's payer mix spans a national channel, a clearing
 
 **3\. Attended automation.** Software assembles and validates the claim from source records, prepares it for the correct channel (including portals that have no API), and a member of staff reviews it and makes the final submission. The same system then tracks status and reconciles the remittance. We explain why that human step matters in [insurance portal automation and the human click](/blog/human-in-the-loop-insurance-portal-automation).
 
-Portal by portal
-
-Channel integration
-
-Attended automation
-
-Payer coverage
-
-Any payer staff can log in to
-
-Payers on that channel only
-
-Structured channels plus configured portals and packs
-
-Where claim data comes from
-
-Re-keyed by staff
-
-Billing system export
-
-Source records, with a link per value
-
-Who makes the final submission
-
-Staff
-
-The system
-
-Staff, after review
-
-Validation before sending
-
-Staff experience
-
-Channel-level format checks
-
-Payer rules plus source consistency checks
-
-Remittance and reconciliation
-
-Manual, from statements
-
-Structured remittance, matching varies
-
-Matched to claim lines, shortfalls surfaced
-
-Main risk
-
-Cost, backlog, key errors
-
-Long tail left manual
-
-Needs per-payer setup before it is useful
+|  | Portal by portal | Channel integration | Attended automation |
+| --- | --- | --- | --- |
+| Payer coverage | Any payer staff can log in to | Payers on that channel only | Structured channels plus configured portals and packs |
+| Where claim data comes from | Re-keyed by staff | Billing system export | Source records, with a link per value |
+| Who makes the final submission | Staff | The system | Staff, after review |
+| Validation before sending | Staff experience | Channel-level format checks | Payer rules plus source consistency checks |
+| Remittance and reconciliation | Manual, from statements | Structured remittance, matching varies | Matched to claim lines, shortfalls surfaced |
+| Main risk | Cost, backlog, key errors | Long tail left manual | Needs per-payer setup before it is useful |
 
 Most hospitals end up running all three at once. The buying decision is which layer ties them together, so that one queue shows every claim regardless of channel.
 
@@ -146,11 +111,11 @@ Start narrow. One department with a repetitive, document-heavy claim type and a 
 
 **Can claim reconciliation be automated for hospitals?** The matching can. Software can pair each remittance line with the claim line it pays and surface shortfalls, patient responsibility and unmatched payments. Deciding whether to appeal, rebill or write off a difference should stay with the billing team, with the reason recorded.
 
-**Where does Vascue fit?** Vascue Claims is available through a design-partner programme. It builds a validated, source-linked claim from connected records, prepares submission through the payer channels confirmed for each provider during onboarding, keeps the final submission with staff, and tracks each claim through to reconciliation, under an ISO 27001-certified information security management system.
+**Where does Vascue fit?** Vascue Claims is available on request as an add-on on the Growth, Pro and Enterprise plans. It builds a validated, source-linked claim from connected records, prepares submission through the payer channels confirmed for each provider during onboarding, keeps the final submission with staff, and tracks each claim through to reconciliation, under an ISO 27001-certified information security management system.
 
 [Book a demo](https://api.whatsapp.com/send/?phone=85293027422&text=Hi+Vascue%2C+I+would+like+to+see+a+demo&type=phone_number&app_absent=0) and we will map your top payers to the three architectures, starting with one department.
 
-This article is part of the [Vascue Claims](/claims) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Claims](/claims) for an overview and a demo.
 
 Related reading
 
@@ -193,4 +158,4 @@ Related reading
     [Learn more](/blog/insurance-claim-automation-clinics-hospitals)
     
 
-Part of the [Vascue Claims](/claims) cluster[All articles →](/blog)
+[All articles →](/blog)

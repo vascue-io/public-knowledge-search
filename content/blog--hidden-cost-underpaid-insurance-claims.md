@@ -13,6 +13,16 @@ Vascue TeamAugust 6, 2026Updated October 20, 20266 min read
 
 ![The Hidden Cost of Underpaid Insurance Claims (and How Clinics Detect and Recover Them)](/images/blog/hidden-cost-underpaid-insurance-claims.png)
 
+**On this page**
+
+-   [The Four Ways Revenue Leaks Silently](#article-section-1)
+-   [Why This Survives in Well-Run Clinics](#article-section-2)
+-   [A Self-Audit Any Clinic Can Run This Month](#article-section-3)
+-   [How to Detect Underpaid Claims Automatically](#article-section-4)
+-   [How Do Hospitals Identify Commercial Insurance Underpayments?](#article-section-5)
+-   [What Recovery Looks Like](#article-section-6)
+-   [FAQ](#article-section-7)
+
 [Denied claims](/blog/why-health-insurance-claims-get-rejected) announce themselves. Underpaid claims can be harder to spot. Claim underpayment is the gap between what a clinic expected under the applicable agreement and what the insurer actually paid, after valid adjustments and patient responsibility are accounted for. A shortfall can disappear into accounting noise when batch payments are not matched line by line against claims. There is no responsible universal estimate for the size of that gap; the clinic has to measure its own payer data.
 
 ## The Four Ways Revenue Leaks Silently
@@ -72,11 +82,11 @@ Whether a shortfall can be challenged depends on the payer agreement, reason, ev
 
 **How far back can underpayments be recovered?** Each insurer sets its own dispute window. Recent shortfalls are very recoverable; the further back, the harder. That is another argument for continuous rather than annual reconciliation.
 
-**What does insurance remittance automation do?** It matches each remittance line to its invoice line automatically, flags shortfalls against the agreed fee schedule, and queues the exceptions for staff to dispute. Vascue runs this matching inside Vascue Claims, available through a design-partner programme; remittance sources and clinic-specific payer rules are configured per clinic during onboarding.
+**What does insurance remittance automation do?** It matches each remittance line to its invoice line automatically, flags shortfalls against the agreed fee schedule, and queues the exceptions for staff to dispute. Vascue runs this matching inside Vascue Claims, available on request as an add-on on the Growth, Pro and Enterprise plans; remittance sources and clinic-specific payer rules are configured per clinic during onboarding.
 
-[Contact Vascue](/contact-us) to define a reconciliation pilot without sending patient data through the public site.
+[Contact Vascue](/contact-us) to map your reconciliation workflow without sending patient data through the public site.
 
-This article is part of the [Vascue Claims](/claims) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Claims](/claims) for an overview and a demo.
 
 Related reading
 
@@ -119,4 +129,4 @@ Related reading
     [Learn more](/blog/insurance-submission-software-hospitals-medical-centres)
     
 
-Part of the [Vascue Claims](/claims) cluster[All articles →](/blog)
+[All articles →](/blog)

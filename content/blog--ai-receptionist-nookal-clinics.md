@@ -13,6 +13,19 @@ Vascue TeamOctober 1, 20268 min read
 
 ![AI Receptionist for Nookal Clinics: What Connects, What Stays in Nookal, and What to Ask](/images/blog/ai-receptionist-nookal-clinics.png)
 
+**On this page**
+
+-   [Does Nookal Have an AI Receptionist Built In?](#article-section-1)
+-   [What Does Nookal Already Automate?](#article-section-2)
+-   [How Do Third-Party Tools Connect to Nookal?](#article-section-3)
+-   [What Should "Two-Way Sync" Actually Mean?](#article-section-4)
+-   [Phone, Web Chat or WhatsApp: Which Channel Should Answer?](#article-section-5)
+-   [Do Practitioner and Location Rules Carry Over?](#article-section-6)
+-   [How the Options Compare](#article-section-7)
+-   [An 8-Point Checklist Before You Connect Anything to Nookal](#article-section-8)
+-   [What Stays in Nookal](#article-section-9)
+-   [FAQ](#article-section-10)
+
 An AI receptionist for a Nookal clinic is software that answers patient calls or messages, reads live availability from Nookal, and books, reschedules or cancels appointments in the Nookal diary itself, so the practice-management system stays the only record. Nookal does not ship one: its built-in AI is for clinical notes, and AI reception comes from integration partners that connect through the Nookal API. The real buying decision is therefore not which AI sounds most human, but which channel it answers on, how deeply it writes back to Nookal, and which of your rules it follows.
 
 This guide is written for an Australian allied health practice on Nookal, but the tests apply to any clinic adding a reception layer on top of a cloud practice-management system (PMS).
@@ -50,41 +63,13 @@ Two practical consequences for a clinic owner:
 
 Almost every vendor says "two-way sync". Ask for a demonstration of these five behaviours on a test location before you sign:
 
-Test
-
-What good looks like
-
-Warning sign
-
-Availability
-
-Slots are read from Nookal at the moment they are offered
-
-Availability cached hourly, or copied into the tool's own calendar
-
-New booking
-
-Appears in the Nookal diary with the right practitioner, location and appointment type
-
-Lands as a generic "phone booking" someone has to fix
-
-Reschedule and cancel
-
-Written back to Nookal, and the freed slot is offered to the next patient
-
-Sent to staff as a note to action by hand
-
-Diary change by staff
-
-A change made in Nookal is reflected in the patient's conversation
-
-The tool keeps confirming the old time
-
-Patient matching
-
-Existing patients are matched to their Nookal record; new ones are created once
-
-Duplicate patient records after a week of use
+| Test | What good looks like | Warning sign |
+| --- | --- | --- |
+| Availability | Slots are read from Nookal at the moment they are offered | Availability cached hourly, or copied into the tool's own calendar |
+| New booking | Appears in the Nookal diary with the right practitioner, location and appointment type | Lands as a generic "phone booking" someone has to fix |
+| Reschedule and cancel | Written back to Nookal, and the freed slot is offered to the next patient | Sent to staff as a note to action by hand |
+| Diary change by staff | A change made in Nookal is reflected in the patient's conversation | The tool keeps confirming the old time |
+| Patient matching | Existing patients are matched to their Nookal record; new ones are created once | Duplicate patient records after a week of use |
 
 The principle behind all five: the tool may keep a conversation history, but it should not keep a parallel patient list or a parallel diary. Nookal stays the record.
 
@@ -106,55 +91,12 @@ The diary is only half the rulebook. A receptionist also knows that initial cons
 
 ## How the Options Compare
 
-Option
-
-Answers the first enquiry after hours
-
-Books into the Nookal diary
-
-Handles free-text replies
-
-Main risk
-
-Nookal native (online bookings, two-way SMS, recalls)
-
-No, only self-booking
-
-Yes, natively
-
-Captures them; staff act
-
-Question-first patients leave
-
-Generic AI phone receptionist, not PMS-connected
-
-Yes, by phone
-
-No, takes a message or emails staff
-
-Partly
-
-Double entry, a second record
-
-PMS-connected AI assistant (Nookal integration partners on phone or messaging, including Vascue on WhatsApp)
-
-Yes
-
-Yes, through the Nookal API
-
-Yes, with handoff to staff
-
-Rules and sync depth vary; test them
-
-Human answering service
-
-Yes, within contracted hours
-
-Only if given Nookal logins
-
-Yes
-
-Cost per call, staff access management
+| Option | Answers the first enquiry after hours | Books into the Nookal diary | Handles free-text replies | Main risk |
+| --- | --- | --- | --- | --- |
+| Nookal native (online bookings, two-way SMS, recalls) | No, only self-booking | Yes, natively | Captures them; staff act | Question-first patients leave |
+| Generic AI phone receptionist, not PMS-connected | Yes, by phone | No, takes a message or emails staff | Partly | Double entry, a second record |
+| PMS-connected AI assistant (tools that connect through the Nookal API, on phone or messaging, including Vascue on WhatsApp) | Yes | Yes, through the Nookal API | Yes, with handoff to staff | Rules and sync depth vary; test them |
+| Human answering service | Yes, within contracted hours | Only if given Nookal logins | Yes | Cost per call, staff access management |
 
 For a side-by-side of named products, see [our AI medical receptionist roundup](/blog/best-ai-medical-receptionist-allied-health).
 
@@ -181,51 +123,51 @@ Treatment notes, invoicing and claiming, recalls, waitlists and the diary itself
 
 **Should an AI receptionist replace Nookal's SMS reminders?** Not by default. Nookal's reminders, two-way SMS and recalls already work well for booked patients. Add the AI layer for enquiries and conversational replies, then decide which system owns reminders so patients are not messaged twice.
 
-**Which AI receptionist works with Nookal on WhatsApp?** Vascue's AI Front Desk answers Nookal clinics' patients on WhatsApp 24/7 in their own language, collects intake in the chat, and books with two-way Nookal sync, so reschedules and cancellations stay in step and staff can take over any conversation. Details on the [Vascue for Nookal](/nookal) page.
+**Which AI receptionist works with Nookal on WhatsApp?** Vascue Front Desk answers Nookal clinics' patients on WhatsApp 24/7 in their own language, collects intake in the chat, and books with two-way Nookal sync, so reschedules and cancellations stay in step and staff can take over any conversation. Details on the [Vascue for Nookal](/nookal) page.
 
 [Book a demo](https://api.whatsapp.com/send/?phone=85293027422&text=Hi+Vascue%2C+I+would+like+to+see+a+demo&type=phone_number&app_absent=0) and we will walk through how the front desk books into your Nookal diary.
 
-This article is part of the [AI Front Desk](/ai-front-desk) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Front Desk](/ai-front-desk) for an overview and a demo.
 
 Related reading
 
 ## Keep reading
 
--   ![Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show](/images/blog/patient-journey-analytics-clinic-front-desk.png)
+-   ![When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
     
     Practice Operations
     
-    ### Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show
+    ### When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails
     
-    Patient journey analytics for clinics: the front-desk metrics a practice-management system cannot show, how to calculate each one honestly, and how a practice manager can use them in a fifteen-minute weekly review.
-    
-    8 min read
-    
-    [Learn more](/blog/patient-journey-analytics-clinic-front-desk)
-    
--   ![What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads](/images/blog/what-is-healthcare-operations-automation.png)
-    
-    Healthcare Operations
-    
-    ### What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads
-    
-    Healthcare operations automation completes the admin work between a patient request and an operational outcome. How it differs from chatbots, RPA and a practice-management system, the five-step mechanism, and a four-part buyer checklist.
+    When an AI receptionist should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
     
     8 min read
     
-    [Learn more](/blog/what-is-healthcare-operations-automation)
+    [Learn more](/blog/ai-front-desk-human-handoff-approval-audit-trail)
     
--   ![Patient Journey Automation for Allied Health Clinics, End to End](/images/blog/end-to-end-patient-journey-automation-allied-health.png)
+-   ![Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic](/images/blog/cliniko-vs-front-desk-practice-management-australia.png)
+    
+    Practice Operations
+    
+    ### Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic
+    
+    Cliniko and Smartsoft's Front Desk compared for Australian allied health clinics: hosting, pricing, claiming (HICAPS, Tyro Health, Medicare, DVA), integrations, security and switching.
+    
+    8 min read
+    
+    [Learn more](/blog/cliniko-vs-front-desk-practice-management-australia)
+    
+-   ![Cliniko WhatsApp Reminders and Booking: How the Integration Works](/images/blog/cliniko-nookal-ai-alternatives-2026.png)
     
     Healthcare AI
     
-    ### Patient Journey Automation for Allied Health Clinics, End to End
+    ### Cliniko WhatsApp Reminders and Booking: How the Integration Works
     
-    Most clinic AI automates one slice of the journey. Vascue connects patient communication and booking, while a separate product, Vascue Claims, handles provider-side claims.
+    How WhatsApp reminders, replies and bookings reach Cliniko with Vascue Front Desk: a worked example at a physio clinic, what changes in Cliniko at each step, setup and limits.
     
     6 min read
     
-    [Learn more](/blog/end-to-end-patient-journey-automation-allied-health)
+    [Learn more](/blog/cliniko-whatsapp-integration)
     
 
-Part of the [AI Front Desk](/ai-front-desk) cluster[All articles →](/blog)
+[All articles →](/blog)

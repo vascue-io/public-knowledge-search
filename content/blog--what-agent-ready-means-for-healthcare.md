@@ -13,6 +13,16 @@ Vascue TeamAugust 15, 2026Updated August 21, 20265 min read
 
 ![What 'Agent-Ready' Actually Means for a Healthcare Service](/images/blog/what-agent-ready-means-for-healthcare.png)
 
+**On this page**
+
+-   [What We Added](#article-section-1)
+-   [Who Actually Uses This Today?](#article-section-2)
+-   [The Practical Path](#article-section-3)
+-   [What "Agent-Ready" Does Not Mean](#article-section-4)
+-   [Where Each Piece Is Explained](#article-section-5)
+-   [A Short Checklist for Any Healthcare Service](#article-section-6)
+-   [An Ecosystem Still Taking Shape](#article-section-7)
+
 I spent this week making Vascue more "agent-ready."
 
 Not by adding a chatbot. By teaching other AI systems how to discover our services, understand our interfaces, and, eventually, book partner clinics on behalf of users.
@@ -87,9 +97,9 @@ Some of these conventions are established standards, while others are emerging s
 
 The direction, however, is clear: websites will increasingly need to be understandable not only to browsers and search engines, but also to software agents acting for people.
 
-We are building that foundation now. The [research pilot page](/ai-agents) is where clinics can follow or join the work without connecting a system; the [AI Front Desk](/ai-front-desk) is the live product that already handles enquiries and bookings on a clinic's own channels; and the [security page](/security) describes the controls the whole effort sits under.
+We are building that foundation now. The [research pilot page](/ai-agents) is where clinics can follow or join the work without connecting a system; [Vascue Front Desk](/ai-front-desk) is the live product that already handles enquiries and bookings on a clinic's own channels; and the [security page](/security) describes the controls the whole effort sits under.
 
-This article is part of the [Agent-ready healthcare (research)](/ai-agents) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Agent-ready healthcare (research)](/ai-agents) for an overview.
 
 Related reading
 
@@ -132,4 +142,4 @@ Related reading
     [Learn more](/blog/how-partner-clinics-can-be-discovered-by-ai)
     
 
-Part of the [Agent-ready healthcare (research)](/ai-agents) cluster[All articles →](/blog)
+[All articles →](/blog)

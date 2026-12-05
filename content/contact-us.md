@@ -1,14 +1,14 @@
 ---
 title: "Contact | Vascue"
-description: "Talk to Vascue about the AI front desk or claims automation: book a WhatsApp demo, email hello@vascue.io, or call +852 9302 7422."
+description: "Talk to Vascue about Vascue Front Desk or Vascue Claims: book a WhatsApp demo, email hello@vascue.io, or call +852 9302 7422."
 canonical: "https://www.vascue.io/contact-us"
 ---
 
 ![3D illustration of a phone with a chat bubble, an envelope and a telephone handset joined by a line: the ways to reach Vascue](/images/illustration-3d/contact-hero.webp)Contact
 
-# Get a Vascue solution tailored to your workflow.
+# Talk to Vascue about your workflow
 
-Chat with a Vascue specialist to see how we lighten the load at the front desk and give time back to your team and patients.
+Tell us what your team needs help with. A Vascue specialist will follow up to discuss your workflow.
 
 -   A walkthrough of Vascue Front Desk, Insights or Claims on your own workflow
 -   Connecting Cliniko, Nookal or the practice-management system you already use

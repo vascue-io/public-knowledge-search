@@ -13,6 +13,16 @@ Vascue TeamAugust 13, 2026Updated August 25, 20266 min read
 
 ![How to Claim Reimbursement From International Health Insurance: A Step-by-Step Guide](/images/blog/how-to-claim-international-health-insurance-reimbursement.png)
 
+**On this page**
+
+-   [Step 1: Check Before You're Treated (When You Can)](#article-section-1)
+-   [Step 2: Collect the Right Documents at the Point of Care](#article-section-2)
+-   [Step 3: Submit Through the Channel That Gets Tracked](#article-section-3)
+-   [Step 4: Know What "Processing" Actually Involves](#article-section-4)
+-   [Step 5: If It's Rejected or Trimmed](#article-section-5)
+-   [Why This Process Is Harder Than It Should Be](#article-section-6)
+-   [FAQ](#article-section-7)
+
 If you're an expat, a frequent traveller, or anyone treated outside your insurer's direct-billing network, you're in the pay-and-claim world. International health insurance reimbursement is the pay-and-claim process where a patient pays a provider directly, then submits invoices and medical documents to their global insurer to be repaid under their plan. The process is the same in outline across the major international insurers (Cigna Global, Allianz Care, Bupa Global, AXA Global Healthcare, GeoBlue and their peers), and it fails for the same avoidable reasons everywhere. Here's how to get it right the first time.
 
 ## Step 1: Check Before You're Treated (When You Can)
@@ -37,7 +47,7 @@ Read the explanation code, not just the amount. Missing-document and coding issu
 
 ## Why This Process Is Harder Than It Should Be
 
-The pay-and-claim journey can span a provider, policy, and document set across several countries. The available rails vary by insurer and market, so the patient often coordinates the record set. Software can use OCR to organize approved photos, screenshots, scans, and PDFs, but it must retain the source, follow the plan's actual instructions, and avoid inventing missing medical or policy information. Vascue Claims is a provider-side platform, not a consumer reimbursement service; physiotherapy clinics using Cliniko are its first design-partner path rather than its only intended market.
+The pay-and-claim journey can span a provider, policy, and document set across several countries. The available rails vary by insurer and market, so the patient often coordinates the record set. Software can use OCR to organize approved photos, screenshots, scans, and PDFs, but it must retain the source, follow the plan's actual instructions, and avoid inventing missing medical or policy information. Vascue Claims is a provider-side platform, not a consumer reimbursement service; physiotherapy clinics using Cliniko are its first market rather than its only intended market.
 
 ## FAQ
 
@@ -51,7 +61,7 @@ The pay-and-claim journey can span a provider, policy, and document set across s
 
 Healthcare providers can read [the broader Vascue Claims workflow](/blog/insurance-claim-automation-clinics-hospitals). Patients should follow their own insurer's official instructions and avoid sending claim documents through Vascue's public website.
 
-This article is part of the [Vascue Claims](/claims) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Claims](/claims) for an overview and a demo.
 
 Related reading
 
@@ -94,4 +104,4 @@ Related reading
     [Learn more](/blog/insurance-claim-automation-clinics-hospitals)
     
 
-Part of the [Vascue Claims](/claims) cluster[All articles →](/blog)
+[All articles →](/blog)

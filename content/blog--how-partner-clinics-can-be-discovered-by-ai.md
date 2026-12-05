@@ -13,6 +13,17 @@ Vascue TeamAugust 15, 2026Updated August 21, 20264 min read
 
 ![How Partner Clinics Can Be Discovered by AI, Without Becoming a Marketplace Free-for-All](/images/blog/how-partner-clinics-can-be-discovered-by-ai.png)
 
+**On this page**
+
+-   [Discovery Is Not Referral Advice](#article-section-1)
+-   [Clinics Set the Rules](#article-section-2)
+-   [Start Coarse, Then Gate Sensitive Details](#article-section-3)
+-   [What a Discovery Record Actually Contains](#article-section-4)
+-   [How an Assistant Finds the Record](#article-section-5)
+-   [Clinics That Do Not Opt In](#article-section-6)
+-   [Keeping Ranking Honest](#article-section-7)
+-   [Control Builds Better Participation](#article-section-8)
+
 As people begin asking assistants to find care, clinics need a way to be discoverable in structured, accurate terms.
 
 Vascue is treating this as a research design. Partner-clinic discovery and agent booking are not publicly live today.
@@ -78,11 +89,11 @@ If an assistant's own model adds commentary about which clinic is "best", that i
 
 Clinics will participate only if they can pause, change, or approve the flow. Patients will use it only if the result is accurate and the booking is clearly theirs to approve.
 
-Clinics interested in shaping the design can [register on the research page](/ai-agents) without connecting a system. The [AI Front Desk](/ai-front-desk), which handles enquiries and bookings on the clinic's own channels, is the live product this research sits beside.
+Clinics interested in shaping the design can [register on the research page](/ai-agents) without connecting a system. [Vascue Front Desk](/ai-front-desk), which handles enquiries and bookings on the clinic's own channels, is the live product this research sits beside.
 
 The objective is not to remove people from care. It is to remove the unnecessary friction between an expressed need and a clinic's real availability.
 
-This article is part of the [Agent-ready healthcare (research)](/ai-agents) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Agent-ready healthcare (research)](/ai-agents) for an overview.
 
 Related reading
 
@@ -125,4 +136,4 @@ Related reading
     [Learn more](/blog/the-guardrails-behind-ai-booking-in-healthcare)
     
 
-Part of the [Agent-ready healthcare (research)](/ai-agents) cluster[All articles →](/blog)
+[All articles →](/blog)

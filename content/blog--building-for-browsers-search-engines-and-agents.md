@@ -13,6 +13,17 @@ Vascue TeamAugust 15, 2026Updated August 21, 20264 min read
 
 ![Building for Browsers, Search Engines, and Now Agents](/images/blog/building-for-browsers-search-engines-and-agents.png)
 
+**On this page**
+
+-   [A Page Is Not Always a Good Interface for an Agent](#article-section-1)
+-   [The Pieces](#article-section-2)
+-   [What Vascue Publishes Today](#article-section-3)
+-   [How to Try It](#article-section-4)
+-   [What Changes for Search Engines](#article-section-5)
+-   [Discovery Is Not Permission](#article-section-6)
+-   [Where the Booking Gateway Fits](#article-section-7)
+-   [The Web Is Becoming More Actionable](#article-section-8)
+
 For most of the web's history, a company site had two audiences: people using browsers and search engines indexing pages.
 
 Now there is a third: software agents acting on a person's request.
@@ -69,9 +80,9 @@ The files above are the signage. The booking gateway Vascue is researching is a 
 
 The web is not moving away from people. It is gaining a new layer in which software can help people navigate services they already use.
 
-For Vascue, that means helping a patient move from “I need a physiotherapist” to an accurate, patient-approved appointment, without turning the website, the clinic system, or the patient record into an open tool for arbitrary agents. The [AI Front Desk](/ai-front-desk) does that work today on a clinic's own channels; the [research pilot](/ai-agents) explores how a patient's own assistant might do it next.
+For Vascue, that means helping a patient move from “I need a physiotherapist” to an accurate, patient-approved appointment, without turning the website, the clinic system, or the patient record into an open tool for arbitrary agents. [Vascue Front Desk](/ai-front-desk) does that work today on a clinic's own channels; the [research pilot](/ai-agents) explores how a patient's own assistant might do it next.
 
-This article is part of the [Agent-ready healthcare (research)](/ai-agents) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Agent-ready healthcare (research)](/ai-agents) for an overview.
 
 Related reading
 
@@ -114,4 +125,4 @@ Related reading
     [Learn more](/blog/the-guardrails-behind-ai-booking-in-healthcare)
     
 
-Part of the [Agent-ready healthcare (research)](/ai-agents) cluster[All articles →](/blog)
+[All articles →](/blog)

@@ -23,7 +23,7 @@ Our founders ran front desks and operations in clinics and hospitals, and watche
 
 Vascue is the system we wished we'd had: an AI front desk that carries the operational load from first message to insurance claim, without sending raw patient data where it shouldn't go.
 
-Today that is three products on one connected system. The [Vascue Front Desk](/ai-front-desk) answers and books patients on WhatsApp and writes into practice-management systems such as [Cliniko](/cliniko). [Vascue Insights](/insights) logs each visit as an event stream, so long waits and drop-offs surface where a manager can act on them. [Vascue Claims](/claims) prepares, checks, routes, and reconciles provider-side insurance claims while staff keep the final submit; it is rolling out through a design-partner programme, starting with physiotherapy clinics.
+Today that is three products on one connected system. The [Vascue Front Desk](/ai-front-desk) answers and books patients on WhatsApp and writes into the practice management system the clinic already uses, such as [Cliniko](/cliniko) or [Nookal](/nookal). [Vascue Insights](/insights) logs each visit as an event stream, so long waits and drop-offs surface where a manager can act on them. [Vascue Claims](/claims) prepares, checks, routes, and reconciles provider-side insurance claims while staff keep the final submit; it is available on request as an add-on on the Growth, Pro and Enterprise plans.
 
 Vascue Limited is [ISO 27001 certified](/security), and the same privacy-first architecture already handles patient messaging for a [Hong Kong hospital radiology department](/customers/radiology-hong-kong).
 

@@ -13,6 +13,16 @@ Vascue TeamJuly 30, 2026Updated August 20, 20266 min read
 
 ![Should AI Submit Insurance Claims Without Human Review?](/images/blog/should-ai-submit-insurance-claims-without-human-review.png)
 
+**On this page**
+
+-   [Separate Preparation From Authorization](#article-section-1)
+-   [Critical Facts Need Deterministic Boundaries](#article-section-2)
+-   [Human Review Must Be Meaningful](#article-section-3)
+-   [Risk Depends on the Action](#article-section-4)
+-   [Why Portal Automation Needs Extra Care](#article-section-5)
+-   [When Could the Boundary Change?](#article-section-6)
+-   [FAQ](#article-section-7)
+
 The wrong question is whether AI is technically capable of clicking Submit. The useful question is who is authorized to make the claim, what evidence supports each field, and how the system behaves when a source or payer instruction is uncertain.
 
 For Vascue Claims today, the answer is clear: clinic staff review the prepared case and authorize submission. Full autonomy is not the default and is not the product goal being promised.
@@ -55,33 +65,14 @@ The interface should make an unusual case easy to stop, not reward the fastest p
 
 Different tasks can support different automation boundaries.
 
-Action
-
-Typical starting boundary
-
-Read a status response
-
-Automate retrieval, retain source and timestamp
-
-Match a remittance to a claim
-
-Automate high-confidence matches, review exceptions
-
-Prepare a claim
-
-Automate from verified sources, block missing material fields
-
-Submit a claim
-
-Require clinic review and authorization
-
-Submit through a payer portal
-
-Keep staff present and retain the final Submit action
-
-Appeal or communicate a clinical rationale
-
-Require qualified human review
+| Action | Typical starting boundary |
+| --- | --- |
+| Read a status response | Automate retrieval, retain source and timestamp |
+| Match a remittance to a claim | Automate high-confidence matches, review exceptions |
+| Prepare a claim | Automate from verified sources, block missing material fields |
+| Submit a claim | Require clinic review and authorization |
+| Submit through a payer portal | Keep staff present and retain the final Submit action |
+| Appeal or communicate a clinical rationale | Require qualified human review |
 
 This is a starting model, not legal advice. The clinic's contracts, payer rules, jurisdiction, and internal authorization policy determine the production control.
 
@@ -111,9 +102,9 @@ For the portal-specific design, read [why the human click still matters](/blog/h
 
 **How does Vascue handle payer portals?** The workflow is attended: staff authenticate, verified values are filled, staff review the payer page, and staff click Submit. Each portal is enabled after permission, mapping, and security review.
 
-[Contact Vascue](/contact-us) to map the control boundary for a synthetic pilot case.
+[Contact Vascue](/contact-us) to map the control boundary using a synthetic case.
 
-This article is part of the [Vascue Claims](/claims) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Claims](/claims) for an overview and a demo.
 
 Related reading
 
@@ -156,4 +147,4 @@ Related reading
     [Learn more](/blog/insurance-claim-automation-clinics-hospitals)
     
 
-Part of the [Vascue Claims](/claims) cluster[All articles →](/blog)
+[All articles →](/blog)

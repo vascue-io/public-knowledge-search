@@ -13,11 +13,22 @@ Vascue TeamJune 26, 2026Updated October 20, 20267 min read
 
 ![Insurance Claim Automation for Clinics: From Claim Material to Reconciled Outcome](/images/blog/reduce-clinic-admin-workload-front-desk-ai.png)
 
+**On this page**
+
+-   [1\. Start With Approved Claim Material](#article-section-1)
+-   [2\. Build a Structured, Inspectable Claim](#article-section-2)
+-   [3\. Validate Before Submission](#article-section-3)
+-   [4\. Route Through an Approved Channel](#article-section-4)
+-   [5\. Keep Staff Authorization Visible](#article-section-5)
+-   [6\. Track the Outcome Through Reconciliation](#article-section-6)
+-   [What Vascue Has Built and What Each Clinic Configures](#article-section-7)
+-   [FAQ](#article-section-8)
+
 Insurance claim automation is often described as form filling. That misses most of the operational problem. A claim begins with source records, moves through validation and authorization, leaves through an approved payer channel, and stays open until the clinic can explain the response and payment.
 
 For any healthcare provider, a useful definition is: **turn clinic-approved claim material into a reviewable claim, route it safely, and reconcile the outcome without forcing the team to replace its source systems.**
 
-Vascue Claims is built for that workflow. Physiotherapy clinics using Cliniko are the first design-partner market, while the broader product is intended for clinics and hospitals with repetitive, document-heavy claims work.
+Vascue Claims is built for that workflow. Physiotherapy clinics using Cliniko are the first market, while the broader product is intended for clinics and hospitals with repetitive, document-heavy claims work.
 
 ## 1\. Start With Approved Claim Material
 
@@ -86,11 +97,11 @@ For more detail, search the [claims automation FAQ](/claims/faq).
 
 **Does Vascue Claims work with every insurer?** No such production claim is being made. Some national payers publish digital interfaces; private-insurer channels must be confirmed and configured for each clinic, payer, and task.
 
-**Is Vascue Claims live in production?** Vascue Claims is available through a design-partner programme. Registrations and payer channels are confirmed per clinic during onboarding.
+**Is Vascue Claims live in production?** Vascue Claims is available on request as an add-on on the Growth, Pro and Enterprise plans. Registrations and payer channels are confirmed per clinic during onboarding.
 
-[Contact Vascue](/contact-us) to define one pilot workflow using synthetic cases before patient information is introduced.
+[Contact Vascue](/contact-us) to map one claims workflow using synthetic cases before patient information is introduced.
 
-This article is part of the [Vascue Claims](/claims) cluster. Start with the pillar page for the product overview, then come back for the detail.
+Want the full picture? See [Vascue Claims](/claims) for an overview and a demo.
 
 Related reading
 
@@ -133,4 +144,4 @@ Related reading
     [Learn more](/blog/insurance-submission-software-hospitals-medical-centres)
     
 
-Part of the [Vascue Claims](/claims) cluster[All articles →](/blog)
+[All articles →](/blog)
