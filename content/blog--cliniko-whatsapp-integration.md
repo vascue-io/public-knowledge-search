@@ -121,7 +121,7 @@ The diary, practitioner schedules, patient records, clinical notes and invoicing
 
 ## Patient Privacy and Proof
 
-AI in the loop. Humans in control. Patient data is handled in Vascue's own environment, AI replies run on models hosted on Microsoft Azure that don't train on your data, and role-based access and audit logs are standard. On the Enterprise plan, PII masking hides names, phone numbers and other identifiers before a message reaches the AI model. Vascue Limited's information security management system is certified to ISO/IEC 27001:2022.
+AI in the loop. Humans in control. Patient data is handled in Vascue's own environment, AI replies come from enterprise AI providers that don't train on your data, and role-based access and audit logs are standard. On the Enterprise plan, PII masking hides names, phone numbers and other identifiers before a message reaches the AI model. Vascue Limited's information security management system is certified to ISO/IEC 27001:2022.
 
 How the same approach runs in a hospital is described in [our Hong Kong hospital architecture post](/blog/patient-communication-ai-hong-kong-hospital-privacy-first-architecture-aws). In that private hospital radiology department, Vascue had served more than 8,000 patients and handled more than 150,000 messages as of August 2026 (company-reported). That is a hospital rather than an allied health clinic, so read it as evidence of scale, not as a clinic result.
 

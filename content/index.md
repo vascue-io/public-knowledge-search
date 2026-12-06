@@ -152,7 +152,7 @@ Product capability matters. So does the operating model behind it. These are the
 
 Built around healthcare booking rules, multilingual patient journeys, referrals, clinical documents and the privacy requirements that come with healthcare data.
 
-ISO/IEC 27001 certified · PII masking on Enterprise · Role-based access · Audit logs · AWS Hong Kong and hospital-hosted deployment options
+ISO/IEC 27001 certified · PII masking on Enterprise · Role-based access · Audit logs · Cloud and hospital-hosted deployment options
 
 [Explore security & privacy](/security)
 

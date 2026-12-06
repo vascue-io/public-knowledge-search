@@ -155,7 +155,7 @@ Cliniko is the first native integration and the source of the visit record. Othe
 
 Where does patient data go?
 
-It stays in your clinic's controlled Vascue workspace. AI processing runs on models hosted on Microsoft Azure, which don't use your data for training. On the Enterprise plan, PII masking hides names, phone numbers and other identifiers before any content reaches a language model. Vascue is ISO 27001 certified. The screens on this page show synthetic demo data only.
+It stays in your clinic's controlled Vascue workspace. AI processing uses enterprise AI model providers that don't use your data for training. On the Enterprise plan, PII masking hides names, phone numbers and other identifiers before any content reaches a language model. Vascue is ISO 27001 certified. The screens on this page show synthetic demo data only.
 
 Is it available today?
 

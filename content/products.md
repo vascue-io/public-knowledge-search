@@ -118,7 +118,7 @@ On Enterprise, personal identifiers are stripped before any content is passed on
 
 ### Vascue-managed Data
 
-Raw patient data is processed on infrastructure in AWS that we operate ourselves.
+Raw patient data is processed on cloud infrastructure that we operate ourselves.
 
 [Learn more](/security)
 
