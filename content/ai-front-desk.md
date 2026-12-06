@@ -161,7 +161,7 @@ Vascue Front Desk is an AI receptionist for clinics, on WhatsApp. It answers enq
 
 Will it work with our existing systems?
 
-Yes. Vascue Front Desk books appointments in the practice management system your clinic already uses. Bookings sync both ways with Cliniko and Nookal today, and Vascue can connect to any other system your clinic uses. Clinics without a practice management system can use the built-in Vascue calendar.
+Yes. Vascue Front Desk books appointments in the practice management system your clinic already uses. Bookings sync both ways with Cliniko, Nookal and PracticeHub today, and Vascue can connect to any other system your clinic uses. Clinics without a practice management system can use the built-in Vascue calendar.
 
 Can staff take over a conversation?
 

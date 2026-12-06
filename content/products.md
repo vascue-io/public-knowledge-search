@@ -20,7 +20,7 @@ Product 01
 
 ## Your front desk, on WhatsApp, 24/7.
 
-Handle patient enquiries, bookings and quotations in your patients' language, with bookings in the practice management system your clinic already uses, such as Cliniko or Nookal. Your team can review conversations and take over.
+Handle patient enquiries, bookings and quotations in your patients' language, with bookings in the practice management system your clinic already uses, such as Cliniko, Nookal or PracticeHub. Your team can review conversations and take over.
 
 ### 24/7 Multilingual Support
 
@@ -28,7 +28,7 @@ Answers patients on WhatsApp around the clock, in their own language.
 
 ### Smart Scheduling
 
-Books, reschedules and cancels straight into the practice management system your clinic already uses, such as Cliniko or Nookal.
+Books, reschedules and cancels straight into the practice management system your clinic already uses, such as Cliniko, Nookal or PracticeHub.
 
 [Learn more](/cliniko)
 

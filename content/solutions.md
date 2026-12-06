@@ -12,7 +12,7 @@ Same connected system, shaped to your world, from a single-room clinic to a mult
 
 Vascue is one connected system: Vascue Front Desk, which answers and books patients, and Vascue Claims, a separate product that prepares, files, tracks, and reconciles provider-side insurance claims. What changes from one setting to the next is where the load sits.
 
-[Physiotherapy clinics](/solutions/physiotherapy) lose treatment time to quotes, rebookings, and claim paperwork between sessions, so bookings flow into the practice management system the clinic already uses, such as Cliniko or Nookal, and each visit becomes a filed claim. Our guide to [insurance claim automation for clinics](/blog/insurance-claim-automation-clinics-hospitals) follows one claim from claim material to reconciled outcome.
+[Physiotherapy clinics](/solutions/physiotherapy) lose treatment time to quotes, rebookings, and claim paperwork between sessions, so bookings flow into the practice management system the clinic already uses, such as Cliniko, Nookal or PracticeHub, and each visit becomes a filed claim. Our guide to [insurance claim automation for clinics](/blog/insurance-claim-automation-clinics-hospitals) follows one claim from claim material to reconciled outcome.
 
 [Hospitals and departments](/solutions/hospitals) need triage at volume first and claims automation for the document-heavy departments next. See how a [Hong Kong radiology department](/customers/radiology-hong-kong) handles 150,000+ patient messages on that model.
 
@@ -24,7 +24,7 @@ Physiotherapy clinics
 
 ## Stay in the treatment room
 
-Live enquiries and bookings sync to the practice management system you already use, such as Cliniko or Nookal. Claims automation turns each visit into a filed, tracked, reconciled claim.
+Live enquiries and bookings sync to the practice management system you already use, such as Cliniko, Nookal or PracticeHub. Claims automation turns each visit into a filed, tracked, reconciled claim.
 
 Explore
 

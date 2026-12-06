@@ -1,6 +1,6 @@
 ---
 title: "AI Front Desk for Allied Health | Vascue"
-description: "Vascue Front Desk covers every allied-health service: it applies the right intake, pricing, and rebates per discipline, and books into the practice management system you already use, such as Cliniko or Nookal."
+description: "Vascue Front Desk covers every allied-health service: it applies the right intake, pricing, and rebates per discipline, and books into the practice management system you already use, such as Cliniko, Nookal or PracticeHub."
 canonical: "https://www.vascue.io/solutions/allied-health"
 ---
 
@@ -49,7 +49,7 @@ Physio, dietetics, psychology: one front desk, one place for staff to pick up.
 
 ### Syncs to your systems
 
-Bookings land in the practice management system you already use: two-way sync with Cliniko and Nookal today, and Vascue can connect to any other system. No practice management system? Use the built-in Vascue calendar.
+Bookings land in the practice management system you already use: two-way sync with Cliniko, Nookal and PracticeHub today, and Vascue can connect to any other system. No practice management system? Use the built-in Vascue calendar.
 
 > The AI frontdesk has become our first line of defense against missed appointments. By routing booking requests straight into Cliniko, I can focus entirely on treatment. No more phone juggling or double‑entry.
 

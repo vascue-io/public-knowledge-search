@@ -36,7 +36,7 @@ What it does
 
 ### Bookings that sync both ways
 
-Patients book over WhatsApp; appointments land in the practice management system you already use, such as Cliniko or Nookal, with no double entry. No practice management system? Use the built-in Vascue calendar.
+Patients book over WhatsApp; appointments land in the practice management system you already use, such as Cliniko, Nookal or PracticeHub, with no double entry. No practice management system? Use the built-in Vascue calendar.
 
 ### Claims automation
 

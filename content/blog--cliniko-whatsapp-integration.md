@@ -143,41 +143,41 @@ Related reading
 
 ## Keep reading
 
--   ![When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
+-   ![What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads](/images/blog/what-is-healthcare-operations-automation.png)
     
-    Practice Operations
+    Healthcare Operations
     
-    ### When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails
+    ### What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads
     
-    When an AI receptionist should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
-    
-    8 min read
-    
-    [Learn more](/blog/ai-front-desk-human-handoff-approval-audit-trail)
-    
--   ![Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic](/images/blog/cliniko-vs-front-desk-practice-management-australia.png)
-    
-    Practice Operations
-    
-    ### Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic
-    
-    Cliniko and Smartsoft's Front Desk compared for Australian allied health clinics: hosting, pricing, claiming (HICAPS, Tyro Health, Medicare, DVA), integrations, security and switching.
+    Healthcare operations automation completes the admin work between a patient request and an operational outcome. How it differs from chatbots, RPA and a practice-management system, the five-step mechanism, and a four-part buyer checklist.
     
     8 min read
     
-    [Learn more](/blog/cliniko-vs-front-desk-practice-management-australia)
+    [Learn more](/blog/what-is-healthcare-operations-automation)
     
--   ![Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show](/images/blog/patient-journey-analytics-clinic-front-desk.png)
+-   ![Appointment Reminders, Intake Forms and Follow-Up Messages for Physio Clinics: What to Look For](/images/blog/physio-clinic-appointment-reminders-intake-forms-follow-up-automation.png)
     
     Practice Operations
     
-    ### Patient Journey Analytics for Clinics: The Front-Desk Metrics Your PMS Cannot Show
+    ### Appointment Reminders, Intake Forms and Follow-Up Messages for Physio Clinics: What to Look For
     
-    Patient journey analytics for clinics: the front-desk metrics a practice-management system cannot show, how to calculate each one honestly, and how a practice manager can use them in a fifteen-minute weekly review.
+    What Cliniko and Nookal already automate for reminders, intake forms and follow-up, where the native tools stop, and a checklist for choosing workflow automation built for allied health.
     
     8 min read
     
-    [Learn more](/blog/patient-journey-analytics-clinic-front-desk)
+    [Learn more](/blog/physio-clinic-appointment-reminders-intake-forms-follow-up-automation)
+    
+-   ![AI Front Desk for Large Allied Health Clinics: Handling Scale](/images/blog/ai-front-desk-large-allied-health-clinic.png)
+    
+    Healthcare AI
+    
+    ### AI Front Desk for Large Allied Health Clinics: Handling Scale
+    
+    A multi-practitioner clinic must absorb inquiry volume without growing reception headcount. How Vascue Front Desk handles that scale.
+    
+    6 min read
+    
+    [Learn more](/blog/ai-front-desk-large-allied-health-clinic)
     
 
 [All articles →](/blog)

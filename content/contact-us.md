@@ -11,7 +11,7 @@ canonical: "https://www.vascue.io/contact-us"
 Tell us what your team needs help with. A Vascue specialist will follow up to discuss your workflow.
 
 -   A walkthrough of Vascue Front Desk, Insights or Claims on your own workflow
--   Connecting Cliniko, Nookal or the practice-management system you already use
+-   Connecting Cliniko, Nookal, PracticeHub or the practice-management system you already use
 -   How patient data is handled and where your staff stay in control, see [Security & privacy](/security)
 
 Full Name \*
