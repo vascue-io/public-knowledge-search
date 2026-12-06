@@ -6,12 +6,18 @@ deployment; this file tracks the manifest, bridge image and documentation.
 
 ## Unreleased
 
-- README and `search` tool description: practice management integrations as
-  two-way sync with Cliniko and Nookal today, and Vascue can connect to any
-  other system a clinic uses. The list of systems in progress is removed.
-- Still to do once the website update is live: refresh `content/` with
-  `scripts/fetch_content.py` and bump the version (with the website's
-  `scripts/mcp-registry/server.json`).
+## 1.3.0 - 2026-12-06
+
+- `content/`: snapshot refreshed from the live site (54 pages). It now
+  carries the new Privacy Notice and Terms of Service (December 2026), PII
+  masking described as an Enterprise-plan feature, generic hosting and
+  AI-provider wording, the WhatsApp messaging-fee and overage FAQs, and the
+  `/pracsuite` page.
+- Practice management integrations: two-way sync with Cliniko, Nookal and
+  PracticeHub today, and Vascue can connect to any other system a clinic
+  uses (README and `search` tool description). The list of systems in
+  progress is removed.
+- Version 1.3.0 in `server.json`, `pyproject.toml` and the FastMCP server.
 
 ## 1.2.0 - 2026-10-27
 
