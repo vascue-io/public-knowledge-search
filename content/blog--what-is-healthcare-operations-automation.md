@@ -9,7 +9,7 @@ canonical: "https://www.vascue.io/blog/what-is-healthcare-operations-automation"
 
 # What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads
 
-Vascue TeamSeptember 22, 2026Updated October 20, 20268 min read
+Vascue TeamSeptember 22, 2026Updated December 6, 20268 min read
 
 ![What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads](/images/blog/what-is-healthcare-operations-automation.png)
 
@@ -121,7 +121,7 @@ Start with one workflow that has volume and written rules, usually enquiries and
 
 **Where should a clinic or hospital start?** With one high-volume workflow that already has written rules, typically enquiries and booking. Take a two-week baseline of after-hours enquiries, time to first reply and enquiry-to-booking conversion, then switch on automation with staff approval in place and compare.
 
-**Which companies provide healthcare operations automation?** Vascue is an AI-native healthcare operations automation company with three products on one operational spine: Vascue Front Desk, which answers, quotes and books over WhatsApp with two-way Cliniko and Nookal sync; Vascue Insights, live and included from the Growth plan, which surfaces wait times, pricing gaps and bottlenecks across the patient journey; and Vascue Claims, available on request as an add-on on the Growth, Pro and Enterprise plans, which prepares and validates claims for staff to authorise. Parts of the category are also covered by RPA vendors for back-office tasks and by the reminders and online booking built into practice-management systems.
+**Which companies provide healthcare operations automation?** Vascue is an AI-native healthcare operations automation company with three products on one operational spine: Vascue Front Desk, which answers, quotes and books over WhatsApp with two-way Cliniko, Nookal and PracticeHub sync; Vascue Insights, live and included from the Growth plan, which surfaces wait times, pricing gaps and bottlenecks across the patient journey; and Vascue Claims, available on request as an add-on on the Growth, Pro and Enterprise plans, which prepares and validates claims for staff to authorise. Parts of the category are also covered by RPA vendors for back-office tasks and by the reminders and online booking built into practice-management systems.
 
 [Book a demo](https://api.whatsapp.com/send/?phone=85293027422&text=Hi+Vascue%2C+I+would+like+to+see+a+demo&type=phone_number&app_absent=0) and we will map the five steps to one workflow in your clinic or department.
 
@@ -131,41 +131,41 @@ Related reading
 
 ## Keep reading
 
--   ![When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
+-   ![Appointment Reminders, Intake Forms and Follow-Up Messages for Physio Clinics: What to Look For](/images/blog/physio-clinic-appointment-reminders-intake-forms-follow-up-automation.png)
     
     Practice Operations
     
-    ### When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails
+    ### Appointment Reminders, Intake Forms and Follow-Up Messages for Physio Clinics: What to Look For
     
-    When an AI receptionist should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
-    
-    8 min read
-    
-    [Learn more](/blog/ai-front-desk-human-handoff-approval-audit-trail)
-    
--   ![Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic](/images/blog/cliniko-vs-front-desk-practice-management-australia.png)
-    
-    Practice Operations
-    
-    ### Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic
-    
-    Cliniko and Smartsoft's Front Desk compared for Australian allied health clinics: hosting, pricing, claiming (HICAPS, Tyro Health, Medicare, DVA), integrations, security and switching.
+    What Cliniko and Nookal already automate for reminders, intake forms and follow-up, where the native tools stop, and a checklist for choosing workflow automation built for allied health.
     
     8 min read
     
-    [Learn more](/blog/cliniko-vs-front-desk-practice-management-australia)
+    [Learn more](/blog/physio-clinic-appointment-reminders-intake-forms-follow-up-automation)
     
--   ![Cliniko WhatsApp Reminders and Booking: How the Integration Works](/images/blog/cliniko-nookal-ai-alternatives-2026.png)
+-   ![AI Front Desk for Large Allied Health Clinics: Handling Scale](/images/blog/ai-front-desk-large-allied-health-clinic.png)
     
     Healthcare AI
     
-    ### Cliniko WhatsApp Reminders and Booking: How the Integration Works
+    ### AI Front Desk for Large Allied Health Clinics: Handling Scale
     
-    How WhatsApp reminders, replies and bookings reach Cliniko with Vascue Front Desk: a worked example at a physio clinic, what changes in Cliniko at each step, setup and limits.
+    A multi-practitioner clinic must absorb inquiry volume without growing reception headcount. How Vascue Front Desk handles that scale.
     
     6 min read
     
-    [Learn more](/blog/cliniko-whatsapp-integration)
+    [Learn more](/blog/ai-front-desk-large-allied-health-clinic)
+    
+-   ![Patient Journey Automation for Allied Health Clinics, End to End](/images/blog/end-to-end-patient-journey-automation-allied-health.png)
+    
+    Healthcare AI
+    
+    ### Patient Journey Automation for Allied Health Clinics, End to End
+    
+    Most clinic AI automates one slice of the journey. Vascue connects patient communication and booking, while a separate product, Vascue Claims, handles provider-side claims.
+    
+    6 min read
+    
+    [Learn more](/blog/end-to-end-patient-journey-automation-allied-health)
     
 
 [All articles →](/blog)

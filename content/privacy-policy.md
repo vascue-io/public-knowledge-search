@@ -8,7 +8,7 @@ Legal
 
 # Privacy Notice
 
-Last updated: December 4, 2026
+Last updated: December 6, 2026
 
 ## 1\. Who we are
 
@@ -41,7 +41,7 @@ If you use or buy Vascue products on behalf of a clinic, hospital or other organ
 
 Vascue provides operational software for healthcare providers. The current products include:
 
--   **Vascue Front Desk** — an AI-assisted clinic assistant that works on WhatsApp. It can handle enquiries, quotes, booking and booking changes, reminders and follow-ups, a staff inbox with takeover, and a ticket board. It can sync bookings with practice systems the clinic already uses (today, Cliniko and Nookal) or with a built-in Vascue calendar. Unless an Order Form says otherwise, Front Desk does not answer telephone calls or send SMS.
+-   **Vascue Front Desk** — an AI-assisted clinic assistant that works on WhatsApp. It can handle enquiries, quotes, booking and booking changes, reminders and follow-ups, a staff inbox with takeover, and a ticket board. It can sync bookings with practice systems the clinic already uses (today, Cliniko, Nookal and PracticeHub) or with a built-in Vascue calendar. Unless an Order Form says otherwise, Front Desk does not answer telephone calls or send SMS.
 -   **Vascue Insights** — analytics across clinic operations, including the ability to ask a question and receive the answer as a table or chart. It is included on some plans and available as an add-on on others.
 -   **Vascue Claims** — tools to reduce manual work and show clearer status on insurance claims. Drafts and checks may be prepared in the product, but clinic staff review and authorise submissions.
 -   **Document reading (OCR)** — reads referral letters, PDFs and scans, including handwriting and imaging letters, to support the products above. It is an add-on on some plans and included on others.

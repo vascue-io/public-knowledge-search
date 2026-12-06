@@ -8,7 +8,7 @@ Legal
 
 # Terms of Service
 
-Last updated: December 4, 2026
+Last updated: December 6, 2026
 
 ## 1\. Who we are and what these Terms cover
 
@@ -61,7 +61,7 @@ Demo requests and contact forms are invitations to talk, not an offer capable of
 
 Vascue provides software-as-a-service products for healthcare providers, including:
 
--   **Vascue Front Desk** — an AI-assisted clinic assistant on WhatsApp for enquiries, quotes, booking and booking changes, reminders and follow-ups, with a staff inbox, ticket board, and booking sync with practice systems the clinic already uses (today, Cliniko and Nookal) or a built-in Vascue calendar. Unless an Order Form expressly includes them, the service does not answer telephone calls or send SMS. A clinic may keep an existing WhatsApp number, as described on our [pricing page](/pricing).
+-   **Vascue Front Desk** — an AI-assisted clinic assistant on WhatsApp for enquiries, quotes, booking and booking changes, reminders and follow-ups, with a staff inbox, ticket board, and booking sync with practice systems the clinic already uses (today, Cliniko, Nookal and PracticeHub) or a built-in Vascue calendar. Unless an Order Form expressly includes them, the service does not answer telephone calls or send SMS. A clinic may keep an existing WhatsApp number, as described on our [pricing page](/pricing).
 -   **Vascue Insights** — analytics across clinic operations, including asking a question and receiving the answer as a table or chart. It is included from the Growth plan and available as an add-on to Starter.
 -   **Vascue Claims** — tools for claims status and reduced manual work. The product may prepare source-linked drafts and run checks, but the Customer’s staff must review and authorise every submission.
 -   **Document reading (OCR)** — reads referral letters, PDFs and scans, including handwriting and imaging letters, to support the products above. It is an add-on on Starter, Growth and Pro, and included in Enterprise.

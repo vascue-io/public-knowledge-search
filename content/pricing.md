@@ -8,7 +8,7 @@ Pricing
 
 # The right plan for where your clinic is today.
 
-Patient enquiries, quotes and booking changes fill your team's day. Vascue Front Desk handles them on WhatsApp and updates the systems you already use, like Cliniko and Nookal, so your team has more time for care. Plans start at US$149 a month.
+Patient enquiries, quotes and booking changes fill your team's day. Vascue Front Desk handles them on WhatsApp and updates the systems you already use, like Cliniko, Nookal and PracticeHub, so your team has more time for care. Plans start at US$149 a month.
 
 AI in the loop. Humans in control.
 
@@ -28,7 +28,7 @@ Up to 200 active patients a month
 
 All of Vascue Front Desk
 
-24/7 WhatsApp replies, quotes, booking into Cliniko or Nookal, reminders and a staff inbox. Every plan includes them.
+24/7 WhatsApp replies, quotes, booking into Cliniko, Nookal or PracticeHub, reminders and a staff inbox. Every plan includes them.
 
 Most popular
 
@@ -101,7 +101,7 @@ Handling referrals and quotes across 1,000+ examination items.
 -   24/7 WhatsApp replies in the patient's language
 -   Answers FAQs and quotes from your fee schedule
 -   Quote and routing rules by service and referral source
--   Two-way booking sync with Cliniko or Nookal
+-   Two-way booking sync with Cliniko, Nookal or PracticeHub
 -   Reminders and follow-ups, with rescheduling by reply
 -   Ticket board from enquiry to booked
 -   Staff inbox with one-toggle takeover
@@ -201,7 +201,7 @@ Chat with our team and we're here to help.
 | 24/7 WhatsApp replies in the patient's language | Included | Included | Included | Included |
 | Answers FAQs and quotes from your fee schedule | Included | Included | Included | Included |
 | Quote and routing rules by service and referral source | Included | Included | Included | Included |
-| Two-way booking sync with Cliniko or Nookal | Included | Included | Included | Included |
+| Two-way booking sync with Cliniko, Nookal or PracticeHub | Included | Included | Included | Included |
 | Reminders and follow-ups, with rescheduling by reply | Included | Included | Included | Included |
 | Ticket board from enquiry to booked | Included | Included | Included | Included |
 | Staff inbox with one-toggle takeover | Included | Included | Included | Included |
@@ -270,7 +270,7 @@ Patient data is handled in Vascue's own environment. AI replies come from enterp
 
 Which practice systems do you work with?
 
-Vascue books appointments in the practice management system your clinic already uses. Bookings sync both ways with Cliniko and Nookal today, and Vascue can connect to any other system your clinic uses. Clinics without a practice management system can use the built-in Vascue calendar, included in every plan. Connecting another practice management system is included on Pro and Enterprise, and available on request on Growth.
+Vascue books appointments in the practice management system your clinic already uses. Bookings sync both ways with Cliniko, Nookal and PracticeHub today, and Vascue can connect to any other system your clinic uses. Clinics without a practice management system can use the built-in Vascue calendar, included in every plan. Connecting another practice management system is included on Pro and Enterprise, and available on request on Growth.
 
 Is there a lock-in?
 

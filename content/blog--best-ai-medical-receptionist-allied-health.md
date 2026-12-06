@@ -9,7 +9,7 @@ canonical: "https://www.vascue.io/blog/best-ai-medical-receptionist-allied-healt
 
 # Best AI Medical Receptionist for Allied Health Clinics in 2026
 
-Vascue TeamJune 25, 2026Updated September 9, 20265 min read
+Vascue TeamJune 25, 2026Updated December 6, 20265 min read
 
 ![Best AI Medical Receptionist for Allied Health Clinics in 2026](/images/blog/best-ai-medical-receptionist-allied-health.png)
 
@@ -36,21 +36,21 @@ Before reviewing specific tools, it is useful to establish the capabilities that
 
 ## Vascue
 
-**Best for:** Cliniko and Nookal practices that need WhatsApp-based intake and booking. A separate provider-side platform, Vascue Claims, handles insurance work.
+**Best for:** Cliniko, Nookal and PracticeHub practices that need WhatsApp-based intake and booking. A separate provider-side platform, Vascue Claims, handles insurance work.
 
 ### What It Does
 
-Vascue Front Desk is built for allied health clinics and books into the practice management system they already use, such as Cliniko or Nookal. It handles patient intake through WhatsApp and booking. Vascue Claims is a separate platform for document-heavy provider claims, distinct from the front-desk product. Its inputs include approved photos, screenshots, scans, PDFs, manual uploads, and connected practice records. Cliniko is the first connected source.
+Vascue Front Desk is built for allied health clinics and books into the practice management system they already use, such as Cliniko, Nookal or PracticeHub. It handles patient intake through WhatsApp and booking. Vascue Claims is a separate platform for document-heavy provider claims, distinct from the front-desk product. Its inputs include approved photos, screenshots, scans, PDFs, manual uploads, and connected practice records. Cliniko is the first connected source.
 
 On the communication side, Vascue handles WhatsApp intake and booking. Insurance claims follow a separate provider-side workflow based on clinic-approved documents or connected records, validation, staff authorization, and configured payer channels; see [how the claims workflow is designed](/blog/insurance-claim-automation-clinics-hospitals).
 
-Vascue fits into the Cliniko or Nookal environment the practice already runs (other EMRs can be connected), so the team keeps its existing way of working rather than managing a separate system.
+Vascue fits into the Cliniko, Nookal or PracticeHub environment the practice already runs (other EMRs can be connected), so the team keeps its existing way of working rather than managing a separate system.
 
 ### What Makes Vascue Stand Out
 
 Beyond the front desk, an operations layer serves practitioners who moved into management without a business background: plain-language answers on pricing, waiting times, and where patients fall out of the pipeline, with guidance on what to do about it rather than raw exports.
 
-**Integrations:** Cliniko, Nookal, WhatsApp. See [how the Cliniko integration works](/blog/cliniko-whatsapp-integration) and [what to check for Nookal](/blog/ai-receptionist-nookal-clinics), or the dedicated [Vascue for Cliniko](/cliniko) and [Vascue for Nookal](/nookal) pages.
+**Integrations:** Cliniko, Nookal, PracticeHub, WhatsApp. See [how the Cliniko integration works](/blog/cliniko-whatsapp-integration) and [what to check for Nookal](/blog/ai-receptionist-nookal-clinics), or the dedicated [Vascue for Cliniko](/cliniko) and [Vascue for Nookal](/nookal) pages.
 
 * * *
 
@@ -100,41 +100,41 @@ Related reading
 
 ## Keep reading
 
--   ![When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails](/images/blog/ai-front-desk-human-handoff-approval-audit-trail.png)
+-   ![What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads](/images/blog/what-is-healthcare-operations-automation.png)
     
-    Practice Operations
+    Healthcare Operations
     
-    ### When Should an AI Receptionist Hand a Patient to Staff? Approval, Takeover and Audit Trails
+    ### What Is Healthcare Operations Automation? A Plain-Language Guide for Operations Leads
     
-    When an AI receptionist should hand a patient to staff, the three control modes regulators describe, what a usable takeover looks like, what an audit trail must record, and how to roll autonomy out safely.
-    
-    8 min read
-    
-    [Learn more](/blog/ai-front-desk-human-handoff-approval-audit-trail)
-    
--   ![Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic](/images/blog/cliniko-vs-front-desk-practice-management-australia.png)
-    
-    Practice Operations
-    
-    ### Cliniko vs Front Desk: Choosing a Practice Management System for an Australian Allied Health Clinic
-    
-    Cliniko and Smartsoft's Front Desk compared for Australian allied health clinics: hosting, pricing, claiming (HICAPS, Tyro Health, Medicare, DVA), integrations, security and switching.
+    Healthcare operations automation completes the admin work between a patient request and an operational outcome. How it differs from chatbots, RPA and a practice-management system, the five-step mechanism, and a four-part buyer checklist.
     
     8 min read
     
-    [Learn more](/blog/cliniko-vs-front-desk-practice-management-australia)
+    [Learn more](/blog/what-is-healthcare-operations-automation)
     
--   ![Cliniko WhatsApp Reminders and Booking: How the Integration Works](/images/blog/cliniko-nookal-ai-alternatives-2026.png)
+-   ![Appointment Reminders, Intake Forms and Follow-Up Messages for Physio Clinics: What to Look For](/images/blog/physio-clinic-appointment-reminders-intake-forms-follow-up-automation.png)
+    
+    Practice Operations
+    
+    ### Appointment Reminders, Intake Forms and Follow-Up Messages for Physio Clinics: What to Look For
+    
+    What Cliniko and Nookal already automate for reminders, intake forms and follow-up, where the native tools stop, and a checklist for choosing workflow automation built for allied health.
+    
+    8 min read
+    
+    [Learn more](/blog/physio-clinic-appointment-reminders-intake-forms-follow-up-automation)
+    
+-   ![AI Front Desk for Large Allied Health Clinics: Handling Scale](/images/blog/ai-front-desk-large-allied-health-clinic.png)
     
     Healthcare AI
     
-    ### Cliniko WhatsApp Reminders and Booking: How the Integration Works
+    ### AI Front Desk for Large Allied Health Clinics: Handling Scale
     
-    How WhatsApp reminders, replies and bookings reach Cliniko with Vascue Front Desk: a worked example at a physio clinic, what changes in Cliniko at each step, setup and limits.
+    A multi-practitioner clinic must absorb inquiry volume without growing reception headcount. How Vascue Front Desk handles that scale.
     
     6 min read
     
-    [Learn more](/blog/cliniko-whatsapp-integration)
+    [Learn more](/blog/ai-front-desk-large-allied-health-clinic)
     
 
 [All articles →](/blog)

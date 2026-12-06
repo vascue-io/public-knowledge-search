@@ -166,7 +166,7 @@ Turns enquiries into bookings, quotations, follow-up and trackable work instead 
 
 ### Connects operations around existing systems
 
-Works on WhatsApp and books into the practice management system your clinic already uses. Bookings sync both ways with Cliniko and Nookal today, and Vascue can connect to any other system, with FHIR-enabled connections.
+Works on WhatsApp and books into the practice management system your clinic already uses. Bookings sync both ways with Cliniko, Nookal and PracticeHub today, and Vascue can connect to any other system, with FHIR-enabled connections.
 
 04
 
